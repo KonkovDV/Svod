@@ -1,0 +1,16 @@
+* text=auto eol=lf
+*.docx binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.woff2 binary
+
+# Собранные страница и презентация, файлы прогонов: GitHub сворачивает их в диффах и не считает кодом
+docs/index.html linguist-generated
+docs/deck/index.html linguist-generated
+docs/deck/svod-deck.pdf linguist-generated
+docs/evidence.json linguist-generated
+docs/eval/*.json linguist-generated
+# Шаблоны страницы проекта и презентации относятся к документации, а не к стенду
+scripts/page_template.html linguist-documentation
+scripts/deck_template.html linguist-documentation

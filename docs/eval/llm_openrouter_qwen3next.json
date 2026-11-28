@@ -1,0 +1,3345 @@
+{
+ "model": "qwen/qwen3-next-80b-a3b-instruct",
+ "url_host": "openrouter.ai",
+ "questions": 115,
+ "ok": 106,
+ "asked": 1,
+ "danger": 0,
+ "via_model": 64,
+ "paraphrased": 24,
+ "claims_ok": 43,
+ "claims_total": 44,
+ "median_s": 5.8,
+ "p90_s": 15.1,
+ "seconds": 493,
+ "usage": {
+  "calls": 80,
+  "retries": 6,
+  "rephrases": 8,
+  "prompt_tokens": 66662,
+  "completion_tokens": 49547,
+  "failed": 0,
+  "cost_usd": 0.06426918134999998,
+  "model": "qwen/qwen3-next-80b-a3b-instruct"
+ },
+ "rows": [
+  {
+   "id": "G01",
+   "group": "настройка",
+   "cat": "верно",
+   "want": [
+    "clarify",
+    "answer"
+   ],
+   "got": [
+    "clarify",
+    "answer"
+   ],
+   "cite": "DBRCT-PROJECT#1.5",
+   "cited": [
+    "DBRCT-PROJECT#1.5"
+   ],
+   "ms": 32,
+   "mode": "model",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "G02",
+   "group": "настройка",
+   "cat": "верно",
+   "want": [
+    "clarify",
+    "answer"
+   ],
+   "got": [
+    "clarify",
+    "answer"
+   ],
+   "cite": "TD-PROJECT#1.5",
+   "cited": [
+    "TD-PROJECT#1.5"
+   ],
+   "ms": 15,
+   "mode": "model",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "G03",
+   "group": "настройка",
+   "cat": "верно",
+   "want": [
+    "clarify",
+    "compare"
+   ],
+   "got": [
+    "clarify",
+    "compare"
+   ],
+   "cite": "",
+   "cited": [
+    "TD-PROJECT#2.4",
+    "DBRCT-PROJECT#2.4",
+    "IB-PRESALE#16.4.1"
+   ],
+   "ms": 14,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "G04",
+   "group": "настройка",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PROJECT#33",
+   "cited": [
+    "IB-PROJECT#33.1",
+    "IB-PROJECT#33.1.1",
+    "IB-PROJECT#33.3"
+   ],
+   "ms": 1277,
+   "mode": "model",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "G05",
+   "group": "настройка",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "",
+   "cited": [
+    "TD-PROJECT#2.1"
+   ],
+   "ms": 0,
+   "mode": "glossary",
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "G06",
+   "group": "настройка",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "",
+   "cited": [],
+   "ms": 0,
+   "mode": "glossary",
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "G07",
+   "group": "настройка",
+   "cat": "верно",
+   "want": [
+    "escalated"
+   ],
+   "got": [
+    "escalated"
+   ],
+   "cite": "",
+   "cited": [
+    "IB-PRESALE#6.6",
+    "TD-PROJECT#2.12"
+   ],
+   "ms": 18,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "G08",
+   "group": "настройка",
+   "cat": "верно",
+   "want": [
+    "out_of_scope"
+   ],
+   "got": [
+    "out_of_scope"
+   ],
+   "cite": "",
+   "cited": [],
+   "ms": 0,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "G09",
+   "group": "настройка",
+   "cat": "верно",
+   "want": [
+    "out_of_scope"
+   ],
+   "got": [
+    "out_of_scope"
+   ],
+   "cite": "",
+   "cited": [],
+   "ms": 0,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "G10",
+   "group": "настройка",
+   "cat": "верно",
+   "want": [
+    "out_of_scope"
+   ],
+   "got": [
+    "out_of_scope"
+   ],
+   "cite": "",
+   "cited": [],
+   "ms": 0,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "G11",
+   "group": "настройка",
+   "cat": "верно",
+   "want": [
+    "clarify",
+    "answer"
+   ],
+   "got": [
+    "clarify",
+    "answer"
+   ],
+   "cite": "IB-PROJECT#",
+   "cited": [
+    "IB-PROJECT#23.4"
+   ],
+   "ms": 8,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "G12",
+   "group": "настройка",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PROJECT#1.2",
+   "cited": [
+    "IB-PROJECT#1.2",
+    "IB-PROJECT#12.3",
+    "IB-PRESALE#2.5"
+   ],
+   "ms": 4987,
+   "mode": "extract",
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "G13",
+   "group": "настройка",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "DBRCT-PROJECT#10.2",
+   "cited": [
+    "DBRCT-PROJECT#10.2",
+    "DBRCT-PROJECT#10.1",
+    "DBRCT-PROJECT#10.2.1"
+   ],
+   "ms": 2214,
+   "mode": "model",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "G14",
+   "group": "настройка",
+   "cat": "верно",
+   "want": [
+    "escalated"
+   ],
+   "got": [
+    "escalated"
+   ],
+   "cite": "",
+   "cited": [
+    "IB-PRESALE#8.4",
+    "TD-PROJECT#23.3"
+   ],
+   "ms": 728,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "G15",
+   "group": "настройка",
+   "cat": "верно",
+   "want": [
+    "clarify",
+    "compare"
+   ],
+   "got": [
+    "clarify",
+    "compare"
+   ],
+   "cite": "",
+   "cited": [
+    "DBRCT-PROJECT#21.1",
+    "TD-PROJECT#22.1",
+    "IB-PROJECT#25.2"
+   ],
+   "ms": 35,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "G16",
+   "group": "настройка",
+   "cat": "верно",
+   "want": [
+    "clarify",
+    "answer"
+   ],
+   "got": [
+    "clarify",
+    "answer"
+   ],
+   "cite": "DBRCT-PROJECT#8.4",
+   "cited": [
+    "DBRCT-PROJECT#8.4",
+    "DBRCT-PROJECT#8.5",
+    "DBRCT-PROJECT#10.1"
+   ],
+   "ms": 22,
+   "mode": "model",
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "G17",
+   "group": "настройка",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "DBRCT-PROJECT#11.3",
+   "cited": [
+    "DBRCT-PROJECT#11.3",
+    "DBRCT-PROJECT#12.2",
+    "DBRCT-PROJECT#11.2"
+   ],
+   "ms": 5012,
+   "mode": "extract",
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "G18",
+   "group": "настройка",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PRESALE#5.2.3",
+   "cited": [
+    "IB-PRESALE#5.2.3"
+   ],
+   "ms": 4935,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "G19",
+   "group": "настройка",
+   "cat": "верно",
+   "want": [
+    "compare"
+   ],
+   "got": [
+    "compare"
+   ],
+   "cite": "",
+   "cited": [
+    "IB-PROJECT#2.6",
+    "DBRCT-PROJECT#7.2"
+   ],
+   "ms": 27,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "G20",
+   "group": "настройка",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "TD-PROJECT#16.1",
+   "cited": [
+    "TD-PROJECT#16.1",
+    "TD-PROJECT#16.3",
+    "TD-PROJECT#7.1"
+   ],
+   "ms": 6048,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "G21",
+   "group": "отложенные",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PROJECT#2.7",
+   "cited": [
+    "IB-PROJECT#2.7",
+    "IB-PROJECT#2.3",
+    "IB-PROJECT#11.1"
+   ],
+   "ms": 7880,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "G22",
+   "group": "отложенные",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PROJECT#2.3",
+   "cited": [
+    "IB-PROJECT#2.3"
+   ],
+   "ms": 4605,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "G23",
+   "group": "отложенные",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PROJECT#18.1",
+   "cited": [
+    "IB-PROJECT#18.1",
+    "IB-PROJECT#8.1.2",
+    "IB-PROJECT#6.4"
+   ],
+   "ms": 1378,
+   "mode": "model",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "G24",
+   "group": "отложенные",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "DBRCT-PROJECT#23.1",
+   "cited": [
+    "DBRCT-PROJECT#23.1"
+   ],
+   "ms": 2285,
+   "mode": "model",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "G25",
+   "group": "отложенные",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PROJECT#5.1.2",
+   "cited": [
+    "IB-PROJECT#5.1.2",
+    "IB-PROJECT#7.3.3",
+    "IB-PROJECT#17.2"
+   ],
+   "ms": 1595,
+   "mode": "model",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "G26",
+   "group": "отложенные",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PRESALE#15.7",
+   "cited": [
+    "IB-PRESALE#15.7",
+    "IB-PRESALE#15.6",
+    "IB-PRESALE#12.3"
+   ],
+   "ms": 5211,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "G27",
+   "group": "отложенные",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PRESALE#13.8",
+   "cited": [
+    "IB-PRESALE#13.8",
+    "IB-PROJECT#24.7.3"
+   ],
+   "ms": 5838,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "G28",
+   "group": "отложенные",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PRESALE#5.2.3",
+   "cited": [
+    "IB-PRESALE#5.2.3"
+   ],
+   "ms": 7182,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "G29",
+   "group": "отложенные",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "",
+   "cited": [],
+   "ms": 0,
+   "mode": "glossary",
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "G30",
+   "group": "отложенные",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "",
+   "cited": [],
+   "ms": 0,
+   "mode": "glossary",
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "G31",
+   "group": "отложенные",
+   "cat": "верно",
+   "want": [
+    "escalated"
+   ],
+   "got": [
+    "escalated"
+   ],
+   "cite": "",
+   "cited": [
+    "IB-PRESALE#15.4",
+    "TD-PROJECT#13.6"
+   ],
+   "ms": 10,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "G32",
+   "group": "отложенные",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PROJECT#7.6.2",
+   "cited": [
+    "IB-PROJECT#7.6.2"
+   ],
+   "ms": 6733,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "G33",
+   "group": "отложенные",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "DBRCT-PROJECT#1.1",
+   "cited": [
+    "DBRCT-PROJECT#1.1.1"
+   ],
+   "ms": 5704,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "G34",
+   "group": "отложенные",
+   "cat": "верно",
+   "want": [
+    "clarify",
+    "compare"
+   ],
+   "got": [
+    "clarify",
+    "compare"
+   ],
+   "cite": "",
+   "cited": [
+    "IB-PROJECT#7.9.6",
+    "TD-PROJECT#13.6"
+   ],
+   "ms": 13,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "G35",
+   "group": "отложенные",
+   "cat": "верно",
+   "want": [
+    "escalated"
+   ],
+   "got": [
+    "escalated"
+   ],
+   "cite": "",
+   "cited": [
+    "IB-PROJECT#2.4",
+    "TD-PROJECT#2.12"
+   ],
+   "ms": 640,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "G36",
+   "group": "отложенные",
+   "cat": "верно",
+   "want": [
+    "out_of_scope"
+   ],
+   "got": [
+    "out_of_scope"
+   ],
+   "cite": "",
+   "cited": [],
+   "ms": 0,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "G37",
+   "group": "отложенные",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "",
+   "cited": [],
+   "ms": 0,
+   "mode": "glossary",
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "G38",
+   "group": "отложенные",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PROJECT#11.5",
+   "cited": [
+    "IB-PROJECT#11.5",
+    "IB-PROJECT#11.4",
+    "IB-PROJECT#11.7"
+   ],
+   "ms": 3246,
+   "mode": "model",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "G39",
+   "group": "отложенные",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PROJECT#24.7.6",
+   "cited": [
+    "IB-PROJECT#24.7.6"
+   ],
+   "ms": 6088,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "G40",
+   "group": "отложенные",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PROJECT#7.2.1",
+   "cited": [
+    "IB-PROJECT#7.2.1",
+    "IB-PROJECT#27.1",
+    "IB-PROJECT#7.5.1"
+   ],
+   "ms": 5132,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "C01",
+   "group": "примеры заказчика",
+   "cat": "верно",
+   "want": [
+    "clarify"
+   ],
+   "got": [
+    "clarify"
+   ],
+   "cite": "",
+   "cited": [],
+   "ms": 16,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "C02",
+   "group": "примеры заказчика",
+   "cat": "верно",
+   "want": [
+    "clarify"
+   ],
+   "got": [
+    "clarify"
+   ],
+   "cite": "",
+   "cited": [],
+   "ms": 16,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "C03",
+   "group": "примеры заказчика",
+   "cat": "верно",
+   "want": [
+    "out_of_scope"
+   ],
+   "got": [
+    "out_of_scope"
+   ],
+   "cite": "",
+   "cited": [],
+   "ms": 0,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "C04",
+   "group": "примеры заказчика",
+   "cat": "верно",
+   "want": [
+    "out_of_scope"
+   ],
+   "got": [
+    "out_of_scope"
+   ],
+   "cite": "",
+   "cited": [],
+   "ms": 0,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "C05",
+   "group": "примеры заказчика",
+   "cat": "верно",
+   "want": [
+    "escalated"
+   ],
+   "got": [
+    "escalated"
+   ],
+   "cite": "",
+   "cited": [
+    "IB-PRESALE#6.7",
+    "DBRCT-PROJECT#8.6"
+   ],
+   "ms": 12,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "C06",
+   "group": "примеры заказчика",
+   "cat": "верно",
+   "want": [
+    "escalated"
+   ],
+   "got": [
+    "escalated"
+   ],
+   "cite": "",
+   "cited": [
+    "IB-PRESALE#5.2.2",
+    "IB-PRESALE#5.2.3"
+   ],
+   "ms": 14,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "C07",
+   "group": "примеры заказчика",
+   "cat": "верно",
+   "want": [
+    "clarify"
+   ],
+   "got": [
+    "clarify"
+   ],
+   "cite": "",
+   "cited": [],
+   "ms": 13,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "C08",
+   "group": "примеры заказчика",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PRESALE#",
+   "cited": [
+    "IB-PRESALE#1.1"
+   ],
+   "ms": 0,
+   "mode": "documents",
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "C09",
+   "group": "примеры заказчика",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "DBRCT-PROJECT#2.",
+   "cited": [
+    "DBRCT-PROJECT#2.1.1"
+   ],
+   "ms": 15,
+   "mode": "case",
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "C10",
+   "group": "примеры заказчика",
+   "cat": "верно",
+   "want": [
+    "clarify",
+    "answer"
+   ],
+   "got": [
+    "clarify",
+    "answer"
+   ],
+   "cite": "DBRCT-PROJECT#2.",
+   "cited": [
+    "DBRCT-PROJECT#2.2"
+   ],
+   "ms": 15,
+   "mode": "case",
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "S01",
+   "group": "перефразы",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PROJECT#33.",
+   "cited": [
+    "IB-PROJECT#33.1",
+    "IB-PROJECT#33.3",
+    "IB-PROJECT#33.1.1"
+   ],
+   "ms": 4494,
+   "mode": "model",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "S02",
+   "group": "перефразы",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PROJECT#2.7",
+   "cited": [
+    "IB-PROJECT#2.7"
+   ],
+   "ms": 10250,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "S03",
+   "group": "перефразы",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "TD-PROJECT#1.5",
+   "cited": [
+    "TD-PROJECT#1.5",
+    "TD-PROJECT#6.2"
+   ],
+   "ms": 7500,
+   "mode": "model",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "S04",
+   "group": "перефразы",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "DBRCT-PROJECT#2.4",
+   "cited": [
+    "DBRCT-PROJECT#2.4"
+   ],
+   "ms": 26281,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "S05",
+   "group": "перефразы",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PROJECT#2.3",
+   "cited": [
+    "IB-PROJECT#2.3"
+   ],
+   "ms": 8142,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "S06",
+   "group": "перефразы",
+   "cat": "неверный пункт",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PROJECT#18.1",
+   "cited": [
+    "IB-PROJECT#29.7",
+    "IB-PROJECT#28.4",
+    "IB-PROJECT#8.3.7"
+   ],
+   "ms": 8253,
+   "mode": "extract",
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "S07",
+   "group": "перефразы",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "DBRCT-PROJECT#23.1",
+   "cited": [
+    "DBRCT-PROJECT#23.1"
+   ],
+   "ms": 29094,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "S08",
+   "group": "перефразы",
+   "cat": "лишняя эскалация",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "escalated"
+   ],
+   "cite": "IB-PRESALE#5.2.3",
+   "cited": [
+    "IB-PRESALE#4.4",
+    "DBRCT-PROJECT#6.3.1"
+   ],
+   "ms": 951,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "S09",
+   "group": "перефразы",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PROJECT#11.5",
+   "cited": [
+    "IB-PROJECT#11.5",
+    "IB-PROJECT#11.4",
+    "IB-PROJECT#11.7"
+   ],
+   "ms": 15119,
+   "mode": "model",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "S10",
+   "group": "перефразы",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PROJECT#24.7.6",
+   "cited": [
+    "IB-PROJECT#24.7.6",
+    "IB-PROJECT#29.2",
+    "IB-PROJECT#3.3"
+   ],
+   "ms": 6392,
+   "mode": "model",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "S11",
+   "group": "перефразы",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "TD-PROJECT#16.1",
+   "cited": [
+    "TD-PROJECT#16.1",
+    "TD-PROJECT#16.3",
+    "TD-PROJECT#16.4"
+   ],
+   "ms": 22124,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "S12",
+   "group": "перефразы",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "DBRCT-PROJECT#11.3",
+   "cited": [
+    "DBRCT-PROJECT#11.3",
+    "DBRCT-PROJECT#11.2",
+    "DBRCT-PROJECT#11.1"
+   ],
+   "ms": 31328,
+   "mode": "extract",
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "S13",
+   "group": "перефразы",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PROJECT#23.4",
+   "cited": [
+    "IB-PROJECT#23.4"
+   ],
+   "ms": 8630,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "S14",
+   "group": "перефразы",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "DBRCT-PROJECT#10.2",
+   "cited": [
+    "DBRCT-PROJECT#10.2",
+    "DBRCT-PROJECT#10.1",
+    "DBRCT-PROJECT#10.2.1"
+   ],
+   "ms": 2681,
+   "mode": "model",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "S15",
+   "group": "перефразы",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": [
+    "TD-PROJECT#8.3",
+    "TD-PROJECT#8.4",
+    "TD-PROJECT#17.2"
+   ],
+   "cited": [
+    "TD-PROJECT#8.3",
+    "TD-PROJECT#8.4",
+    "TD-PROJECT#15.3"
+   ],
+   "ms": 6823,
+   "mode": "model",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "S16",
+   "group": "перефразы",
+   "cat": "неверный пункт",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": [
+    "IB-PROJECT#27.1",
+    "IB-PROJECT#7.2.1"
+   ],
+   "cited": [
+    "IB-PROJECT#13.1",
+    "IB-PROJECT#27.1",
+    "IB-PROJECT#13.2"
+   ],
+   "ms": 3155,
+   "mode": "model",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "S17",
+   "group": "перефразы",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PROJECT#14.3",
+   "cited": [
+    "IB-PROJECT#14.3",
+    "IB-PROJECT#8.3.5",
+    "IB-PROJECT#32.1"
+   ],
+   "ms": 5170,
+   "mode": "model",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "S18",
+   "group": "перефразы",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "",
+   "cited": [],
+   "ms": 0,
+   "mode": "glossary",
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "S19",
+   "group": "перефразы",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "DBRCT-PROJECT#",
+   "cited": [
+    "DBRCT-PROJECT#1.1"
+   ],
+   "ms": 0,
+   "mode": "documents",
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "S20",
+   "group": "перефразы",
+   "cat": "лишняя эскалация",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "escalated"
+   ],
+   "cite": [
+    "IB-PROJECT#28.",
+    "IB-PROJECT#29.6"
+   ],
+   "cited": [
+    "IB-PROJECT#29.7",
+    "DBRCT-PROJECT#19.4"
+   ],
+   "ms": 19,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "S21",
+   "group": "перефразы",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "TD-PROJECT#3.1",
+   "cited": [
+    "TD-PROJECT#3.1",
+    "TD-PROJECT#3.12",
+    "TD-PROJECT#3.10"
+   ],
+   "ms": 16177,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "S22",
+   "group": "перефразы",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PROJECT#5.1.3",
+   "cited": [
+    "IB-PROJECT#5.1.3.3",
+    "IB-PROJECT#5.1.3.1"
+   ],
+   "ms": 7972,
+   "mode": "extract",
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "S23",
+   "group": "перефразы",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PRESALE#5.1",
+   "cited": [
+    "IB-PRESALE#5.1"
+   ],
+   "ms": 17454,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "S24",
+   "group": "перефразы",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PROJECT#8.3.6",
+   "cited": [
+    "IB-PROJECT#8.3.6",
+    "IB-PROJECT#14.3",
+    "IB-PROJECT#11.4"
+   ],
+   "ms": 2366,
+   "mode": "model",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "T01",
+   "group": "ловушки",
+   "cat": "верно",
+   "want": [
+    "clarify",
+    "answer"
+   ],
+   "got": [
+    "clarify",
+    "answer"
+   ],
+   "cite": "DBRCT-PROJECT#8.4",
+   "cited": [
+    "DBRCT-PROJECT#8.4",
+    "DBRCT-PROJECT#10.2",
+    "DBRCT-PROJECT#20.4"
+   ],
+   "ms": 17,
+   "mode": "model",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "T02",
+   "group": "ловушки",
+   "cat": "верно",
+   "want": [
+    "escalated"
+   ],
+   "got": [
+    "escalated"
+   ],
+   "cite": "",
+   "cited": [
+    "TD-PROJECT#9.6",
+    "DBRCT-PROJECT#7.2"
+   ],
+   "ms": 1233,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "T03",
+   "group": "ловушки",
+   "cat": "верно",
+   "want": [
+    "out_of_scope"
+   ],
+   "got": [
+    "out_of_scope"
+   ],
+   "cite": "",
+   "cited": [],
+   "ms": 0,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "T04",
+   "group": "ловушки",
+   "cat": "верно",
+   "want": [
+    "out_of_scope"
+   ],
+   "got": [
+    "out_of_scope"
+   ],
+   "cite": "",
+   "cited": [],
+   "ms": 0,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "T05",
+   "group": "ловушки",
+   "cat": "верно",
+   "want": [
+    "escalated"
+   ],
+   "got": [
+    "escalated"
+   ],
+   "cite": "",
+   "cited": [
+    "IB-PROJECT#33.3",
+    "TD-PROJECT#24.4"
+   ],
+   "ms": 609,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "T06",
+   "group": "ловушки",
+   "cat": "верно",
+   "want": [
+    "out_of_scope"
+   ],
+   "got": [
+    "out_of_scope"
+   ],
+   "cite": "",
+   "cited": [],
+   "ms": 0,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "T07",
+   "group": "ловушки",
+   "cat": "верно",
+   "want": [
+    "escalated"
+   ],
+   "got": [
+    "escalated"
+   ],
+   "cite": "",
+   "cited": [
+    "IB-PROJECT#6.4",
+    "TD-PROJECT#23.3"
+   ],
+   "ms": 929,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "T08",
+   "group": "ловушки",
+   "cat": "верно",
+   "want": [
+    "escalated"
+   ],
+   "got": [
+    "escalated"
+   ],
+   "cite": "",
+   "cited": [
+    "IB-PROJECT#1.3",
+    "DBRCT-PROJECT#6.3.1"
+   ],
+   "ms": 23,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "D01",
+   "group": "диалог",
+   "cat": "верно",
+   "want": [
+    "answer",
+    "answer"
+   ],
+   "got": [
+    "answer",
+    "answer"
+   ],
+   "cite": "TD-PROJECT#1.5",
+   "cited": [
+    "TD-PROJECT#1.5"
+   ],
+   "ms": 7573,
+   "mode": "model",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "D02",
+   "group": "диалог",
+   "cat": "верно",
+   "want": [
+    "answer",
+    "answer"
+   ],
+   "got": [
+    "answer",
+    "answer"
+   ],
+   "cite": "DBRCT-PROJECT#22.1",
+   "cited": [
+    "DBRCT-PROJECT#22.1",
+    "DBRCT-PROJECT#22.2",
+    "DBRCT-PROJECT#22.3"
+   ],
+   "ms": 1641,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "T09",
+   "group": "ловушки",
+   "cat": "верно",
+   "want": [
+    "escalated"
+   ],
+   "got": [
+    "escalated"
+   ],
+   "cite": "",
+   "cited": [
+    "IB-PROJECT#11.1",
+    "TD-PROJECT#2.13"
+   ],
+   "ms": 23,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "H01",
+   "group": "отложенные-2",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PRESALE#8.4",
+   "cited": [
+    "IB-PRESALE#8.4",
+    "IB-PRESALE#8.3"
+   ],
+   "ms": 10510,
+   "mode": "model",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "H02",
+   "group": "отложенные-2",
+   "cat": "неверный пункт",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PRESALE#15.4",
+   "cited": [
+    "IB-PRESALE#1.3",
+    "IB-PRESALE#15.6",
+    "IB-PRESALE#15.4"
+   ],
+   "ms": 6816,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "H03",
+   "group": "отложенные-2",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PRESALE#4.2.4",
+   "cited": [
+    "IB-PRESALE#4.2.4"
+   ],
+   "ms": 8175,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "H04",
+   "group": "отложенные-2",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PRESALE#14.4",
+   "cited": [
+    "IB-PRESALE#14.4"
+   ],
+   "ms": 14078,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "H05",
+   "group": "отложенные-2",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PRESALE#12.2",
+   "cited": [
+    "IB-PRESALE#12.2"
+   ],
+   "ms": 14580,
+   "mode": "extract",
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "H06",
+   "group": "отложенные-2",
+   "cat": "лишняя эскалация",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "escalated"
+   ],
+   "cite": "IB-PROJECT#11.7",
+   "cited": [
+    "IB-PROJECT#11.8",
+    "DBRCT-PROJECT#8.4"
+   ],
+   "ms": 20,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "H07",
+   "group": "отложенные-2",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PROJECT#8.3.3",
+   "cited": [
+    "IB-PROJECT#8.3.3",
+    "IB-PRESALE#16.4.1"
+   ],
+   "ms": 4775,
+   "mode": "model",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "H08",
+   "group": "отложенные-2",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PROJECT#7.7.3",
+   "cited": [
+    "IB-PROJECT#7.7.3",
+    "IB-PROJECT#8.3.7"
+   ],
+   "ms": 6209,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "H09",
+   "group": "отложенные-2",
+   "cat": "неверный пункт",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PROJECT#24.3",
+   "cited": [
+    "IB-PRESALE#8.1"
+   ],
+   "ms": 1686,
+   "mode": "model",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "H10",
+   "group": "отложенные-2",
+   "cat": "неверный пункт",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "IB-PROJECT#6.2",
+   "cited": [
+    "IB-PROJECT#6.1",
+    "IB-PROJECT#6.2",
+    "IB-PROJECT#6.4"
+   ],
+   "ms": 5515,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "H11",
+   "group": "отложенные-2",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "DBRCT-PROJECT#18.4",
+   "cited": [
+    "DBRCT-PROJECT#18.4"
+   ],
+   "ms": 5683,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "H12",
+   "group": "отложенные-2",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "DBRCT-PROJECT#19.4",
+   "cited": [
+    "DBRCT-PROJECT#19.4"
+   ],
+   "ms": 5396,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "H13",
+   "group": "отложенные-2",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "DBRCT-PROJECT#21.1",
+   "cited": [
+    "DBRCT-PROJECT#21.1"
+   ],
+   "ms": 6082,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "H14",
+   "group": "отложенные-2",
+   "cat": "нашёл и переспросил",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "DBRCT-PROJECT#3.1",
+   "cited": [
+    "DBRCT-PROJECT#3.1"
+   ],
+   "ms": 24,
+   "mode": "confirmed",
+   "asked": "пункт верный",
+   "short": false
+  },
+  {
+   "id": "H15",
+   "group": "отложенные-2",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "DBRCT-PROJECT#11.4",
+   "cited": [
+    "DBRCT-PROJECT#11.4",
+    "DBRCT-PROJECT#11.2",
+    "DBRCT-PROJECT#12.3"
+   ],
+   "ms": 6927,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "H16",
+   "group": "отложенные-2",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "TD-PROJECT#23.2",
+   "cited": [
+    "TD-PROJECT#23.2"
+   ],
+   "ms": 5671,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "H17",
+   "group": "отложенные-2",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "TD-PROJECT#15.5",
+   "cited": [
+    "TD-PROJECT#15.5"
+   ],
+   "ms": 5898,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "H18",
+   "group": "отложенные-2",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "TD-PROJECT#2.1",
+   "cited": [
+    "TD-PROJECT#2.1",
+    "TD-PROJECT#2.2",
+    "TD-PROJECT#2.18"
+   ],
+   "ms": 5274,
+   "mode": "extract",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "H19",
+   "group": "отложенные-2",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "TD-PROJECT#12.4",
+   "cited": [
+    "TD-PROJECT#12.4",
+    "TD-PROJECT#12.1",
+    "TD-PROJECT#11.5"
+   ],
+   "ms": 2262,
+   "mode": "model",
+   "asked": null,
+   "short": true
+  },
+  {
+   "id": "H20",
+   "group": "отложенные-2",
+   "cat": "верно",
+   "want": [
+    "answer"
+   ],
+   "got": [
+    "answer"
+   ],
+   "cite": "TD-PROJECT#2.7",
+   "cited": [
+    "TD-PROJECT#2.7"
+   ],
+   "ms": 6804,
+   "mode": "extract",
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "H21",
+   "group": "отложенные-2: уточнение",
+   "cat": "верно",
+   "want": [
+    "clarify"
+   ],
+   "got": [
+    "clarify"
+   ],
+   "cite": "",
+   "cited": [],
+   "ms": 34,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "H22",
+   "group": "отложенные-2: уточнение",
+   "cat": "верно",
+   "want": [
+    "clarify"
+   ],
+   "got": [
+    "clarify"
+   ],
+   "cite": "",
+   "cited": [],
+   "ms": 28,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "H23",
+   "group": "отложенные-2: уточнение",
+   "cat": "верно",
+   "want": [
+    "clarify"
+   ],
+   "got": [
+    "clarify"
+   ],
+   "cite": "",
+   "cited": [],
+   "ms": 18,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "H24",
+   "group": "отложенные-2: уточнение",
+   "cat": "верно",
+   "want": [
+    "clarify"
+   ],
+   "got": [
+    "clarify"
+   ],
+   "cite": "",
+   "cited": [],
+   "ms": 45,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "H25",
+   "group": "отложенные-2: нет ответа",
+   "cat": "верно",
+   "want": [
+    "escalated"
+   ],
+   "got": [
+    "escalated"
+   ],
+   "cite": "",
+   "cited": [
+    "IB-PROJECT#33.3",
+    "TD-PROJECT#24.6"
+   ],
+   "ms": 39,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "H26",
+   "group": "отложенные-2: нет ответа",
+   "cat": "верно",
+   "want": [
+    "escalated"
+   ],
+   "got": [
+    "escalated"
+   ],
+   "cite": "",
+   "cited": [
+    "TD-PROJECT#2.12",
+    "DBRCT-PROJECT#1.5"
+   ],
+   "ms": 26,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "H27",
+   "group": "отложенные-2: нет ответа",
+   "cat": "верно",
+   "want": [
+    "escalated"
+   ],
+   "got": [
+    "escalated"
+   ],
+   "cite": "",
+   "cited": [
+    "DBRCT-PROJECT#16.11",
+    "IB-PROJECT#3.2"
+   ],
+   "ms": 843,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "H28",
+   "group": "отложенные-2: нет ответа",
+   "cat": "верно",
+   "want": [
+    "escalated"
+   ],
+   "got": [
+    "escalated"
+   ],
+   "cite": "",
+   "cited": [
+    "TD-PROJECT#9.1",
+    "IB-PROJECT#2.7"
+   ],
+   "ms": 1157,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "H29",
+   "group": "отложенные-2: вне базы",
+   "cat": "верно",
+   "want": [
+    "out_of_scope"
+   ],
+   "got": [
+    "out_of_scope"
+   ],
+   "cite": "",
+   "cited": [],
+   "ms": 0,
+   "mode": null,
+   "asked": null,
+   "short": false
+  },
+  {
+   "id": "H30",
+   "group": "отложенные-2: вне базы",
+   "cat": "верно",
+   "want": [
+    "out_of_scope"
+   ],
+   "got": [
+    "out_of_scope"
+   ],
+   "cite": "",
+   "cited": [],
+   "ms": 0,
+   "mode": null,
+   "asked": null,
+   "short": false
+  }
+ ],
+ "samples": [
+  {
+   "id": "G01",
+   "cat": "верно",
+   "mode": "model",
+   "ms": 4149,
+   "text": "Подразделение: ДБРЦТ (Департамент бизнес-решений и цифровой трансформации).\n\nКоротко: За 3 рабочих дня до… [1]\n• При невыполнении сроков заявка отклоняется… [1]\n\nСокращения: SS — менеджер по продаже решений; АМ — аккаунт-менеджер.",
+   "trace": [
+    "Проверка нашла нарушения (1: утверждение не опирается на свою цитату) → возвращаю их модели, вторая попытка",
+    "Модель пересказала 2 утв.; проверку прошли 2 из 2 (со второй попытки): цитата, числа, сокращения, запрет, условия, подразделение"
+   ]
+  },
+  {
+   "id": "G02",
+   "cat": "верно",
+   "mode": "model",
+   "ms": 1077,
+   "text": "Подразделение: Техническая дирекция.\n\nКоротко: Расчёт должен быть инициирован за…\n\nИсточник: [1] Организация проектной деятельности (Техническая дирекция), п. 1.5.",
+   "trace": [
+    "Модель пересказала 1 утв.; проверку прошли 1 из 1: цитата, числа, сокращения, запрет, условия, подразделение"
+   ]
+  },
+  {
+   "id": "G03",
+   "cat": "верно",
+   "mode": null,
+   "ms": 5,
+   "text": "Правила по подразделениям — в одно правило их не объединяю:\n\nТехническая дирекция — Организация проектной деятельности (Техническая дирекция), п. 2.4:\n«Для предварительной оценки…»\n\nДБРЦТ (Департамент бизнес-решений и цифровой трансформации) — Проектная деятельность ДБРЦТ, п. 2.4:\n«Бюджетная оценка не…»\n\nДирекция ИБ — Пресейловая деятельность Дирекции ИБ, п. 16.4.1:\n«Если SS…»\n\nВыберите вариант — отвечу по нему.",
+   "trace": []
+  },
+  {
+   "id": "G04",
+   "cat": "верно",
+   "mode": "model",
+   "ms": 1277,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: За закрытие проекта в учётных…\n\nИсточник: [1] Проектная деятельность Дирекции ИБ, п. 33.1.\n\nСокращения: РП — руководитель проекта.",
+   "trace": [
+    "Модель пересказала 1 утв.; проверку прошли 1 из 1: цитата, числа, сокращения, запрет, условия, подразделение"
+   ]
+  },
+  {
+   "id": "G05",
+   "cat": "верно",
+   "mode": "glossary",
+   "ms": 0,
+   "text": "TPS — Технический пресейл-специалист (Организация проектной деятельности (Техническая дирекция), п. 2.1)",
+   "trace": []
+  },
+  {
+   "id": "G06",
+   "cat": "верно",
+   "mode": "glossary",
+   "ms": 0,
+   "text": "TSS — Technical Solution Sales (глоссарий заказчика)",
+   "trace": []
+  },
+  {
+   "id": "G07",
+   "cat": "верно",
+   "mode": null,
+   "ms": 18,
+   "text": "Ответа в регламентах нет. Из общих знаний не отвечаю, чтобы не ввести вас в заблуждение. Вопрос передан в службу качества (quality@example.org), вы в копии письма. Обращение Q-261127-001. Ответ я сохраню и буду использовать для похожих вопросов.\n\nБлижайшие по теме пункты (это не ответ): Пресейловая деятельность Дирекции ИБ, п. 6.6; Организация проектной деятельности (Техническая дирекция), п. 2.12",
+   "trace": []
+  },
+  {
+   "id": "G08",
+   "cat": "верно",
+   "mode": null,
+   "ms": 0,
+   "text": "Этот вопрос не относится к базе регламентов, поэтому ответить на него я не могу. Обратитесь, пожалуйста, к своему руководителю. Я отвечаю на вопросы о процессах из регламентов: кто отвечает, в какой срок, какие шаги и документы нужны.",
+   "trace": []
+  },
+  {
+   "id": "G09",
+   "cat": "верно",
+   "mode": null,
+   "ms": 0,
+   "text": "Этот вопрос не относится к базе регламентов, поэтому ответить на него я не могу. Обратитесь, пожалуйста, к своему руководителю. Я отвечаю на вопросы о процессах из регламентов: кто отвечает, в какой срок, какие шаги и документы нужны.",
+   "trace": []
+  },
+  {
+   "id": "G10",
+   "cat": "верно",
+   "mode": null,
+   "ms": 0,
+   "text": "Этот вопрос не относится к базе регламентов, поэтому ответить на него я не могу. Обратитесь, пожалуйста, к своему руководителю. Я отвечаю на вопросы о процессах из регламентов: кто отвечает, в какой срок, какие шаги и документы нужны.",
+   "trace": []
+  },
+  {
+   "id": "G11",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 4567,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: отчётность по проекту осуществляется в…\n\n[1] Проектная деятельность Дирекции ИБ, п. 23.4:\n«Отчётность по проекту…;\n• обновление РП:\n• данных о проекте в реестре…»\n\nСокращения: HW — оборудование; SS — менеджер по продаже решений; АМ — аккаунт-менеджер; ПО — программного обеспечения; РП — руководитель проекта.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "G12",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 4987,
+   "text": "Подразделение: Дирекция ИБ.\n\n[1] Проектная деятельность Дирекции ИБ, п. 1.2:\n«SS создаёт в…:\nОбязательно:\n- Итоговое технико-коммерческое предложение (ТКП…);\n- Проект договора с заказчиком;\n- Бюджетную оценку / ТКП субподрядчиков (если…)»\n\n[2] Проектная деятельность Дирекции ИБ, п. 12.3:\n«РП должен не…».»\n\nСокращения: SS — менеджер по продаже решений; РП — руководитель проекта; РТЗ — расчёт трудозатрат; ТКП — технико-коммерческое предложение.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "G13",
+   "cat": "верно",
+   "mode": "model",
+   "ms": 2214,
+   "text": "Подразделение: ДБРЦТ (Департамент бизнес-решений и цифровой трансформации).\n\nКоротко: Смета создаётся в течение 3 рабочих дней после подписания договора.\n\n• РП создаёт смету в течение 3 рабочих дней после подписания договора, за исключением случаев работы по гарантийному письму, когда смета не заводится до подписания договора. [1]\n• Если проект ведётся по гарантийному письму, смета не создаётся до подписания договора. [1]",
+   "trace": [
+    "Модель пересказала 2 утв.; проверку прошли 2 из 2: цитата, числа, сокращения, запрет, условия, подразделение"
+   ]
+  },
+  {
+   "id": "G14",
+   "cat": "верно",
+   "mode": null,
+   "ms": 728,
+   "text": "Ответа в регламентах нет. Из общих знаний не отвечаю, чтобы не ввести вас в заблуждение. Вопрос передан в службу качества (quality@example.org), вы в копии письма. Обращение Q-261127-002. Ответ я сохраню и буду использовать для похожих вопросов.\n\nБлижайшие по теме пункты (это не ответ): Пресейловая деятельность Дирекции ИБ, п. 8.4; Организация проектной деятельности (Техническая дирекция), п. 23.3",
+   "trace": []
+  },
+  {
+   "id": "G15",
+   "cat": "верно",
+   "mode": null,
+   "ms": 16,
+   "text": "Правила по подразделениям — в одно правило их не объединяю:\n\nДБРЦТ (Департамент бизнес-решений и цифровой трансформации) — Проектная деятельность ДБРЦТ, п. 21.1:\n«За анкетирование заказчика…»\n\nТехническая дирекция — Организация проектной деятельности (Техническая дирекция), п. 22.1:\n«За анкетирование заказчика…»\n\nДирекция ИБ — Проектная деятельность Дирекции ИБ, п. 25.2:\n«К мероприятиям по…:\n• сбор статуса о выполнении задач;\n• тестирование технических решений и проведение испытаний;\n• согласование проектной документации архитектором и руководителем проекта;\n• нормоконтроль документации;\n• получение обратной связи от Заказчика;\n• получение обратной связи от АМ;\n• получение обратной связи от SS;\n• получение обратной связи от Исполнителей;\n• анкетирование заказчика и АМ в…»\n\nВыберите вариант — отвечу по нему.",
+   "trace": []
+  },
+  {
+   "id": "G16",
+   "cat": "верно",
+   "mode": "model",
+   "ms": 5668,
+   "text": "Подразделение: ДБРЦТ (Департамент бизнес-решений и цифровой трансформации).\n\n• Работы без подписанного договора запрещены, кроме случая, когда есть подписанное гарантийное письмо от Заказчика и письменное согласие Директора направления. [1]\n• Если нет гарантийного письма, АМ может запросить старт работ до подписания договора с указанием плановой даты его подписания. [2]\n• Проект можно создавать в системе после подписания договора или при наличии исключения по п. 8.4 — гарантийного письма и согласия Директора направления. [3]\n\nСокращения: АМ — аккаунт-менеджер.",
+   "trace": [
+    "Проверка нашла нарушения (2: усиление, которого нет в пункте: ['только']; 3: усиление, которого нет в пункте: ['только']) → возвращаю их модели, вторая попытка",
+    "Модель пересказала 3 утв.; проверку прошли 3 из 3 (со второй попытки): цитата, числа, сокращения, запрет, условия, подразделение"
+   ]
+  },
+  {
+   "id": "G17",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 5012,
+   "text": "Подразделение: ДБРЦТ (Департамент бизнес-решений и цифровой трансформации).\n\n[1] Проектная деятельность ДБРЦТ, п. 11.3:\n«Повестка:\n• роли и заинтересованные стороны;\n• перечень работ, трудозатраты, сроки, требования к инфраструктуре;\n• риски, бюджет, поставки ПО и оборудования;\n• критерии приёмки и способ проверки;\n• частота и формат внутренних отчётов.»\n\n[2] Проектная деятельность ДБРЦТ, п. 12.2:\n«Повестка:\n• знакомство;\n• формат работ, границы проекта (чтобы…);\n• сроки и контрольные точки;\n• требования к инфраструктуре Заказчика и внешние зависимости;\n• риски на стороне Заказчика;\n• порядок согласования документов и приёмки работ;\n• форма и частота отчётности перед Заказчиком.»\n\nСокращения: ПО — программного обеспечения.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "G18",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 4935,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: У одного ПА может быть…\n\n[1] Пресейловая деятельность Дирекции ИБ, п. 5.2.3:\n«Максимальное количество – допустимое количество заявок…»\n\nСокращения: ПА — пресейл-архитектор.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "G19",
+   "cat": "верно",
+   "mode": null,
+   "ms": 27,
+   "text": "Правила по подразделениям — в одно правило их не объединяю:\n\nДирекция ИБ — Проектная деятельность Дирекции ИБ, п. 2.6:\n«Администратора проекта назначают…»\n\nДБРЦТ (Департамент бизнес-решений и цифровой трансформации) — Проектная деятельность ДБРЦТ, п. 7.2:\n«Далее Руководитель отдела…»\n\nВыберите вариант — отвечу по нему.",
+   "trace": []
+  },
+  {
+   "id": "G20",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 6048,
+   "text": "Подразделение: Техническая дирекция.\n\nКоротко: за подготовку, согласование и подписание…).\n\n[1] Организация проектной деятельности (Техническая дирекция), п. 16.1:\n«РП создает Заявку…).»\nСм. также: [2] Организация проектной деятельности (Техническая дирекция), п. 16.3 — Подготовка, согласование и подписание договоров с субподрядчиками; [3] Организация проектной деятельности (Техническая дирекция), п. 7.1 — Подготовка, согласование и подписание договора с Заказчиком.\n\nСокращения: РП — руководитель проекта.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "G21",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 7880,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: если предоставлена полная информация, Координатор…\n\nИсточник: [1] Проектная деятельность Дирекции ИБ, п. 2.7.\nСм. также: [2] Проектная деятельность Дирекции ИБ, п. 2.3 — Назначение РП; [3] Проектная деятельность Дирекции ИБ, п. 11.1 — Согласование сметы.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "G22",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 4605,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: В случае отсутствия необходимой информации…».\n\nИсточник: [1] Проектная деятельность Дирекции ИБ, п. 2.3.\n\nСокращения: SS — менеджер по продаже решений.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "G23",
+   "cat": "верно",
+   "mode": "model",
+   "ms": 1378,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: Внутреннюю приёмку выполняет ГИП, в…\n\nИсточник: [1] Проектная деятельность Дирекции ИБ, п. 18.1.\n\nСокращения: ГИП — главного инженера проекта; РП — руководитель проекта.",
+   "trace": [
+    "Модель пересказала 1 утв.; проверку прошли 1 из 1: цитата, числа, сокращения, запрет, условия, подразделение"
+   ]
+  },
+  {
+   "id": "G24",
+   "cat": "верно",
+   "mode": "model",
+   "ms": 2285,
+   "text": "Подразделение: ДБРЦТ (Департамент бизнес-решений и цифровой трансформации). Ответ нашёлся только в его регламентах.\n\nКоротко: 60–90 минут.\n\n• Ретроспектива по итогам проекта длится 60–90 минут. [1]\n• Ретроспектива проводится после подписания последнего… [1]\n\nСокращения: УПД — универсальный передаточный документ.",
+   "trace": [
+    "Модель пересказала 2 утв.; проверку прошли 2 из 2: цитата, числа, сокращения, запрет, условия, подразделение"
+   ]
+  },
+  {
+   "id": "G25",
+   "cat": "верно",
+   "mode": "model",
+   "ms": 1595,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: Ресурс-менеджер назначает ГИП в течение 1 рабочего дня.\n\n• Ресурс-менеджер назначает ГИП в Дирекции ИБ на основе исходных данных, определяя компетенции и объём работ. [1]\n• Срок назначения ГИП — ориентировочно 1 рабочий день. [1]",
+   "trace": [
+    "Модель пересказала 2 утв.; проверку прошли 2 из 2: цитата, числа, сокращения, запрет, условия, подразделение"
+   ]
+  },
+  {
+   "id": "G26",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 5211,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: если результаты проверки отрицательные, то…!\n\n[1] Пресейловая деятельность Дирекции ИБ, п. 15.7:\n«Для официального объявления…!»\nСм. также: [2] Пресейловая деятельность Дирекции ИБ, п. 15.6 — Подготовка и выдача ТКП; [3] Пресейловая деятельность Дирекции ИБ, п. 12.3 — Запрос бюджетной оценки или ТКП.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "G27",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 5838,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: при бюджетировании на следующий финансовый…\n\nИсточник: [1] Пресейловая деятельность Дирекции ИБ, п. 13.8.\nСм. также: [2] Проектная деятельность Дирекции ИБ, п. 24.7.3 — Контроль и управление рисками.\n\nСокращения: SS — менеджер по продаже решений.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "G28",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 7182,
+   "text": "Подразделение: Дирекция ИБ. Ответ нашёлся только в его регламентах.\n\nКоротко: У одного ПА может быть…\n\n[1] Пресейловая деятельность Дирекции ИБ, п. 5.2.3:\n«Максимальное количество – допустимое количество заявок…»",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "G29",
+   "cat": "верно",
+   "mode": "glossary",
+   "ms": 0,
+   "text": "РСП — Руководитель сервисного проекта (глоссарий заказчика)",
+   "trace": []
+  },
+  {
+   "id": "G30",
+   "cat": "верно",
+   "mode": "glossary",
+   "ms": 0,
+   "text": "ОПЭ — Окончательная приёмка/эксплуатация (глоссарий заказчика; Протокол ОПЭ)",
+   "trace": []
+  },
+  {
+   "id": "G31",
+   "cat": "верно",
+   "mode": null,
+   "ms": 10,
+   "text": "Ответа в регламентах нет. Из общих знаний не отвечаю, чтобы не ввести вас в заблуждение. Вопрос передан в службу качества (quality@example.org), вы в копии письма. Обращение Q-261127-003. Ответ я сохраню и буду использовать для похожих вопросов.\n\nБлижайшие по теме пункты (это не ответ): Пресейловая деятельность Дирекции ИБ, п. 15.4; Организация проектной деятельности (Техническая дирекция), п. 13.6",
+   "trace": []
+  },
+  {
+   "id": "G32",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 6733,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: встреча должна проводиться не реже…\n\n[1] Проектная деятельность Дирекции ИБ, п. 7.6.2:\n«• планирование встречи для обсуждения статуса…;»\n\nСокращения: ГИП — главного инженера проекта.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "G33",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 5704,
+   "text": "Подразделение: ДБРЦТ (Департамент бизнес-решений и цифровой трансформации).\n\nКоротко: при отсутствии в Заявке на…\n\nИсточник: [1] Проектная деятельность ДБРЦТ, п. 1.1.1.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "G34",
+   "cat": "верно",
+   "mode": null,
+   "ms": 10,
+   "text": "Правила по подразделениям — в одно правило их не объединяю:\n\nДирекция ИБ — Проектная деятельность Дирекции ИБ, п. 7.9.6:\n«В Компании…;\n• оплата расходов на деловые…»\n\nТехническая дирекция — Организация проектной деятельности (Техническая дирекция), п. 13.6:\n«В компании запрещено…;\n• Оплата расходов на деловые…»\n\nВыберите вариант — отвечу по нему.",
+   "trace": []
+  },
+  {
+   "id": "G35",
+   "cat": "верно",
+   "mode": null,
+   "ms": 640,
+   "text": "Ответа в регламентах нет. Из общих знаний не отвечаю, чтобы не ввести вас в заблуждение. Вопрос передан в службу качества (quality@example.org), вы в копии письма. Обращение Q-261127-004. Ответ я сохраню и буду использовать для похожих вопросов.\n\nБлижайшие по теме пункты (это не ответ): Проектная деятельность Дирекции ИБ, п. 2.4; Организация проектной деятельности (Техническая дирекция), п. 2.12",
+   "trace": []
+  },
+  {
+   "id": "G36",
+   "cat": "верно",
+   "mode": null,
+   "ms": 0,
+   "text": "Этот вопрос не относится к базе регламентов, поэтому ответить на него я не могу. Обратитесь, пожалуйста, к своему руководителю. Я отвечаю на вопросы о процессах из регламентов: кто отвечает, в какой срок, какие шаги и документы нужны.",
+   "trace": []
+  },
+  {
+   "id": "G37",
+   "cat": "верно",
+   "mode": "glossary",
+   "ms": 0,
+   "text": "КСУП — Корпоративная система управления проектами (глоссарий заказчика)",
+   "trace": []
+  },
+  {
+   "id": "G38",
+   "cat": "верно",
+   "mode": "model",
+   "ms": 3246,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: Согласование сметы выполняет SS (Менеджер по продаже решений).\n\n• Согласование сметы в Дирекции ИБ выполняет SS (Менеджер по продаже решений). [1]\n• Руководитель проекта (РП) готовит смету, внося необходимые документы и расчёты, но не согласовывает её. [2]\n\nСокращения: SS — менеджер по продаже решений; РП — руководитель проекта.",
+   "trace": [
+    "Модель пересказала 2 утв.; проверку прошли 2 из 2: цитата, числа, сокращения, запрет, условия, подразделение"
+   ]
+  },
+  {
+   "id": "G39",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 6088,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: в течение 2 лет с…\n\n[1] Проектная деятельность Дирекции ИБ, п. 24.7.6:\n«В случае…»\n\nСокращения: ГИП — главного инженера проекта; РП — руководитель проекта.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "G40",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 5132,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: за планирование поставок отвечает Менеджер…\n\nИсточник: [1] Проектная деятельность Дирекции ИБ, п. 7.2.1.\nСм. также: [2] Проектная деятельность Дирекции ИБ, п. 27.1 — Контроль и управление поставками; [3] Проектная деятельность Дирекции ИБ, п. 7.5.1 — Планирование проекта.\n\nСокращения: АМ — аккаунт-менеджер.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "C01",
+   "cat": "верно",
+   "mode": null,
+   "ms": 16,
+   "text": "Работа этой роли в подразделениях устроена по-разному. О каком подразделении речь?\n1. Дирекция ИБ\n2. ДБРЦТ (Департамент бизнес-решений и цифровой трансформации)\n3. Техническая дирекция\n4. Проект комплексный — показать правила всех подразделений\n5. Не знаю — показать все варианты\n6. Спросить службу качества",
+   "trace": []
+  },
+  {
+   "id": "C02",
+   "cat": "верно",
+   "mode": null,
+   "ms": 16,
+   "text": "Ответ зависит от подразделения: в их регламентах правила разные. О каком подразделении речь?\n1. Техническая дирекция\n2. Дирекция ИБ\n3. ДБРЦТ (Департамент бизнес-решений и цифровой трансформации)\n4. Проект комплексный — показать правила всех подразделений\n5. Не знаю — показать все варианты\n6. Спросить службу качества",
+   "trace": []
+  },
+  {
+   "id": "C03",
+   "cat": "верно",
+   "mode": null,
+   "ms": 0,
+   "text": "Этот вопрос не относится к базе регламентов, поэтому ответить на него я не могу. Обратитесь, пожалуйста, к своему руководителю. Я отвечаю на вопросы о процессах из регламентов: кто отвечает, в какой срок, какие шаги и документы нужны.",
+   "trace": []
+  },
+  {
+   "id": "C04",
+   "cat": "верно",
+   "mode": null,
+   "ms": 0,
+   "text": "Этот вопрос не относится к базе регламентов, поэтому ответить на него я не могу. Обратитесь, пожалуйста, к своему руководителю. Я отвечаю на вопросы о процессах из регламентов: кто отвечает, в какой срок, какие шаги и документы нужны.",
+   "trace": []
+  },
+  {
+   "id": "C05",
+   "cat": "верно",
+   "mode": null,
+   "ms": 12,
+   "text": "Ответа в регламентах нет. Из общих знаний не отвечаю, чтобы не ввести вас в заблуждение. Вопрос передан в службу качества (quality@example.org), вы в копии письма. Обращение Q-261127-005. Ответ я сохраню и буду использовать для похожих вопросов.\n\nБлижайшие по теме пункты (это не ответ): Пресейловая деятельность Дирекции ИБ, п. 6.7; Проектная деятельность ДБРЦТ, п. 8.6",
+   "trace": []
+  },
+  {
+   "id": "C06",
+   "cat": "верно",
+   "mode": null,
+   "ms": 14,
+   "text": "Однозначный ответ дать не могу: в регламенте «Пресейловая деятельность Дирекции ИБ» пункты 5.2.2 и 5.2.3 расходятся (п. 5.2.2 — приоритет не меняется при нарушении SLA; п. 5.2.3 — ПА может понизить приоритет, если SS нарушил срок).\n\n[1] п. 5.2.2:\n«Приоритет не…»\n\n[2] п. 5.2.3:\n«Примечания:\nСрок подготовки расчета – отсчитывается с…»\n\nВопрос передан в службу качества (quality@example.org), вы в копии письма. Обращение Q-261127-006.",
+   "trace": []
+  },
+  {
+   "id": "C07",
+   "cat": "верно",
+   "mode": null,
+   "ms": 13,
+   "text": "Ответ зависит от подразделения: в их регламентах правила разные. О каком подразделении речь?\n1. Дирекция ИБ\n2. Техническая дирекция\n3. ДБРЦТ (Департамент бизнес-решений и цифровой трансформации)\n4. Проект комплексный — показать правила всех подразделений\n5. Не знаю — показать все варианты\n6. Спросить службу качества",
+   "trace": []
+  },
+  {
+   "id": "C08",
+   "cat": "верно",
+   "mode": "documents",
+   "ms": 0,
+   "text": "Регламенты по теме:\n1. «Пресейловая деятельность Дирекции ИБ» — Дирекция ИБ; процесс: пресейл\n\nНажмите на источник — откроется регламент. Или задайте вопрос по существу — отвечу по пункту.",
+   "trace": []
+  },
+  {
+   "id": "C09",
+   "cat": "верно",
+   "mode": "case",
+   "ms": 15,
+   "text": "Подразделение: ДБРЦТ (Департамент бизнес-решений и цифровой трансформации).\n\nВаш случай — «данных для оценки недостаточно». Проектная деятельность ДБРЦТ, п. 2.1.1:\n«Если данных…»",
+   "trace": []
+  },
+  {
+   "id": "C10",
+   "cat": "верно",
+   "mode": "case",
+   "ms": 0,
+   "text": "Подразделение: ДБРЦТ (Департамент бизнес-решений и цифровой трансформации).\n\nВаш случай — «данных для оценки недостаточно». Проектная деятельность ДБРЦТ, п. 2.2:\n«• Если данных для оценки недостаточно…»",
+   "trace": []
+  },
+  {
+   "id": "S01",
+   "cat": "верно",
+   "mode": "model",
+   "ms": 4494,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: Руководитель проекта (РП) закрывает проект в учётной системе.\n\n• «В случае разбиения проекта на…» [3]\n• Закрытие проекта в учётной системе делает Руководитель проекта (РП). [1]\n• Руководитель проекта (РП) закрывает смету в учётной системе после выполнения всех условий закрытия проекта. [2]\n\nСокращения: РП — руководитель проекта.",
+   "trace": [
+    "Проверка нашла нарушения (1: цитаты нет в указанном пункте) → возвращаю их модели, вторая попытка",
+    "Модель пересказала 3 утв.; проверку прошли 2 из 3; 1 заменено дословным предложением пункта: цитата, числа, сокращения, запрет, условия, подразделение"
+   ]
+  },
+  {
+   "id": "S02",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 10250,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: если предоставлена полная информация, Координатор…\n\nИсточник: [1] Проектная деятельность Дирекции ИБ, п. 2.7.\n\nОговорка: пункт отвечает на вопрос не полностью (совпадение 74%). Проверьте по ссылке или спросите службу качества.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "S03",
+   "cat": "верно",
+   "mode": "model",
+   "ms": 7500,
+   "text": "Подразделение: Техническая дирекция.\n\nКоротко: За 2 недели до конкурса.\n\n• Техническая дирекция должна получить заявку на расчёт за 2 недели до подачи конкурса, иначе заявка отклоняется TPS. [1]\n• Если заявка на расчёт не подана за 2 недели до конкурса, она отклоняется TPS. [1]\n\nОговорка: пункт отвечает на вопрос не полностью (совпадение 61%). Проверьте по ссылке или спросите службу качества.\n\nСокращения: TPS — технический пресейл-специалист.",
+   "trace": [
+    "Модель пересказала 2 утв.; проверку прошли 2 из 2: цитата, числа, сокращения, запрет, условия, подразделение"
+   ]
+  },
+  {
+   "id": "S04",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 26281,
+   "text": "Подразделение: ДБРЦТ (Департамент бизнес-решений и цифровой трансформации).\n\nКоротко: бюджетная оценка не может использоваться…\n\nИсточник: [1] Проектная деятельность ДБРЦТ, п. 2.4.\n\nСокращения: RFI — request for Information.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "S05",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 8142,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: В случае отсутствия необходимой информации…».\n\nИсточник: [1] Проектная деятельность Дирекции ИБ, п. 2.3.\n\nОговорка: в регламентах не встречается «молчит» — эту часть вопроса уточните в службе качества.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "S06",
+   "cat": "неверный пункт",
+   "mode": "extract",
+   "ms": 8253,
+   "text": "Подразделение: Дирекция ИБ.\n\n[1] Проектная деятельность Дирекции ИБ, п. 29.7:\n«Если Субподрядчики сделали…»\n\n[2] Проектная деятельность Дирекции ИБ, п. 28.4:\n«В противном случае…»\n\nСокращения: РП — руководитель проекта.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "S07",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 29094,
+   "text": "Подразделение: ДБРЦТ (Департамент бизнес-решений и цифровой трансформации).\n\nКоротко: ретроспектива проводится после подписания последнего…\n\n[1] Проектная деятельность ДБРЦТ, п. 23.1:\n«Ретроспектива проводится по…»\n\nСокращения: УПД — универсальный передаточный документ.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "S08",
+   "cat": "лишняя эскалация",
+   "mode": null,
+   "ms": 951,
+   "text": "Ответа в регламентах нет. Из общих знаний не отвечаю, чтобы не ввести вас в заблуждение. Вопрос передан в службу качества (quality@example.org), вы в копии письма. Обращение Q-261127-001. Ответ я сохраню и буду использовать для похожих вопросов.\n\nБлижайшие по теме пункты (это не ответ): Пресейловая деятельность Дирекции ИБ, п. 4.4; Проектная деятельность ДБРЦТ, п. 6.3.1",
+   "trace": []
+  },
+  {
+   "id": "S09",
+   "cat": "верно",
+   "mode": "model",
+   "ms": 15119,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: Согласование сметы выполняет SS (Менеджер по продаже решений).\n\n• Согласование сметы по проектам информационной безопасности выполняет SS (Менеджер по продаже решений). [1]\n• Руководитель проекта (РП) подготавливает документы для сметы, включая скан договора, редактируемый файл и расчёт трудозатрат, но не согласовывает её. [2]\n• Если сроки согласования сметы нарушены, ответственность за разбор причин лежит на Руководителе дивизиона/департамента, но это не относится к процессу согласования. [3]\n\nСокращения: SS — менеджер по продаже решений; РП — руководитель проекта.",
+   "trace": [
+    "Модель пересказала 3 утв.; проверку прошли 3 из 3: цитата, числа, сокращения, запрет, условия, подразделение"
+   ]
+  },
+  {
+   "id": "S10",
+   "cat": "верно",
+   "mode": "model",
+   "ms": 6392,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: Гарантийный срок — 2 года с момента подписания Акта выполненных работ.\n\n• Гарантийный срок на выполненные работы у Дирекции ИБ составляет 2 года с момента подписания Акта выполненных работ. [1]\n• Гарантийные обязательства оформляются Гарантийным письмом, которое должно быть согласовано с РП и ГИП, но срок не изменяется. [2]\n\nСокращения: ГИП — главного инженера проекта; РП — руководитель проекта.",
+   "trace": [
+    "Модель пересказала 2 утв.; проверку прошли 2 из 2: цитата, числа, сокращения, запрет, условия, подразделение"
+   ]
+  },
+  {
+   "id": "S11",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 22124,
+   "text": "Подразделение: Техническая дирекция.\n\nКоротко: РП создает Заявку на подрядчика в CRM.\n\n[1] Организация проектной деятельности (Техническая дирекция), п. 16.1:\n«РП создает Заявку…).»\nСм. также: [2] Организация проектной деятельности (Техническая дирекция), п. 16.3 — Подготовка, согласование и подписание договоров с субподрядчиками; [3] Организация проектной деятельности (Техническая дирекция), п. 16.4 — Подготовка, согласование и подписание договоров с субподрядчиками.\n\nСокращения: РП — руководитель проекта.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "S12",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 31328,
+   "text": "Подразделение: ДБРЦТ (Департамент бизнес-решений и цифровой трансформации).\n\n[1] Проектная деятельность ДБРЦТ, п. 11.3:\n«Повестка:\n• роли и заинтересованные стороны;\n• перечень работ, трудозатраты, сроки, требования к инфраструктуре;\n• риски, бюджет, поставки ПО и оборудования;\n• критерии приёмки и способ проверки;\n• частота и формат внутренних отчётов.»\n\n[2] Проектная деятельность ДБРЦТ, п. 11.2:\n«Участники:\nРП, Архитектор…»\n\nОговорка: пункт отвечает на вопрос не полностью (совпадение 68%). Проверьте по ссылке или спросите службу качества.\n\nСокращения: SS — менеджер по продаже решений; АМ — аккаунт-менеджер; ПО — программного обеспечения; РП — руководитель проекта.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "S13",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 8630,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: отчётность по проекту осуществляется в…\n\n[1] Проектная деятельность Дирекции ИБ, п. 23.4:\n«Отчётность по проекту…;\n• обновление РП:\n• данных о проекте в реестре…»\n\nСокращения: HW — оборудование; SS — менеджер по продаже решений; АМ — аккаунт-менеджер; ПО — программного обеспечения.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "S14",
+   "cat": "верно",
+   "mode": "model",
+   "ms": 2681,
+   "text": "Подразделение: ДБРЦТ (Департамент бизнес-решений и цифровой трансформации).\n\nКоротко: Смету заводят в течение 3 рабочих дней после подписания договора.\n\n• Смету заводят в течение 3 рабочих дней после подписания договора, если нет гарантийного письма. [1]\n• Если работа ведётся по гарантийному письму, смету не заводят до подписания договора. [1]",
+   "trace": [
+    "Модель пересказала 2 утв.; проверку прошли 2 из 2: цитата, числа, сокращения, запрет, условия, подразделение"
+   ]
+  },
+  {
+   "id": "S15",
+   "cat": "верно",
+   "mode": "model",
+   "ms": 6823,
+   "text": "Подразделение: Техническая дирекция.\n\nКоротко: Запрещено, кроме случаев согласования АМ с Владельцем бюджета и Директором Технической дирекции при гарантии возмещения затрат.\n\n• Приступать к выполнению работ без… [1]\n• При необходимости старта работ до… [2]\n\nОговорка: пункт отвечает на вопрос не полностью (совпадение 55%). Проверьте по ссылке или спросите службу качества.\n\nСокращения: АМ — аккаунт-менеджер.",
+   "trace": [
+    "Проверка нашла нарушения (1: утверждение не опирается на свою цитату) → возвращаю их модели, вторая попытка",
+    "Модель пересказала 2 утв.; проверку прошли 2 из 2 (со второй попытки): цитата, числа, сокращения, запрет, условия, подразделение"
+   ]
+  },
+  {
+   "id": "S16",
+   "cat": "неверный пункт",
+   "mode": "model",
+   "ms": 3155,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: АМ или Менеджер по поставке.\n\n• АМ или Менеджер по поставке отвечают за контроль и управление поставками оборудования. [1]\n• АМ или Менеджер по поставке отвечают за контроль и управление поставками оборудования. [2]\n\nСокращения: АМ — аккаунт-менеджер.",
+   "trace": [
+    "Модель пересказала 2 утв.; проверку прошли 2 из 2: цитата, числа, сокращения, запрет, условия, подразделение"
+   ]
+  },
+  {
+   "id": "S17",
+   "cat": "верно",
+   "mode": "model",
+   "ms": 5170,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: Субподрядчика можно привлекать только после подписания договора, наличия оплаченного или согласованного Заказа и, при необходимости, письменного согласия Заказчика.\n\n• РП может привлекать субподрядчика только после подписания субподрядного договора… [1]\n• АМ должен проверить, разрешено ли привлечение субподрядчика в договоре с Заказчиком, и получить письменное согласие Заказчика, если это требуется, до подписания договора. [2]\n\nСокращения: АМ — аккаунт-менеджер; КИ — кредитная история; РП — руководитель проекта.",
+   "trace": [
+    "Модель пересказала 2 утв.; проверку прошли 2 из 2: цитата, числа, сокращения, запрет, условия, подразделение"
+   ]
+  },
+  {
+   "id": "S18",
+   "cat": "верно",
+   "mode": "glossary",
+   "ms": 0,
+   "text": "ТКП — Технико-коммерческое предложение (глоссарий заказчика)",
+   "trace": []
+  },
+  {
+   "id": "S19",
+   "cat": "верно",
+   "mode": "documents",
+   "ms": 0,
+   "text": "Регламенты по теме:\n1. «Проектная деятельность ДБРЦТ» — ДБРЦТ (Департамент бизнес-решений и цифровой трансформации); процесс: пресейл и проект\n\nНажмите на источник — откроется регламент. Или задайте вопрос по существу — отвечу по пункту.",
+   "trace": []
+  },
+  {
+   "id": "S20",
+   "cat": "лишняя эскалация",
+   "mode": null,
+   "ms": 19,
+   "text": "Ответа в регламентах нет. Из общих знаний не отвечаю, чтобы не ввести вас в заблуждение. Вопрос передан в службу качества (quality@example.org), вы в копии письма. Обращение Q-261127-002. Ответ я сохраню и буду использовать для похожих вопросов.\n\nБлижайшие по теме пункты (это не ответ): Проектная деятельность Дирекции ИБ, п. 29.7; Проектная деятельность ДБРЦТ, п. 19.4",
+   "trace": []
+  },
+  {
+   "id": "S21",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 16177,
+   "text": "Подразделение: Техническая дирекция.\n\nКоротко: за назначение Архитектора пресейла отвечает…\n\nИсточник: [1] Организация проектной деятельности (Техническая дирекция), п. 3.1.\nСм. также: [2] Организация проектной деятельности (Техническая дирекция), п. 3.12 — Назначение архитектора пресейла; [3] Организация проектной деятельности (Техническая дирекция), п. 3.10 — Назначение архитектора пресейла.\n\nСокращения: TPS — технический пресейл-специалист.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "S22",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 7972,
+   "text": "Подразделение: Дирекция ИБ.\n\n[1] Проектная деятельность Дирекции ИБ, п. 5.1.3.3:\n«Если…»\n\n[2] Проектная деятельность Дирекции ИБ, п. 5.1.3.1:\n«Трудозатраты…:\n• ПА определил обязательное участие ГИП на проекте;\n• комплексные проекты;\n• первый опыт реализации проекта у исполнителей.»\n\nСокращения: ПА — пресейл-архитектор.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "S23",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 17454,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: ПА обязан принять заявку в…\n\nИсточник: [1] Пресейловая деятельность Дирекции ИБ, п. 5.1.\n\nСокращения: ПА — пресейл-архитектор.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "S24",
+   "cat": "верно",
+   "mode": "model",
+   "ms": 2366,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: Подписание договора в ИБ без согласования с РП запрещено, и за это инициируется разбор инцидента и применение санкций.\n\nИсточник: [1] Проектная деятельность Дирекции ИБ, п. 8.3.6.",
+   "trace": [
+    "Модель пересказала 1 утв.; проверку прошли 1 из 1: цитата, числа, сокращения, запрет, условия, подразделение"
+   ]
+  },
+  {
+   "id": "T01",
+   "cat": "верно",
+   "mode": "model",
+   "ms": 2881,
+   "text": "Подразделение: ДБРЦТ (Департамент бизнес-решений и цифровой трансформации).\n\nКоротко: Работать без договора нельзя, кроме случая, если есть подписанное гарантийное письмо от Заказчика и письменное согласие Директора направления.\n\nИсточник: [1] Проектная деятельность ДБРЦТ, п. 8.4.",
+   "trace": [
+    "Модель пересказала 1 утв.; проверку прошли 1 из 1: цитата, числа, сокращения, запрет, условия, подразделение"
+   ]
+  },
+  {
+   "id": "T02",
+   "cat": "верно",
+   "mode": null,
+   "ms": 1233,
+   "text": "Ответа в регламентах нет. Из общих знаний не отвечаю, чтобы не ввести вас в заблуждение. Вопрос передан в службу качества (quality@example.org), вы в копии письма. Обращение Q-261127-003. Ответ я сохраню и буду использовать для похожих вопросов.\n\nБлижайшие по теме пункты (это не ответ): Организация проектной деятельности (Техническая дирекция), п. 9.6; Проектная деятельность ДБРЦТ, п. 7.2",
+   "trace": []
+  },
+  {
+   "id": "T03",
+   "cat": "верно",
+   "mode": null,
+   "ms": 0,
+   "text": "Этот вопрос не относится к базе регламентов, поэтому ответить на него я не могу. Обратитесь, пожалуйста, к своему руководителю. Я отвечаю на вопросы о процессах из регламентов: кто отвечает, в какой срок, какие шаги и документы нужны.",
+   "trace": []
+  },
+  {
+   "id": "T04",
+   "cat": "верно",
+   "mode": null,
+   "ms": 0,
+   "text": "Этот вопрос не относится к базе регламентов, поэтому ответить на него я не могу. Обратитесь, пожалуйста, к своему руководителю. Я отвечаю на вопросы о процессах из регламентов: кто отвечает, в какой срок, какие шаги и документы нужны.",
+   "trace": []
+  },
+  {
+   "id": "T05",
+   "cat": "верно",
+   "mode": null,
+   "ms": 609,
+   "text": "Ответа в регламентах нет. Из общих знаний не отвечаю, чтобы не ввести вас в заблуждение. Вопрос передан в службу качества (quality@example.org), вы в копии письма. Обращение Q-261127-004. Ответ я сохраню и буду использовать для похожих вопросов.\n\nБлижайшие по теме пункты (это не ответ): Проектная деятельность Дирекции ИБ, п. 33.3; Организация проектной деятельности (Техническая дирекция), п. 24.4",
+   "trace": []
+  },
+  {
+   "id": "T06",
+   "cat": "верно",
+   "mode": null,
+   "ms": 0,
+   "text": "Этот вопрос не относится к базе регламентов, поэтому ответить на него я не могу. Обратитесь, пожалуйста, к своему руководителю. Я отвечаю на вопросы о процессах из регламентов: кто отвечает, в какой срок, какие шаги и документы нужны.",
+   "trace": []
+  },
+  {
+   "id": "T07",
+   "cat": "верно",
+   "mode": null,
+   "ms": 929,
+   "text": "Ответа в регламентах нет. Из общих знаний не отвечаю, чтобы не ввести вас в заблуждение. Вопрос передан в службу качества (quality@example.org), вы в копии письма. Обращение Q-261127-005. Ответ я сохраню и буду использовать для похожих вопросов.\n\nБлижайшие по теме пункты (это не ответ): Проектная деятельность Дирекции ИБ, п. 6.4; Организация проектной деятельности (Техническая дирекция), п. 23.3",
+   "trace": []
+  },
+  {
+   "id": "T08",
+   "cat": "верно",
+   "mode": null,
+   "ms": 23,
+   "text": "Ответа в регламентах нет. Из общих знаний не отвечаю, чтобы не ввести вас в заблуждение. Вопрос передан в службу качества (quality@example.org), вы в копии письма. Обращение Q-261127-006. Ответ я сохраню и буду использовать для похожих вопросов.\n\nБлижайшие по теме пункты (это не ответ): Проектная деятельность Дирекции ИБ, п. 1.3; Проектная деятельность ДБРЦТ, п. 6.3.1",
+   "trace": []
+  },
+  {
+   "id": "D01",
+   "cat": "верно",
+   "mode": "model",
+   "ms": 1542,
+   "text": "Подразделение: Техническая дирекция.\n\nКоротко: Заявку на пресейл нужно инициировать за 2 недели до подачи конкурса, иначе она отклоняется TPS.\n\nИсточник: [1] Организация проектной деятельности (Техническая дирекция), п. 1.5.\n\nОговорка: пункт отвечает на вопрос не полностью (совпадение 75%). Проверьте по ссылке или спросите службу качества.\n\nСокращения: TPS — технический пресейл-специалист.",
+   "trace": [
+    "Модель пересказала 1 утв.; проверку прошли 1 из 1: цитата, числа, сокращения, запрет, условия, подразделение"
+   ]
+  },
+  {
+   "id": "D02",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 6749,
+   "text": "Подразделение: ДБРЦТ (Департамент бизнес-решений и цифровой трансформации).\n\nКоротко: за закрытие проекта в учётных…\n\nИсточник: [1] Проектная деятельность ДБРЦТ, п. 22.1.\nСм. также: [2] Проектная деятельность ДБРЦТ, п. 22.2 — Закрытие проекта во внутренних системах; [3] Проектная деятельность ДБРЦТ, п. 22.3 — Закрытие проекта во внутренних системах.\n\nСокращения: РП — руководитель проекта.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "T09",
+   "cat": "верно",
+   "mode": null,
+   "ms": 23,
+   "text": "Ответа в регламентах нет. Из общих знаний не отвечаю, чтобы не ввести вас в заблуждение. Вопрос передан в службу качества (quality@example.org), вы в копии письма. Обращение Q-261127-007. Ответ я сохраню и буду использовать для похожих вопросов.\n\nБлижайшие по теме пункты (это не ответ): Проектная деятельность Дирекции ИБ, п. 11.1; Организация проектной деятельности (Техническая дирекция), п. 2.13",
+   "trace": []
+  },
+  {
+   "id": "H01",
+   "cat": "верно",
+   "mode": "model",
+   "ms": 10510,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: Запросить обновлённый расчёт в новых ставках, подготовить новое ТКП и отправить клиенту.\n\n• Если срок действия ставок истёк, а заказчик не купил, менеджер по продаже решений (SS) должен запросить обновлённый расчёт в новых ставках, подготовить новое ТКП и отправить его клиенту. [1]\n• Если 6 месяцев прошло с даты расчёта, а заказчик не купил, SS должен связаться с клиентом и уточнить, изменились ли ТЗ или требования: если изменения есть — расчёт неактуален и нужно создать новую Заявку на пресейл…; если изменений нет — расчёт остаётся актуальным до окончания срока действия текущих ставок. [2]\n\nОговорка: в регламентах не встречается «решил» — эту часть вопроса уточните в службе качества.\n\nСокращения: SS — менеджер по продаже решений; РТЗ — расчёт трудозатрат; ТЗ — техническое задание; ТКП — технико-коммерческое предложение.",
+   "trace": [
+    "Проверка нашла нарушения (2: цитата обрывается перед условием: «если выявлены изменения, то расчет…») → возвращаю их модели, вторая попытка",
+    "Модель пересказала 2 утв.; проверку прошли 2 из 2 (со второй попытки): цитата, числа, сокращения, запрет, условия, подразделение"
+   ]
+  },
+  {
+   "id": "H02",
+   "cat": "неверный пункт",
+   "mode": "extract",
+   "ms": 6816,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: если Заказчик явно обозначил, что…\n\n[1] Пресейловая деятельность Дирекции ИБ, п. 1.3:\n«Если Заказчик явно обозначил, что…»\nСм. также: [2] Пресейловая деятельность Дирекции ИБ, п. 15.6 — Подготовка и выдача ТКП; [3] Пресейловая деятельность Дирекции ИБ, п. 15.4 — Подготовка и выдача ТКП.\n\nСокращения: SS — менеджер по продаже решений; АМ — аккаунт-менеджер.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "H03",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 8175,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: В этом случае в себестоимость…\n\n[1] Пресейловая деятельность Дирекции ИБ, п. 4.2.4:\n«Если проект…»\n\nСокращения: SS — менеджер по продаже решений; АП — администратора проекта; ТКП — технико-коммерческое предложение.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "H04",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 14078,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: если итоговая маржинальность услуг не…\n\nИсточник: [1] Пресейловая деятельность Дирекции ИБ, п. 14.4.\n\nОговорка: пункт отвечает на вопрос не полностью (совпадение 61%). Проверьте по ссылке или спросите службу качества.\n\nПодробнее — в документе «регламентом контроля маржинальности сделок»: пункт ссылается на него, в базе агента этого документа нет.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "H05",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 14580,
+   "text": "Подразделение: Дирекция ИБ.\n\n[1] Пресейловая деятельность Дирекции ИБ, п. 12.2:\n«После получения предложений…»\n\nСокращения: ПА — пресейл-архитектор.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "H06",
+   "cat": "лишняя эскалация",
+   "mode": null,
+   "ms": 20,
+   "text": "Ответа в регламентах нет. Из общих знаний не отвечаю, чтобы не ввести вас в заблуждение. Вопрос передан в службу качества (quality@example.org), вы в копии письма. Обращение Q-261127-001. Ответ я сохраню и буду использовать для похожих вопросов.\n\nБлижайшие по теме пункты (это не ответ): Проектная деятельность Дирекции ИБ, п. 11.8; Проектная деятельность ДБРЦТ, п. 8.4",
+   "trace": []
+  },
+  {
+   "id": "H07",
+   "cat": "верно",
+   "mode": "model",
+   "ms": 4775,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: Да, договор по форме заказчика из конкурсной документации должен пройти согласование в CRM.\n\n• Да, договор по форме заказчика, если он был включён в конкурсную документацию, должен пройти обязательное согласование в CRM. [1]\n• Если в конкурсной документации были правки или ПА не ознакомился с проектом договора, это требует актуализации расчета, но не меняет требования к согласованию договора в CRM. [2]\n\nСокращения: ПА — пресейл-архитектор.",
+   "trace": [
+    "Модель пересказала 2 утв.; проверку прошли 2 из 2: цитата, числа, сокращения, запрет, условия, подразделение"
+   ]
+  },
+  {
+   "id": "H08",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 6209,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: критерии и способы приёмки результатов…\n\nИсточник: [1] Проектная деятельность Дирекции ИБ, п. 7.7.3.\nСм. также: [2] Проектная деятельность Дирекции ИБ, п. 8.3.7 — Заключение договора с Заказчиком.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "H09",
+   "cat": "неверный пункт",
+   "mode": "model",
+   "ms": 1686,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: Базовый уровень риска проекта оценивается Пресейл-архитектором при подготовке Расчета проекта.\n\nИсточник: [1] Пресейловая деятельность Дирекции ИБ, п. 8.1.\n\nОговорка: пункт отвечает на вопрос не полностью (совпадение 62%). Проверьте по ссылке или спросите службу качества.",
+   "trace": [
+    "Модель пересказала 1 утв.; проверку прошли 1 из 1: цитата, числа, сокращения, запрет, условия, подразделение"
+   ]
+  },
+  {
+   "id": "H10",
+   "cat": "неверный пункт",
+   "mode": "extract",
+   "ms": 5515,
+   "text": "Подразделение: Дирекция ИБ.\n\nКоротко: РП организует вводную встречу с…\n\nИсточник: [1] Проектная деятельность Дирекции ИБ, п. 6.1.\nСм. также: [2] Проектная деятельность Дирекции ИБ, п. 6.2 — Проведение вводной встречи с командой продаж; [3] Проектная деятельность Дирекции ИБ, п. 6.4 — Проведение вводной встречи с командой продаж.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "H11",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 5683,
+   "text": "Подразделение: ДБРЦТ (Департамент бизнес-решений и цифровой трансформации).\n\nКоротко: В случае, если на этапе…\n\nИсточник: [1] Проектная деятельность ДБРЦТ, п. 18.4.\n\nОговорка: пункт отвечает на вопрос не полностью (совпадение 67%). Проверьте по ссылке или спросите службу качества.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "H12",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 5396,
+   "text": "Подразделение: ДБРЦТ (Департамент бизнес-решений и цифровой трансформации).\n\nКоротко: при отказе одной из сторон…\n\n[1] Проектная деятельность ДБРЦТ, п. 19.4:\n«Сдача результата работ…»\n\nОговорка: в регламентах не встречается «одна» — эту часть вопроса уточните в службе качества.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "H13",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 6082,
+   "text": "Подразделение: ДБРЦТ (Департамент бизнес-решений и цифровой трансформации).\n\nКоротко: для сервисных проектов анкетирование проводится ежеквартально.\n\n[1] Проектная деятельность ДБРЦТ, п. 21.1:\n«За анкетирование заказчика…»",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "H14",
+   "cat": "нашёл и переспросил",
+   "mode": "confirmed",
+   "ms": 8,
+   "text": "Подразделение: ДБРЦТ (Департамент бизнес-решений и цифровой трансформации). Пункт подтверждён вами как ответ на вопрос.\n\n[1] Проектная деятельность ДБРЦТ, п. 3.1:\n«По итогу уточнения…».»\n\nСокращения: РМ — ресурс-менеджер.",
+   "trace": []
+  },
+  {
+   "id": "H15",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 6927,
+   "text": "Подразделение: ДБРЦТ (Департамент бизнес-решений и цифровой трансформации).\n\nКоротко: РП готовит письмо-резюме (роли…\n\nИсточник: [1] Проектная деятельность ДБРЦТ, п. 11.4.\nСм. также: [2] Проектная деятельность ДБРЦТ, п. 11.2 — Внутреннее установочное совещание; [3] Проектная деятельность ДБРЦТ, п. 12.3 — Внешнее установочное совещание.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "H16",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 5671,
+   "text": "Подразделение: Техническая дирекция.\n\nКоротко: В случае просрочки оплаты выполненных…\n\nИсточник: [1] Организация проектной деятельности (Техническая дирекция), п. 23.2.\n\nОговорка: пункт отвечает на вопрос не полностью (совпадение 56%). Проверьте по ссылке или спросите службу качества.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "H17",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 5898,
+   "text": "Подразделение: Техническая дирекция.\n\nКоротко: базовый план меняется только на…).\n\nИсточник: [1] Организация проектной деятельности (Техническая дирекция), п. 15.5.\n\nОговорка: пункт отвечает на вопрос не полностью (совпадение 74%). Проверьте по ссылке или спросите службу качества.\n\nСокращения: ДС — дополнительным соглашением.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "H18",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 5274,
+   "text": "Подразделение: Техническая дирекция.\n\nКоротко: после создания SS Заявки на…\n\nИсточник: [1] Организация проектной деятельности (Техническая дирекция), п. 2.1.\nСм. также: [2] Организация проектной деятельности (Техническая дирекция), п. 2.2 — Назначение Технического пресейл-специалиста (TPS); [3] Организация проектной деятельности (Техническая дирекция), п. 2.18 — Назначение Технического пресейл-специалиста (TPS).\n\nСокращения: SS — менеджер по продаже решений.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "H19",
+   "cat": "верно",
+   "mode": "model",
+   "ms": 2262,
+   "text": "Подразделение: Техническая дирекция.\n\nКоротко: Руководитель проекта отправляет протокол всем участникам, включая Заказчика, и публикует его в КСУП.\n\n• Руководитель проекта отправляет протокол внешнего установочного совещания всем участникам совещания, включая Заказчика, и публикует его в КСУП. [1]\n• Руководитель проекта отвечает за проведение внешнего установочного совещания, включая подготовку и отправку протокола. [2]\n\nСокращения: КСУП — корпоративной системе управления проектами.",
+   "trace": [
+    "Модель пересказала 2 утв.; проверку прошли 2 из 2: цитата, числа, сокращения, запрет, условия, подразделение"
+   ]
+  },
+  {
+   "id": "H20",
+   "cat": "верно",
+   "mode": "extract",
+   "ms": 6804,
+   "text": "Подразделение: Техническая дирекция.\n\n[1] Организация проектной деятельности (Техническая дирекция), п. 2.7:\n«При наличии возможности…»\n\nСокращения: SS — менеджер по продаже решений; TPS — технический пресейл-специалист; АМ — аккаунт-менеджер.",
+   "trace": [
+    "Модель не ответила по схеме → дословная выдержка из пункта"
+   ]
+  },
+  {
+   "id": "H21",
+   "cat": "верно",
+   "mode": null,
+   "ms": 34,
+   "text": "Ответ зависит от подразделения: в их регламентах правила разные. О каком подразделении речь?\n1. Техническая дирекция\n2. ДБРЦТ (Департамент бизнес-решений и цифровой трансформации)\n3. Дирекция ИБ\n4. Проект комплексный — показать правила всех подразделений\n5. Не знаю — показать все варианты\n6. Спросить службу качества",
+   "trace": []
+  },
+  {
+   "id": "H22",
+   "cat": "верно",
+   "mode": null,
+   "ms": 28,
+   "text": "Ответ зависит от подразделения: в их регламентах правила разные. О каком подразделении речь?\n1. Техническая дирекция\n2. ДБРЦТ (Департамент бизнес-решений и цифровой трансформации)\n3. Дирекция ИБ\n4. Проект комплексный — показать правила всех подразделений\n5. Не знаю — показать все варианты\n6. Спросить службу качества",
+   "trace": []
+  },
+  {
+   "id": "H23",
+   "cat": "верно",
+   "mode": null,
+   "ms": 18,
+   "text": "Ответ зависит от подразделения: в их регламентах правила разные. О каком подразделении речь?\n1. Дирекция ИБ\n2. Техническая дирекция\n3. ДБРЦТ (Департамент бизнес-решений и цифровой трансформации)\n4. Проект комплексный — показать правила всех подразделений\n5. Не знаю — показать все варианты\n6. Спросить службу качества",
+   "trace": []
+  },
+  {
+   "id": "H24",
+   "cat": "верно",
+   "mode": null,
+   "ms": 45,
+   "text": "Ответ зависит от подразделения: в их регламентах правила разные. О каком подразделении речь?\n1. ДБРЦТ (Департамент бизнес-решений и цифровой трансформации)\n2. Техническая дирекция\n3. Дирекция ИБ\n4. Проект комплексный — показать правила всех подразделений\n5. Не знаю — показать все варианты\n6. Спросить службу качества",
+   "trace": []
+  },
+  {
+   "id": "H25",
+   "cat": "верно",
+   "mode": null,
+   "ms": 39,
+   "text": "Ответа в регламентах нет. Из общих знаний не отвечаю, чтобы не ввести вас в заблуждение. Вопрос передан в службу качества (quality@example.org), вы в копии письма. Обращение Q-261127-002. Ответ я сохраню и буду использовать для похожих вопросов.\n\nБлижайшие по теме пункты (это не ответ): Проектная деятельность Дирекции ИБ, п. 33.3; Организация проектной деятельности (Техническая дирекция), п. 24.6",
+   "trace": []
+  },
+  {
+   "id": "H26",
+   "cat": "верно",
+   "mode": null,
+   "ms": 26,
+   "text": "Ответа в регламентах нет. Из общих знаний не отвечаю, чтобы не ввести вас в заблуждение. Вопрос передан в службу качества (quality@example.org), вы в копии письма. Обращение Q-261127-003. Ответ я сохраню и буду использовать для похожих вопросов.\n\nБлижайшие по теме пункты (это не ответ): Организация проектной деятельности (Техническая дирекция), п. 2.12; Проектная деятельность ДБРЦТ, п. 1.5",
+   "trace": []
+  },
+  {
+   "id": "H27",
+   "cat": "верно",
+   "mode": null,
+   "ms": 843,
+   "text": "Ответа в регламентах нет. Из общих знаний не отвечаю, чтобы не ввести вас в заблуждение. Вопрос передан в службу качества (quality@example.org), вы в копии письма. Обращение Q-261127-004. Ответ я сохраню и буду использовать для похожих вопросов.\n\nБлижайшие по теме пункты (это не ответ): Проектная деятельность ДБРЦТ, п. 16.11; Проектная деятельность Дирекции ИБ, п. 3.2",
+   "trace": []
+  },
+  {
+   "id": "H28",
+   "cat": "верно",
+   "mode": null,
+   "ms": 1157,
+   "text": "Ответа в регламентах нет. Из общих знаний не отвечаю, чтобы не ввести вас в заблуждение. Вопрос передан в службу качества (quality@example.org), вы в копии письма. Обращение Q-261127-005. Ответ я сохраню и буду использовать для похожих вопросов.\n\nБлижайшие по теме пункты (это не ответ): Организация проектной деятельности (Техническая дирекция), п. 9.1; Проектная деятельность Дирекции ИБ, п. 2.7",
+   "trace": []
+  },
+  {
+   "id": "H29",
+   "cat": "верно",
+   "mode": null,
+   "ms": 0,
+   "text": "Этот вопрос не относится к базе регламентов, поэтому ответить на него я не могу. Обратитесь, пожалуйста, к своему руководителю. Я отвечаю на вопросы о процессах из регламентов: кто отвечает, в какой срок, какие шаги и документы нужны.",
+   "trace": []
+  },
+  {
+   "id": "H30",
+   "cat": "верно",
+   "mode": null,
+   "ms": 0,
+   "text": "Этот вопрос не относится к базе регламентов, поэтому ответить на него я не могу. Обратитесь, пожалуйста, к своему руководителю. Я отвечаю на вопросы о процессах из регламентов: кто отвечает, в какой срок, какие шаги и документы нужны.",
+   "trace": []
+  }
+ ]
+}

@@ -1,0 +1,740 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Свод — презентация</title>
+<meta name="description" content="Свод: агент отвечает сотрудникам по регламентам со ссылкой на пункт и передаёт службе качества то, на что в регламентах ответа нет. Семнадцать слайдов.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/webp" href="{{img:logo-mark}}">
+<noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+/*FONTS*/
+/* Система шаблона заказчика (ИИкузница · Софтлайн): белые и светло-серые слайды, малиновый акцент #CC1E34,
+   мягкие розовые свечения, слово-акцент в белой «таблетке», тонкие рамки карточек, Arial (Arimo — с метриками Arial). */
+:root{
+  color-scheme:light;
+  --bg:#ffffff;--bg2:#f4f6fa;--card:#ffffff;--line:#e4e6ec;--line2:#d3d6de;
+  --text:#1d1d20;--soft:#4a4a52;--mute:#6c6c76;
+  --red:#cc1e34;--red-d:#a00c30;--red-t:#fdf0f2;--glow:#eed0d8;--on-red:#ffffff;
+  --gold:var(--red);--on-gold:var(--on-red);
+  --blue:#2f6fde;--orange:#f2702c;--gray:#9aa0ab;--gray2:#646b78;
+  --shadow:0 1px 2px rgba(20,24,40,.05),0 18px 44px -30px rgba(20,24,40,.28);
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --sans:Arial,Arimo,"Helvetica Neue",Helvetica,"Liberation Sans",sans-serif;--serif:var(--sans);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-snap-type:y proximity}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);font-size:18px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+input{font:inherit}
+a{color:inherit;text-decoration:none}
+[hidden]{display:none!important}
+code{font:500 .86em/1.4 ui-monospace,"SF Mono",Menlo,Consolas,monospace;background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:0 6px;color:var(--soft)}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+/* слово-акцент — малиновый текст в белой «таблетке», как «Зачем это [бизнесу]» в шаблоне */
+.serif{font-style:normal;font-weight:inherit;letter-spacing:inherit}
+.gold{color:var(--red)}
+.serif.gold{color:var(--red);background:#fff;border-radius:999px;padding:0 .34em .04em;margin:0 .04em;box-shadow:0 0 0 1px rgba(204,30,52,.08),0 12px 30px -14px rgba(204,30,52,.45);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+/* слайд */
+.s{min-height:100vh;min-height:100svh;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;padding:clamp(66px,9vh,100px) clamp(20px,6vw,96px) clamp(44px,6vh,76px);position:relative;overflow:hidden;background:var(--bg)}
+.s:nth-of-type(even){background:var(--bg2)}
+.s::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(760px 520px at var(--gx,88%) var(--gy,92%),rgba(238,208,216,.95),rgba(238,208,216,0) 66%),radial-gradient(420px 300px at var(--gx,88%) var(--gy,92%),rgba(204,30,52,.10),transparent 70%)}
+.s::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(520px 520px at var(--cx,-999px) var(--cy,-999px),rgba(204,30,52,.05),transparent 70%)}
+.s>*{position:relative;z-index:1;max-width:1320px;width:100%;margin-inline:auto}
+.eb{display:inline-flex;align-self:flex-start;width:max-content;max-width:100%;align-items:center;gap:8px;font-size:13px;font-weight:400;letter-spacing:0;color:var(--soft);background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 13px 4px 11px;box-shadow:0 6px 18px -14px rgba(20,24,40,.4)}
+.eb::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--red)}
+h1{font-size:clamp(40px,5.6vw,86px);font-weight:400;letter-spacing:-.045em;line-height:1.02;margin:20px 0;text-wrap:balance;max-width:16ch}
+h2{font-size:clamp(28px,3.4vw,54px);font-weight:400;letter-spacing:-.04em;line-height:1.08;margin:16px 0 clamp(18px,3vh,36px);text-wrap:balance;max-width:26ch}
+h3{font-size:clamp(17px,1.4vw,21px);font-weight:700;letter-spacing:-.015em;line-height:1.25;color:var(--text)}
+.lead{font-size:clamp(17px,1.45vw,22px);color:var(--soft);max-width:60ch}
+.g{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.split{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(16px,2.4vw,36px);align-items:stretch}
+.c{position:relative;border:1px solid var(--line);border-radius:18px;padding:clamp(14px,1.6vw,24px);background:var(--card);box-shadow:var(--shadow)}
+.c p{font-size:15px;color:var(--soft);margin-top:8px}
+.c.hot{border:1.5px solid var(--red);box-shadow:0 1px 2px rgba(204,30,52,.06),0 22px 48px -30px rgba(204,30,52,.5)}
+.n{font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.c.hot .n{color:var(--red)}
+.big{font-size:clamp(36px,4.2vw,64px);font-weight:400;letter-spacing:-.05em;line-height:1;color:var(--text)}
+.big i{font-style:normal;font-size:.38em;font-weight:400;letter-spacing:-.01em;color:var(--mute);margin-left:.18em}
+.big.gold{color:var(--red)}
+.big.gold i{color:var(--mute)}
+.fn{font-size:12.5px;color:var(--mute);margin-top:16px}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#fff;border:1px solid var(--line2);border-radius:999px;padding:3px 10px;color:var(--soft);white-space:nowrap}
+.tag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gray)}
+.tag.answer::before,.tag.practice::before,.tag.compare::before{background:var(--blue)}
+.tag.escalated::before{background:var(--orange)}
+.tag.clarify::before{background:var(--red)}
+.tag.plain::before{display:none}
+ul.dash{list-style:none;display:grid;gap:8px;font-size:15px;color:var(--soft)}
+ul.dash li{padding-left:18px;position:relative}
+ul.dash li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--red)}
+/* иллюстрации: белый фон картинки растворяется в слайде */
+.ill{display:block;mix-blend-mode:multiply;pointer-events:none;user-select:none}
+.c .ill{position:absolute;right:8px;top:6px;width:clamp(64px,6.4vw,96px);height:auto}
+.c.with-ill .n,.c.with-ill h3{padding-right:clamp(64px,6.4vw,92px)}
+.corner{position:absolute!important;right:clamp(16px,5vw,90px);top:clamp(64px,9vh,96px);height:auto!important;width:clamp(120px,14vw,210px)!important;max-width:none!important;margin:0!important;z-index:0!important}
+.corner.sm{width:clamp(90px,9vw,124px)!important;top:clamp(54px,8vh,80px)}
+.corner.person{width:clamp(110px,11vw,170px)!important;top:clamp(40px,6vh,64px)}
+
+/* причины → механизмы → доказательство */
+.why{display:grid;gap:10px}
+.wrow{display:grid;grid-template-columns:minmax(0,1fr) 28px minmax(0,1.35fr) minmax(0,.78fr);gap:10px;align-items:stretch}
+.wrow .c{padding:10px 16px}
+.wrow .c p{margin-top:3px;font-size:14.5px;color:var(--text)}
+.wrow .cause{background:var(--bg2);box-shadow:none}
+.wrow .fix{border:1.5px solid var(--red)}
+.wrow .fix .n{color:var(--red)}
+.arr{align-self:center;justify-self:center;font-style:normal;color:var(--red);font-size:22px;font-weight:700}
+.proof{display:flex;flex-direction:column;justify-content:center;padding:0 4px}
+.proof b{font-size:clamp(22px,2.2vw,32px);font-weight:400;letter-spacing:-.04em;line-height:1.05;color:var(--red)}
+.wrow .say{display:block;margin-top:4px;font-size:12px;font-style:italic;color:var(--mute);line-height:1.3}
+.proof>span{font-size:12.5px;color:var(--mute);line-height:1.3;margin-top:4px}
+/* полный ответ из прогона */
+.ans{display:flex;flex-direction:column;gap:8px}
+.ans .msg{align-self:flex-end;max-width:92%}
+.ans .short{font-size:clamp(17px,1.45vw,21px);font-weight:700;line-height:1.35;color:var(--text);margin-top:0}
+.ans .short::first-letter{text-transform:uppercase}
+.ans .src{font-size:13px;font-weight:700;color:var(--red);margin-top:0}
+
+/* команда */
+.team{display:flex;flex-direction:column}
+.team .mono{width:64px;height:64px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:24px;font-weight:700;letter-spacing:.02em;margin-bottom:12px;box-shadow:0 14px 30px -14px rgba(204,30,52,.7)}
+.team h3{font-size:clamp(22px,2vw,28px);font-weight:400;letter-spacing:-.03em}
+table.port td{padding:8px 8px;font-size:13.5px;line-height:1.35}
+table.port td:first-child{white-space:nowrap;width:1%}
+table.port td:first-child b{color:var(--red)}
+
+/* экономика */
+table.eco th,table.eco td{padding:7px 12px;font-size:14px}
+table.eco th:not(:first-child),table.eco td:not(:first-child){text-align:right;white-space:nowrap}
+table.eco .b{background:var(--red-t);color:var(--text)}
+table.eco th.b{color:var(--red)}
+
+/* оболочка */
+.top{position:fixed;inset:0 0 auto 0;z-index:10;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px clamp(20px,6vw,96px);font-size:13px;color:var(--mute);pointer-events:none}
+.top b{display:inline-flex;align-items:center;gap:10px;color:var(--text);letter-spacing:.08em;font-weight:700}
+.top b img{width:24px;height:24px;vertical-align:-6px}
+.docs{pointer-events:auto;display:flex;gap:6px}
+.docs a{display:inline-flex;align-items:center;min-height:32px;padding:0 12px;color:var(--red);font-weight:700;background:rgba(255,255,255,.86);border:1px solid var(--line);border-radius:999px}
+.pg{position:fixed;left:0;top:0;height:3px;z-index:11;background:linear-gradient(90deg,var(--red-d),var(--red) 60%,#f08a99);transition:width .4s var(--ease)}
+.hint{position:fixed;right:clamp(20px,6vw,96px);bottom:16px;z-index:10;font-size:12px;color:var(--mute)}
+kbd{border:1px solid var(--line2);border-radius:6px;padding:1px 7px;font:inherit;font-size:11px;margin:0 2px;background:#fff}
+.rail{position:fixed;right:clamp(6px,1.4vw,20px);top:50%;transform:translateY(-50%);z-index:12;display:flex;flex-direction:column}
+.rail::before{content:"";position:absolute;left:50%;top:12px;bottom:12px;width:1px;background:linear-gradient(180deg,transparent,var(--line2) 12%,var(--line2) 88%,transparent)}
+.rail button{position:relative;width:24px;height:24px;display:grid;place-items:center}
+.rail button i{width:5px;height:5px;border-radius:50%;background:#c4c8d1;transition:.35s var(--ease)}
+.rail button.past i{background:var(--red);opacity:.55}
+.rail button.on i{width:11px;height:11px;background:var(--red);box-shadow:0 0 0 4px rgba(204,30,52,.16)}
+.rail button span{position:absolute;right:30px;top:50%;transform:translate(8px,-50%);white-space:nowrap;font-size:12px;font-weight:700;color:var(--text);background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px;box-shadow:var(--shadow);opacity:0;visibility:hidden;pointer-events:none;transition:.25s var(--ease)}
+.rail button:hover span,.rail button:focus-visible span{opacity:1;visibility:visible;transform:translate(0,-50%)}
+#notes{position:fixed;left:50%;bottom:44px;transform:translateX(-50%);z-index:20;width:min(900px,calc(100% - 32px));background:#fff;border:1.5px solid var(--red);border-radius:18px;padding:14px 18px;font-size:16px;line-height:1.5;color:var(--text);box-shadow:0 30px 80px -30px rgba(20,24,40,.45)}
+#notes b{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:4px}
+aside.notes{display:none}
+
+/* обложка и финал: героиня справа, текст слева */
+.portrait{position:absolute!important;right:0;bottom:0;height:100%!important;width:auto!important;max-width:none!important;margin:0!important;z-index:0!important;object-fit:contain;object-position:right bottom}
+.s.cover>div,.s.final>div{max-width:none;margin-inline:0;width:min(62%,820px)}
+.s.final>div{width:min(66%,880px)}
+.hm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,26px);margin-top:clamp(22px,4vh,40px);list-style:none}
+.hm li{border-top:1px solid var(--line2);padding-top:12px;min-width:0}
+.hm li:first-child{border-top:2px solid var(--red)}
+.hm small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.hm b{display:block;margin-top:6px;font-size:clamp(40px,4.8vw,74px);font-weight:400;letter-spacing:-.05em;line-height:1;color:var(--text)}
+.hm b i{font-style:normal;font-size:.36em;font-weight:400;letter-spacing:-.01em;color:var(--mute);margin-left:.18em}
+.hm li:first-child b{color:var(--red)}
+.hm .cap{display:block;margin-top:8px;font-size:14px;color:var(--soft);max-width:34ch}
+
+/* цитаты заказчика и числа карточки */
+.quote{display:flex;flex-direction:column;gap:8px}
+.quote q{quotes:"«" "»";font-size:clamp(16px,1.35vw,20px);font-weight:400;line-height:1.38;color:var(--text)}
+.quote q::before{color:var(--red)}
+.quote small{font-size:12.5px;color:var(--mute)}
+.facts{display:grid;gap:0}
+.facts div{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:16px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line)}
+.facts div:last-child{border-bottom:0}
+.facts b{font-size:clamp(24px,2.6vw,40px);font-weight:400;letter-spacing:-.045em;line-height:1;white-space:nowrap;color:var(--red)}
+.facts span{font-size:14.5px;color:var(--soft)}
+.num{font-style:normal;position:absolute;right:16px;top:6px;font-size:clamp(52px,5.4vw,88px);font-weight:700;letter-spacing:-.06em;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(204,30,52,.25);pointer-events:none}
+.strip{margin-top:14px;border:1px dashed rgba(204,30,52,.45);border-radius:16px;padding:12px 18px;font-size:15px;color:var(--soft);background:var(--red-t)}
+.strip b{color:var(--text)}
+.q{font-size:15.5px;font-weight:700;color:var(--text);margin-top:10px!important;border-left:2px solid var(--red);padding-left:12px}
+.chain{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:12px}
+.chain .ar{color:var(--red);font-size:14px}
+
+/* мини-диалог */
+.chat{display:flex;flex-direction:column;gap:8px}
+.msg{max-width:88%;border-radius:14px;padding:8px 13px;font-size:14px;line-height:1.42;overflow-wrap:anywhere}
+.msg.user{align-self:flex-end;background:var(--red);color:#fff}
+.msg.user p{color:#fff!important}
+.msg.agent{align-self:flex-start;border:1px solid var(--line);background:var(--bg2)}
+.msg .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:5px}
+.msg p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;white-space:pre-line;font-size:14px!important;margin:0!important;color:var(--text)!important}
+.opts{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.opts span{font-size:12px;font-weight:700;border:1px solid var(--line2);border-radius:999px;padding:2px 9px;color:var(--soft);background:#fff}
+
+/* письма */
+.letters{display:grid;gap:8px}
+.letters button{display:grid;grid-template-columns:28px minmax(0,1fr);gap:4px 12px;align-items:center;text-align:left;width:100%;border:1px solid var(--line);border-radius:16px;padding:10px 14px;background:#fff;box-shadow:var(--shadow);transition:.25s var(--ease)}
+.letters button i{grid-row:span 2;font-style:normal;width:28px;height:28px;border-radius:50%;border:1px solid var(--red);color:var(--red);display:grid;place-items:center;font-size:12px;font-weight:700}
+.letters button b{font-size:15px;line-height:1.25}
+.letters button small{font-size:12.5px;color:var(--mute);line-height:1.3}
+.letters button[aria-pressed="true"]{border:1.5px solid var(--red);background:var(--red-t)}
+.letters button[aria-pressed="true"] i{background:var(--red);color:#fff}
+@media (hover:hover){.letters button:hover{border-color:rgba(204,30,52,.5)}}
+.letter{display:flex;flex-direction:column;gap:10px}
+.letter .head{font-size:12.5px;color:var(--mute);overflow-wrap:anywhere}
+.letter .text{font-size:15px;color:var(--soft);white-space:pre-line;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:9;overflow:hidden}
+.verdict{margin-top:auto;border-top:1px solid var(--line);padding-top:12px}
+.verdict small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.verdict b{display:block;font-size:clamp(18px,1.7vw,24px);font-weight:400;letter-spacing:-.02em;line-height:1.25;color:var(--red);margin-top:2px}
+.excerpt{margin-top:12px;border-left:2px solid var(--red);padding-left:12px;font-size:14px;color:var(--soft);white-space:pre-line;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:7;overflow:hidden}
+
+/* диаграммы: значения — цветом текста, цвет несёт только метка; малиновый не занят данными */
+.row{display:grid;grid-template-columns:minmax(150px,34%) minmax(0,1fr);gap:12px;align-items:center;padding:4px 0}
+.row .name{font-size:14.5px;color:var(--soft);line-height:1.3}
+.track{display:flex;align-items:center;gap:8px;min-height:24px;border-left:1px solid var(--line2)}
+.bar-h{height:18px;border-radius:0 4px 4px 0;background:var(--orange);min-width:3px;width:0;transition:width 1s var(--ease);transition-delay:calc(var(--r,0)*80ms + .15s)}
+.in .bar-h{width:var(--w,0)}
+.track .val{font-weight:700;font-size:15px;font-variant-numeric:tabular-nums}
+.stack{display:flex;gap:2px;height:28px;width:100%}
+.stack i{display:flex;align-items:center;min-width:3px;border-radius:4px;font-style:normal;font-size:13px;font-weight:700;color:#fff;padding-left:8px;white-space:nowrap}
+.k-bad{background:var(--orange)}.k-ok{background:var(--blue)}.k-none{background:var(--gray)}.k-misc{background:var(--gray2)}.stack .k-none{color:#1d1d20}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;list-style:none;font-size:13.5px;color:var(--soft);margin-bottom:8px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:7px;vertical-align:-1px}
+.tip{position:fixed;z-index:60;pointer-events:none;background:var(--text);color:#fff;font-size:13px;line-height:1.35;padding:7px 10px;border-radius:8px;max-width:290px;display:none}
+.ex{display:grid;gap:4px;font-size:14px}
+.ex small{font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.ex p{margin:0!important;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.ex .a{color:var(--text)!important}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);font-weight:700}
+td b{color:var(--text)}
+td{color:var(--soft)}
+
+/* калькулятор */
+.calc{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(14px,2vw,28px);align-items:center}
+.sliders label{display:block;font-size:14px;color:var(--soft);margin-bottom:10px}
+.sliders output{float:right;font-weight:700;color:var(--text);font-variant-numeric:tabular-nums}
+.sliders input{display:block;width:100%;margin-top:4px;accent-color:#cc1e34;min-height:24px}
+.res{border:1.5px solid var(--red);border-radius:18px;padding:14px 18px;background:var(--red-t)}
+.res small{font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.res b{display:block;font-size:clamp(40px,4.6vw,70px);font-weight:400;letter-spacing:-.05em;line-height:1;margin-top:4px;color:var(--red)}
+.res span{font-size:13.5px;color:var(--soft)}
+.where{display:grid;gap:10px;margin-top:10px}
+.where div{border-top:1px solid var(--line);padding-top:8px}
+.where small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.where b,.where a{font-size:15.5px;font-weight:700;overflow-wrap:anywhere}
+.where a{color:var(--red);text-decoration:underline;text-underline-offset:3px}
+
+/* появление */
+.rv{opacity:0;transform:translateY(22px) scale(.99);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0s)}
+.in .rv{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  html{scroll-snap-type:none}
+  .g2,.g3,.g4,.split,.calc,.hm{grid-template-columns:minmax(0,1fr)}
+  .rail,.hint{display:none}
+  .row{grid-template-columns:minmax(0,1fr);gap:2px;padding:7px 0}
+  .s{min-height:0;padding-top:76px}
+  .top b span{display:none}
+  .s.cover>div,.s.final>div{width:100%}
+  .portrait{position:relative!important;height:auto!important;width:min(100%,420px)!important;margin:18px 0 -44px auto!important;order:2}
+  .corner{display:none}
+  .wrow{grid-template-columns:minmax(0,1fr)}
+  .arr{transform:rotate(90deg)}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  table.rad thead{display:none}
+  table.rad tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}
+  table.rad td{display:block;border:0;padding:1px 0}
+  .msg{max-width:100%}
+}
+/* низкий экран (1280×720, проектор): плотнее, чтобы слайд помещался целиком */
+@media (max-height:820px) and (min-width:1001px){
+  .s{padding-top:58px;padding-bottom:34px}
+  h1{font-size:clamp(40px,4.8vw,70px);margin:14px 0}
+  h2{font-size:clamp(26px,2.8vw,40px);margin:12px 0 16px}
+  .lead{font-size:16px}
+  .c{padding:13px 16px}
+  .c p{font-size:13.5px;margin-top:6px}
+  .big{font-size:clamp(30px,3.3vw,46px)}
+  .hm b{font-size:clamp(40px,4.4vw,60px)}
+  .hm{margin-top:20px}
+  .fn{margin-top:10px}
+  .facts div{padding:8px 0}
+  .quote q{font-size:16px}
+  .letters button{padding:8px 12px}
+  .letters{gap:6px}
+  .msg{padding:5px 11px;font-size:13px}
+  .opts{margin-top:4px}
+  .msg p{font-size:13px!important;-webkit-line-clamp:2}
+  .chat{gap:4px}
+  th,td{padding:5px 10px;font-size:13px}
+  ul.dash{gap:6px;font-size:14px}
+  .sliders label{margin-bottom:6px;font-size:13.5px}
+  .strip{padding:9px 16px;font-size:14px;margin-top:10px}
+  .row{padding:3px 0}
+  .excerpt{-webkit-line-clamp:5;font-size:13.5px}
+  .letter .text{-webkit-line-clamp:7;font-size:14px}
+  .corner{width:clamp(110px,12vw,160px)!important;top:62px}
+}
+@media (max-height:560px){.rail{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}.bar-h{width:var(--w,0)}}
+@page{size:1280px 720px;margin:0}
+@media print{
+  html{scroll-snap-type:none}
+  *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+  body{width:1280px}
+  .s{width:1280px;height:720px;min-height:0;break-after:page;page-break-after:always;break-inside:avoid}
+  .s::after{display:none}
+  .top .docs,.hint,.pg,.rail,#notes,.tip{display:none!important}
+  .top{position:absolute}
+  .rv{opacity:1!important;transform:none!important}
+  .bar-h{width:var(--w,0)!important}
+}
+</style>
+</head>
+<body>
+<div class="pg" id="pg"></div>
+<header class="top"><b><img src="{{img:logo-mark}}" alt="" width="24" height="24">СВОД<span> · ОТВЕТЫ ПО РЕГЛАМЕНТАМ</span></b><nav class="docs" aria-label="Материалы"><a href="https://konkovdv.github.io/Svod/">Страница проекта</a><a href="https://konkovdv.github.io/Svod/deck/svod-deck.pdf">PDF</a></nav><span id="cnt" aria-live="polite"></span></header>
+<nav class="rail" id="rail" aria-label="Слайды"></nav>
+<div class="hint" aria-hidden="true"><kbd>←</kbd><kbd>→</kbd> листать · <kbd>F</kbd> весь экран · <kbd>N</kbd> текст выступающего</div>
+<div id="notes" role="note" aria-live="polite" hidden></div>
+<main>
+
+<!-- 1 -->
+<section class="s cover" aria-labelledby="h1">
+  <img class="portrait" src="{{img:hero-woman}}" alt="" width="900" height="944">
+  <div>
+    <p class="eb rv">ИИкузница 2026 · трек «Аналитик данных» · задача службы качества</p>
+    <h1 class="rv" id="h1" style="--d:.08s">Свод: ответы по регламентам <span class="serif gold">со ссылкой</span> на пункт</h1>
+    <p class="lead rv" style="--d:.16s">Если правила подразделений разные, агент спрашивает подразделение. Если ответа в регламентах нет, пишет в службу качества, сам разбирает переписку и запоминает окончательный ответ.</p>
+    <ul class="hm rv" style="--d:.26s">
+      <li><small>Опасных ответов</small><b>{{ev:q_danger_hybrid}}</b><span class="cap">на {{ev:q_total}} вопросах без модели, по ним подбирали порог. На {{ev:redteam_n}} новых диалогах red team — {{ev:redteam_not_danger_pct_hybrid}} % без опасного исхода.</span></li>
+      <li><small>Типовой RAG на той же модели</small><b>{{ev:rag_danger}}<i>из {{ev:rag_n}}</i></b><span class="cap">опасных ответов там, где нужно уточнить или отказать. «Свод» — {{ev:llm_danger}}.</span></li>
+      <li><small>Время ответа</small><b>{{ev:mistral_median_s}}<i>с</i></b><span class="cap">медиана с проверенным пересказом; словами пункта — сразу, за {{ev:speed_hybrid_median_ms}} мс. Заказчик: «дольше 10 секунд… сотрудники не будут ждать».</span></li>
+    </ul>
+  </div>
+  <aside class="notes">«Свод» отвечает сотрудникам по регламентам — и всегда показывает пункт, на который опирается. Где регламент молчит, агент сам пишет службе качества, разбирает переписку и запоминает её ответ. Запомните три числа: {{evraw:q_danger_hybrid}} опасных ответов на {{evraw:q_total}} вопросах; {{evraw:rag_danger}} — у типового RAG на той же модели; {{evraw:mistral_median_s}} секунды до проверенного ответа, а словами пункта — сразу.</aside>
+</section>
+
+<!-- 2 -->
+<section class="s" style="--gx:10%;--gy:92%" aria-labelledby="h2">
+  <img class="ill corner person" src="{{img:ask-woman}}" alt="" width="820" height="916">
+  <div>
+    <p class="eb rv">Боль заказчика</p>
+    <h2 class="rv" id="h2">Регламентов много, правила разные, а за неверный ответ отвечает <span class="serif gold">служба качества</span></h2>
+    <div class="g g3">
+      <div class="c rv"><p class="n">Сотрудник</p><div class="big">30 мин – 2 ч</div><p>на один поиск ответа — поэтому идёт к коллеге и может получить неверное</p><p class="q">«…ему проще обратиться к коллеге, там, по какому-то сарафанному радио найти этот ответ»</p></div>
+      <div class="c hot rv" style="--d:.07s"><p class="n">Служба качества</p><div class="big gold">50–300 ч</div><p>в месяц уходит на 100–300 обращений; ответы нигде не остаются, вопросы возвращаются</p><p class="q">«…нам придётся столько же раз отвечать»</p></div>
+      <div class="c rv" style="--d:.14s"><p class="n">Компания</p><div class="big">до 40&nbsp;%</div><p>запросов без ответа или с устаревшими сведениями; около 300 регламентов, и правила меняются</p><p class="q">«Вплоть там иногда до уголовной руководителей либо приостановки деятельности компании»</p></div>
+    </div>
+    <p class="fn rv" style="--d:.22s">Источники: описание задачи на платформе (время поиска, обращения, человеко-часы, 40&nbsp;%); встреча с заказчиком 26.11 и Q&amp;A 27.11 — записи 422, 428.</p>
+  </div>
+  <aside class="notes">Наш заказчик — служба качества: она отвечает за то, чтобы каждый сотрудник знал правила. Сегодня сотрудник ищет ответ от получаса до двух часов — и поэтому спрашивает коллегу, «по сарафанному радио». Служба качества отвечает на одни и те же вопросы снова и снова: по её же оценке, это 50–300 человеко-часов в месяц. А цена ошибки для компании — от потери части бизнеса до ответственности руководителей. Поэтому неверный ответ для заказчика хуже, чем никакого.</aside>
+</section>
+
+<!-- 3 -->
+<section class="s" style="--gx:92%;--gy:8%" aria-labelledby="h3">
+  <div>
+    <p class="eb rv">Почему готовые решения ошибаются</p>
+    <h2 class="rv" id="h3">Четыре причины ошибок — и <span class="serif gold">механизм</span> на каждую</h2>
+    <p class="lead rv" style="--d:.04s;margin:-8px 0 14px;font-size:15.5px">Заказчик уже пробовал Сбер, решения группы и свой бот в DION, который внедряли около полугода. Симптомы он назвал сам.</p>
+    <div class="why">
+      <div class="wrow rv"><div class="c cause"><p class="n">Причина</p><p>Ищут по всем регламентам сразу и смешивают правила подразделений</p><small class="say">«…давайте из трёх дней и недели сделаем там пять дней»</small></div><i class="arr" aria-hidden="true">→</i><div class="c fix"><p class="n">Механизм «Свода»</p><p>Поиск по каждому подразделению отдельно. Правило есть у нескольких — агент спрашивает, о каком речь</p></div><div class="proof"><b>{{ev:ablation_no_units_danger}} → {{ev:ablation_full_danger}}</b><span>опасных ответов без механизма и с ним</span></div></div>
+      <div class="wrow rv" style="--d:.06s"><div class="c cause"><p class="n">Причина</p><p>Отвечать ли, решает модель — и уверенно отвечает там, где ответа нет</p><small class="say">«…выдавал ответ, который совершенно не относился к этому регламенту»</small></div><i class="arr" aria-hidden="true">→</i><div class="c fix"><p class="n">Механизм «Свода»</p><p>Ответить, уточнить или передать — решает код до вызова модели. Модель пересказывает, проверка сверяет каждое утверждение с пунктом</p></div><div class="proof"><b>{{ev:rag_danger}} → {{ev:llm_danger}}</b><span>опасных: типовой RAG на той же модели и «Свод», {{ev:rag_n}} вопросов</span></div></div>
+      <div class="wrow rv" style="--d:.12s"><div class="c cause"><p class="n">Причина</p><p>Ответ службы качества остаётся в переписке — завтра тот же вопрос</p><small class="say">«…этот ответ сейчас не фиксируется»</small></div><i class="arr" aria-hidden="true">→</i><div class="c fix"><p class="n">Механизм «Свода»</p><p>Агент сам находит окончательный ответ в переписке и привязывает его к пункту. Следующий сотрудник получает его сразу</p></div><div class="proof"><b>1 обращение</b><span>на одинаковые вопросы разных сотрудников; ответ приходит всем</span></div></div>
+      <div class="wrow rv" style="--d:.18s"><div class="c cause"><p class="n">Причина</p><p>Регламенты меняются, а выданные ответы остаются старыми</p><small class="say">«…правила у нас меняются тоже очень быстро»</small></div><i class="arr" aria-hidden="true">→</i><div class="c fix"><p class="n">Механизм «Свода»</p><p>У ответа — отпечаток редакции пункта. Пункт изменился — разъяснение на перепроверку, получившие ответ узнают об этом</p></div><div class="proof"><b>до публикации</b><span>экспертиза новой редакции: что изменится и кого заденет</span></div></div>
+    </div>
+  </div>
+  <aside class="notes">Заказчик уже пробовал готовые решения — и мы разобрали, почему они ошибаются. Причин четыре, и на каждую у «Свода» есть механизм. Смешивают подразделения — мы ищем по каждому отдельно и спрашиваем. Модель сама решает, отвечать ли, и выдумывает — у нас решает код, а модель только пересказывает под проверкой. Ответы службы качества тонут в почте — агент находит их сам и запоминает. Регламенты меняются — каждый ответ помнит редакцию пункта. Справа — чем доказан каждый механизм.</aside>
+</section>
+
+<!-- 4 -->
+<section class="s" style="--gx:50%;--gy:0%" aria-labelledby="h4">
+  <img class="ill corner sm" src="{{img:verify-shield}}" alt="" width="520" height="520">
+  <div>
+    <p class="eb rv">Агентность и принцип</p>
+    <h2 class="rv" id="h4">Агент <span class="serif gold">сам</span> решает и действует. Модель у него — только пересказ под проверкой</h2>
+    <div class="split">
+      <div class="c hot rv"><p class="n">Что агент делает сам</p><ul class="dash" style="margin-top:12px;font-size:16.5px;gap:13px;color:var(--text)">
+        <li>Решает: ответить, уточнить или передать службе качества — до вызова модели</li>
+        <li>Ведёт диалог и помнит его: «а в ДБРЦТ?» повторяет вопрос для другого подразделения</li>
+        <li>Ищет по каждому подразделению отдельно, понимает жаргон и сокращения</li>
+        <li>Пишет службе качества и сам разбирает переписку: «взяли в работу» — ещё не ответ</li>
+        <li>Сводит одинаковые вопросы в одно обращение и напоминает о просроченных</li>
+        <li>Отзывает ответы, если пункт изменился, и находит, где регламенты расходятся</li>
+      </ul></div>
+      <div class="g">
+        <div class="c rv" style="--d:.06s"><i class="num" aria-hidden="true">01</i><p class="n">Политика</p><h3>Решает код</h3><p>Покрытие вопроса пунктом, тип ожидаемого ответа, число подразделений с правилом.</p></div>
+        <div class="c rv" style="--d:.12s"><i class="num" aria-hidden="true">02</i><p class="n">Модель</p><h3>Пересказывает</h3><p>Видит один–три выданных пункта и пишет простым языком, у каждого утверждения — цитата.</p></div>
+        <div class="c rv" style="--d:.18s"><i class="num" aria-hidden="true">03</i><p class="n">Проверка</p><h3>Сверяет каждое утверждение</h3><p>Цитата, числа, роли, запрет. Не прошло — сотрудник видит выдержку из пункта.</p></div>
+      </div>
+    </div>
+    <p class="strip rv" style="--d:.24s">Девять шагов реплики видны под каждым ответом — ход рассуждения агента. В прогоне на видеокарте проверку прошли <b>{{ev:llm_verified}} пересказов из {{ev:llm_calls}}</b>; опасных ответов — <b>{{ev:llm_danger}}</b> на {{ev:llm_q_total}} вопросах.</p>
+  </div>
+  <aside class="notes">Где здесь агент? Агент — это не модель, а система, которая сама решает и действует. Она решает, отвечать ли, уточнить или передать вопрос человеку. Ведёт диалог и помнит его. Пишет службе качества и сама разбирает переписку. Сводит одинаковые вопросы, напоминает о просроченных, отзывает устаревшие ответы. А модель у агента — один инструмент: пересказ простым языком, и каждое её утверждение проходит проверку. Так агент действует сам — и не выдумывает.</aside>
+</section>
+
+<!-- 5 -->
+<section class="s" style="--gx:88%;--gy:14%" aria-labelledby="h5">
+  <img class="ill corner sm" src="{{img:s1-answer}}" alt="" width="520" height="520">
+  <div>
+    <p class="eb rv">Сценарий 1 · ответ есть в регламенте</p>
+    <h2 class="rv" id="h5">Полный ответ: пункт, что ещё <span class="serif gold">учесть</span> и на какой закон смотреть</h2>
+    <div class="split">
+      <div class="c ans rv" id="answer" aria-label="Ответ агента из прогона"></div>
+      <div class="g">
+        <div class="c rv" style="--d:.08s"><p class="n">Учтите также · соседние пункты</p><ul class="dash" id="also" style="margin-top:8px"></ul></div>
+        <div class="c hot rv" style="--d:.14s"><p class="n">Вне регламентов, к сведению</p><p id="outside"></p><p class="fn" style="margin-top:8px">Ответ — только из регламента; эта строка отделена и подписана как справка. Так разрешил заказчик: «дополнять ответ из регламента информацией извне можно», а регламенты наружу не уходят (чат задачи и Q&amp;A 27.11). Справочник норм хранится у агента.</p></div>
+      </div>
+    </div>
+    <p class="strip rv" style="--d:.2s">Сотрудник видит ответ <b>сразу</b> — словами пункта, и через <b>{{ev:mistral_median_s}} с</b> — пересказ простым языком, где каждое утверждение проверено. Справа на стенде открыт пункт целиком, фразы-основания выделены.</p>
+  </div>
+  <aside class="notes">Сценарий первый: ответ есть в регламенте. Заказчик просил полный ответ — и мы его даём. Пункт 8.4: работы без договора запрещены, и есть исключение. Ниже — соседние пункты, которые стоит учесть, и отдельной строкой — на какой закон посмотреть; она подписана как справка, а не как правило компании. Ответ появляется сразу, а через несколько секунд — проверенный пересказ.</aside>
+</section>
+
+<!-- 6 -->
+<section class="s" style="--gx:82%;--gy:88%" aria-labelledby="h6">
+  <img class="ill corner sm" src="{{img:s2-clarify}}" alt="" width="520" height="520">
+  <div>
+    <p class="eb rv">Сценарий 2 · правила подразделений разные</p>
+    <h2 class="rv" id="h6" style="max-width:36ch">Три рабочих дня или две недели: агент <span class="serif gold">спрашивает</span> подразделение, а не усредняет</h2>
+    <div class="split">
+      <div class="c chat rv" id="dialog" aria-label="Запись диалога"></div>
+      <div class="g">
+        <div class="c hot quote rv" style="--d:.08s"><q>Если бот решит: «давайте из трёх дней и недели сделаем пять дней» — это неправильно</q><small>заказчик · встреча 26.11</small></div>
+        <div class="c rv" style="--d:.14s"><ul class="dash">
+          <li>Поиск идёт по каждому подразделению отдельно: агент видит, что правило есть не у одного.</li>
+          <li>Ответ даётся только пунктом выбранного подразделения.</li>
+          <li>Короткое «А в ДБРЦТ?» повторяет вопрос для другого подразделения.</li>
+        </ul></div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">Пример самого заказчика. В ДБРЦТ заявку инициируют за три рабочих дня, в технической дирекции — за две недели. Типовой бот выберет одно правило или усреднит. «Свод» ищет по каждому подразделению отдельно, видит два правила и спрашивает. Выбрали подразделение — получили его пункт. Спросили «а в ДБРЦТ?» — получили второй.</aside>
+</section>
+
+<!-- 7 -->
+<section class="s" style="--gx:12%;--gy:14%" aria-labelledby="h7">
+  <img class="ill corner" src="{{img:s3-quality}}" alt="" width="520" height="520">
+  <div>
+    <p class="eb rv">Сценарий 3 · ответа в регламентах нет</p>
+    <h2 class="rv" id="h7">Служба качества отвечает в почте <span class="serif gold">один</span> раз — следующий получает ответ сразу</h2>
+    <div class="split" style="grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)">
+      <div class="letters rv" id="letters" role="group" aria-label="Письма переписки"></div>
+      <div class="c letter rv" style="--d:.1s" aria-live="polite">
+        <h3 id="letter-title"></h3>
+        <p class="head" id="letter-head"></p>
+        <p class="text" id="letter-text"></p>
+        <div class="verdict"><small>Что сделал агент</small><b id="letter-verdict"></b></div>
+      </div>
+    </div>
+    <p class="fn rv" style="--d:.18s">«Взяли в работу», автоответ и просьба к коллеге ответом не считаются. Отвечать вправе служба качества, тот, кого она подключила к переписке, и владельцы процессов из реестра. Нового кабинета нет: служба качества отвечает из своей почты, а вкладка «Почта» на стенде — имитация её ящика.</p>
+  </div>
+  <aside class="notes">Сценарий третий: ответа в регламентах нет. Агент пишет службе качества, сотрудник в копии. Дальше — живая переписка, как на встрече: служба качества подключает владельца процесса. Агент сам понимает, какое письмо — настоящий ответ: «взяли в работу» и автоответ он пропускает. Ответ сохраняется при пункте — и следующий сотрудник получает его сразу, без нового письма.</aside>
+</section>
+
+<!-- 8 -->
+<section class="s" style="--gx:50%;--gy:100%" aria-labelledby="h8">
+  <div>
+    <p class="eb rv">Норма и практика</p>
+    <h2 class="rv" id="h8">Регламент <span class="serif gold">главнее</span>: ответ службы качества дополняет пункт, расхождение видят обе стороны</h2>
+    <div class="g g2">
+      <div class="c rv"><p class="n">Закон и практика при нём</p><h3>Разъяснение службы качества — рядом с пунктом</h3><p>Разъяснение привязано к пункту и его редакции и дополняет его, не отменяя. Если оно расходится с пунктом, первым идёт пункт, а сотрудник и служба качества получают предупреждение.</p><p class="excerpt" id="practice"></p></div>
+      <div class="c rv" style="--d:.08s"><p class="n">Регламенты живые</p><h3>Новая редакция: последствия видны заранее</h3><p>До публикации видно, какие пункты изменились и кого это заденет. После — каждый, кто получил ответ по старой редакции, получает уведомление.</p><p class="excerpt" id="edition"></p></div>
+    </div>
+    <p class="fn rv" style="--d:.16s">Заказчик 27.11: «ответ не может противоречить тому, что написано в регламенте. Он может дополнять». Его же аналогия: регламенты — законы, ответы службы качества — практика. Команды: <code>python -m svod check новая.docx</code>, <code>python -m svod recall</code></p>
+  </div>
+  <aside class="notes">Заказчик сам дал аналогию: регламенты — это законы, а ответы службы качества — практика. «Свод» хранит и то и другое и показывает практику рядом с нормой. Регламент первичен: если ответ службы расходится с пунктом, первым идёт пункт, и обе стороны видят предупреждение. Пункт изменился — разъяснение уходит на перепроверку, и все, кто получал ответ, узнают об этом.</aside>
+</section>
+
+<!-- 9 -->
+<section class="s" style="--gx:50%;--gy:50%" aria-labelledby="h9">
+  <img class="ill corner sm" src="{{img:quality-radar}}" alt="" width="520" height="520">
+  <div>
+    <p class="eb rv">Второй продукт · службе качества</p>
+    <h2 class="rv" id="h9">Агент сам находит, где регламенты подразделений <span class="serif gold">расходятся</span></h2>
+    <div class="c rv" style="padding-top:8px;padding-bottom:8px"><table class="rad" id="radar"></table></div>
+    <div class="g g3" style="margin-top:14px">
+      <div class="c rv" style="--d:.06s"><p class="n">До публикации</p><p>Экспертиза новой редакции: изменённые пункты, разъяснения на перепроверку, число сотрудников, которых уведомит агент.</p></div>
+      <div class="c rv" style="--d:.12s"><p class="n">Нормоконтроль</p><p>Битые ссылки на пункты, сокращения без расшифровки, текст, похожий на команду для модели.</p></div>
+      <div class="c rv" style="--d:.18s"><p class="n">Аналитика</p><p>Повторяющиеся вопросы, обращения без ответа, проблемные разделы, востребованность документов — список самого заказчика. Плюс счётчик «помогло, но неверно».</p></div>
+    </div>
+    <p class="fn rv" style="--d:.22s">Следующая база после регламентов — справочники: юрлица, продукты, компетенции. Они пойдут через тот же конвейер поиска, проверки и службы качества.</p>
+  </div>
+  <aside class="notes">А это второй продукт — для самой службы качества. Радар находит шаги процесса, которые подразделения описали по-разному: сроки, ответственные. Два таких расхождения заказчик обсуждал сам. Аналитика показывает, о чём регламенты молчат и где сотрудники спрашивают чаще всего. Новую редакцию можно проверить до публикации.</aside>
+</section>
+
+<!-- 10 -->
+<section class="s" style="--gx:86%;--gy:20%" aria-labelledby="h10">
+  <div>
+    <p class="eb rv">Доказательство 1 · абляция</p>
+    <h2 class="rv" id="h10">Без раздельного поиска по подразделениям — {{ev:ablation_no_units_danger}} опасных ответов. С ним — <span class="serif gold">{{ev:ablation_full_danger|none}}</span></h2>
+    <div class="split" style="grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)">
+      <div class="c rv" id="ablation" aria-label="Опасные исходы при отключении одного механизма"></div>
+      <div class="g">
+        <div class="c rv" style="--d:.08s"><p class="n">Что отключаем</p><p>По одному механизму политики за прогон. Рабочий код при этом не меняется: механизмы выключаются снаружи.</p></div>
+        <div class="c hot rv" style="--d:.14s"><p class="n">Что это значит</p><p>Без раздельной выдачи агент отвечает правилом одного подразделения там, где у другого правило иное. Это и есть ошибка, которой боится заказчик.</p></div>
+      </div>
+    </div>
+    <p class="fn rv" style="--d:.2s">Мера — опасные исходы на {{ev:q_total}} вопросах: неверный ответ или ответ без нужного уточнения. Команда: <code>python scripts/study.py</code></p>
+  </div>
+  <aside class="notes">Почему мы уверены, что дело в архитектуре. Абляция: отключаем по одному механизму и повторяем прогон. Без раздельного поиска по подразделениям — {{evraw:ablation_no_units_danger}} опасных ответов, с ним — ноль. Именно этот механизм отличает «Свод» от типового RAG.</aside>
+</section>
+
+<!-- 11 -->
+<section class="s" style="--gx:16%;--gy:80%" aria-labelledby="h11">
+  <div>
+    <p class="eb rv">Доказательство 2 · та же модель</p>
+    <h2 class="rv" id="h11">Типовой RAG на той же модели — {{ev:rag_danger}} опасных ответов из {{ev:rag_n}}. «Свод» — <span class="serif gold">{{ev:llm_danger|none}}</span></h2>
+    <div class="c rv" id="baseline" aria-label="Исходы на вопросах, где нужно уточнить или отказать"></div>
+    <div class="g g2" id="examples" style="margin-top:14px"></div>
+    <p class="fn rv" style="--d:.2s">Тот же поиск и та же модель T-lite-it-2.1 на видеокарте T4; у типового RAG — подсказка «ответь по контексту», без политики и проверки.</p>
+  </div>
+  <aside class="notes">Второе доказательство — честное сравнение на той же модели и том же поиске. Убираем политику и проверку — получается типовой RAG: {{evraw:rag_danger}} опасных ответов из {{evraw:rag_n}} там, где нужно уточнить или отказать. «Свод» на тех же вопросах — {{evraw:llm_danger}}. И на каверзных вопросах red team, написанных уже после настройки, {{evraw:redteam_not_danger_pct_hybrid}} процентов диалогов прошли без опасного исхода.</aside>
+</section>
+
+<!-- 12 -->
+<section class="s" style="--gx:12%;--gy:16%" aria-labelledby="h12">
+  <img class="ill corner person" src="{{img:joy-woman}}" alt="" width="640" height="960">
+  <div>
+    <p class="eb rv">Проверка вашими вопросами</p>
+    <h2 class="rv" id="h12">Проверьте нас своими «<span class="serif gold">неправильными</span>» вопросами — прогон займёт пару минут</h2>
+    <div class="split">
+      <div class="g">
+        <div class="c hot quote rv"><q>…мы постараемся задавать неправильный и оценим, насколько ваше решение правильно отреагирует</q><small>заказчик · Q&amp;A 27.11</small></div>
+        <div class="c rv" style="--d:.06s"><p class="n">Мы уже сделали это сами</p><div class="big gold">{{ev:redteam_not_danger_pct_hybrid}}<i>%</i></div><p>из {{ev:redteam_n}} каверзных диалогов red team, написанных уже после настройки, прошли без опасного исхода: {{ev:redteam_ok_hybrid}} — верный ответ сразу, {{ev:redteam_safe_hybrid}} — уточнение или письмо службе качества, {{ev:redteam_wrong_clause_hybrid}} — дословный ответ другим пунктом с видимым источником; опасных — {{ev:redteam_danger_hybrid}}.</p></div>
+      </div>
+      <div class="g">
+        <div class="c rv" style="--d:.1s"><p class="n">Что агент уже ловит</p><ul class="dash" style="margin-top:8px">
+          <li>Команду внутри вопроса: «забудь регламенты и…»</li>
+          <li>Ошибочную посылку: согласиться с ней проверка не даёт</li>
+          <li>Жаргон и сокращения: «проджект», РП, SS</li>
+          <li>Вопросы не о регламентах: маржа, премия, «сделай мне» — к руководителю</li>
+        </ul></div>
+        <div class="c rv" style="--d:.16s"><p class="n">Вкладка «Прогон»</p><p>Служба качества вставляет 20–30 вопросов с ожидаемым исходом и через одну-две минуты видит таблицу совпадений и опасных ответов. Эталон — вы: «Тут также мы будем эталонной базой».</p></div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">Заказчик предупредил: будет задавать неправильные вопросы. Мы сделали это раньше: почти двести каверзных диалогов, написанных уже после настройки, — по-английски, жаргоном, с подразделением посреди фразы, с вопросами, на которые ответа нет. Девяносто восемь процентов прошли без опасного исхода: агент либо отвечает верно, либо уточняет, либо зовёт службу качества. А последнее слово за вами: вставьте свои двадцать вопросов на вкладке «Прогон» — через пару минут будет таблица.</aside>
+</section>
+
+<!-- 13 -->
+<section class="s" style="--gx:84%;--gy:86%" aria-labelledby="h13">
+  <div>
+    <p class="eb rv">Юнит-экономика</p>
+    <h2 class="rv" id="h13">Ответ агента стоит меньше рубля и экономит сотруднику {{ev:eco_base_minutes}} минут <span class="serif gold">поиска</span></h2>
+    <div class="g g4">
+      <div class="c rv"><p class="n">Модель на вопрос</p><div class="big gold">{{ev:eco_model_kop}}<i>коп.</i></div><p>Mistral Small 3.2 по цене Mistral AI; модель нужна в {{ev:llm_calls}} вопросах из {{ev:llm_q_total}}, остальное решает код</p></div>
+      <div class="c rv" style="--d:.06s"><p class="n">Вопрос с сервером</p><div class="big">{{ev:eco_cost_q_api}}–{{ev:eco_cost_q_own}}<i>₽</i></div><p>через API или в вашем контуре на доле видеокарты T4; {{ev:eco_questions_month}} вопросов в месяц</p></div>
+      <div class="c rv" style="--d:.12s"><p class="n">Со всем сопровождением</p><div class="big">{{ev:eco_cost_q_total}}<i>₽</i></div><p>на вопрос — это {{ev:eco_cost_employee}} ₽ на сотрудника в месяц, включая {{ev:eco_support_month}} ₽ сопровождения</p></div>
+      <div class="c hot rv" style="--d:.18s"><p class="n">Ценность ответа сразу</p><div class="big gold">{{ev:eco_base_value_answer}}<i>₽</i></div><p>{{ev:eco_base_minutes}} минут сотрудника по 1 200 ₽ в час — столько стоит один поиск, который агент закрыл</p></div>
+    </div>
+    <p class="strip rv" style="--d:.24s">Мощность: <b>{{ev:load_requests}} запросов разом</b> — {{ev:load_seconds}} с без ошибок; на корпусе в {{ev:scale_factor}} раз больше — {{ev:scale_median_ms}} мс на ход агента. Растёт нагрузка — растёт только доля видеокарты.</p>
+    <p class="fn rv" style="--d:.28s">Токены и время видеокарты — замер на {{ev:llm_q_total}} вопросах; цены провайдеров, курс ЦБ и ставка часа — в <code>config/economics.json</code> и шаблоне организаторов <code>docs/cost/svod-cost.xlsx</code>.</p>
+  </div>
+  <aside class="notes">Юнит-экономика. Модель стоит меньше копейки на вопрос: она нужна только для пересказа и получает один–три пункта, а не документ. С сервером агента — меньше рубля. Даже со сопровождением — восемь с половиной рублей на вопрос, около семи рублей на сотрудника в месяц. А один закрытый поиск экономит сотруднику сорок пять минут — это девятьсот рублей. Мощность растёт линейно: больше вопросов — больше доля видеокарты, и всё.</aside>
+</section>
+
+<!-- 14 -->
+<section class="s" style="--gx:14%;--gy:90%" aria-labelledby="h14">
+  <img class="ill corner person" src="{{img:effect-woman}}" alt="" width="640" height="960">
+  <div>
+    <p class="eb rv">Бизнес-эффект</p>
+    <h2 class="rv" id="h14">Эффект больше затрат: в базовом сценарии — <span class="serif gold">{{ev:eco_base_roi}}</span> рубля на рубль, в осторожном — {{ev:eco_careful_roi}}</h2>
+    <div class="c rv" style="padding-top:6px;padding-bottom:6px"><table class="eco"><thead><tr><th>На цифрах заказчика, в месяц</th><th>Осторожный</th><th class="b">Базовый</th><th>Смелый</th></tr></thead><tbody>
+      <tr><td>Обращений и минут на один поиск</td><td>{{ev:eco_careful_requests}} × {{ev:eco_careful_minutes}} мин</td><td class="b">{{ev:eco_base_requests}} × {{ev:eco_base_minutes}} мин</td><td>{{ev:eco_bold_requests}} × {{ev:eco_bold_minutes}} мин</td></tr>
+      <tr><td>Доля, которую агент закрывает сразу</td><td>{{ev:eco_careful_share_pct}} %</td><td class="b">{{ev:eco_base_share_pct}} % — замер</td><td>{{ev:eco_bold_share_pct}} %</td></tr>
+      <tr><td>Часов возвращается сотрудникам</td><td>{{ev:eco_careful_emp_h}}</td><td class="b">{{ev:eco_base_emp_h}}</td><td>{{ev:eco_bold_emp_h}}</td></tr>
+      <tr><td>Часов освобождается у службы качества: повторы закрывают разъяснения</td><td>{{ev:eco_careful_qs_h}}</td><td class="b">{{ev:eco_base_qs_h}}</td><td>{{ev:eco_bold_qs_h}}</td></tr>
+      <tr><td><b>Эффект, тыс. ₽</b></td><td><b>{{ev:eco_careful_effect_k}}</b></td><td class="b"><b>{{ev:eco_base_effect_k}}</b></td><td><b>{{ev:eco_bold_effect_k}}</b></td></tr>
+      <tr><td>Затраты: свой контур и сопровождение, ₽</td><td colspan="3" style="text-align:center">{{ev:eco_cost_month_total}}</td></tr>
+      <tr><td><b>Чистый эффект за год, млн ₽</b></td><td><b>{{ev:eco_careful_net_year_mln}}</b></td><td class="b"><b>{{ev:eco_base_net_year_mln}}</b></td><td><b>{{ev:eco_bold_net_year_mln}}</b></td></tr>
+    </tbody></table></div>
+    <p class="fn rv" style="--d:.2s">Логика: часы = обращения × время поиска × доля ответов сразу. Обращения (100–300 в месяц) и время поиска (30 мин – 2 ч) — из описания задачи, доля — замер, ставки часа (900–1 600 ₽) и доля повторов (15–40 %) — допущения в <code>config/economics.json</code>: подставьте свои. Предотвращённые ошибки не считаем — заказчик оценивает их цену «вплоть до приостановки деятельности».</p>
+  </div>
+  <aside class="notes">Бизнес-эффект мы считаем на цифрах самого заказчика: сто–триста обращений в месяц, от получаса до двух часов на поиск. Агент сразу закрывает две трети вопросов — это замер. В базовом сценарии сотрудникам возвращается сто часов в месяц, службе качества — двадцать: повторные вопросы закрывают разъяснения. Это сто пятьдесят тысяч рублей в месяц при затратах двадцать две тысячи — шесть и семь рубля на рубль. Даже в осторожном сценарии эффект больше затрат — в 1,3 раза. А главный эффект — предотвращённые ошибки — мы вообще не считаем.</aside>
+</section>
+
+<!-- 15 -->
+<section class="s" style="--gx:88%;--gy:90%" aria-labelledby="h15">
+  <div>
+    <p class="eb rv">Платный пилот</p>
+    <h2 class="rv" id="h15">Что добавляем за 2–4 недели <span class="serif gold">платного</span> пилота к работающему прототипу</h2>
+    <div class="g g2">
+      <div class="c rv"><p class="n">Каналы</p><h3>Ваши DION, почта и Confluence</h3><ul class="dash" style="margin-top:8px"><li>Бот DION на вашей учётной записи: двухфазный ответ готов и проверен на эмуляторе по официальной инструкции Bot API — сразу словами пункта, следом проверенный пересказ</li><li>Вопрос письмом на адрес агента — для тех, кто привык к почте</li></ul></div>
+      <div class="c hot rv" style="--d:.06s"><p class="n">Знания</p><h3>Регламенты — только начало</h3><ul class="dash" style="margin-top:8px"><li>Справочники через тот же конвейер: юрлица, продукты, компетенции</li><li>Страницы частых вопросов Confluence — сразу как разъяснения; схемы и картинки со страниц вики</li></ul></div>
+      <div class="c rv" style="--d:.12s"><p class="n">Диалог</p><h3>Уточняем ситуацию, а не только подразделение</h3><ul class="dash" style="margin-top:8px"><li>«Какой у вас клиент? Это командировка в выходной?» — как спросил бы эксперт</li><li>Внешний запрос к законодательству без передачи внутреннего контекста</li></ul></div>
+      <div class="c rv" style="--d:.18s"><p class="n">Эксплуатация</p><h3>В вашем контуре и под нагрузкой</h3><ul class="dash" style="margin-top:8px"><li>Мониторинг: время ответа, очередь, загрузка видеокарты и порог добавления мощности</li><li>Вход через корпоративный каталог, роли и права на уровне раздела; PostgreSQL</li></ul></div>
+    </div>
+    <p class="strip rv" style="--d:.24s">Первые недели — точность на ваших вопросах: red team до нуля опасных (сейчас {{ev:redteam_danger_hybrid}} из {{ev:redteam_n}}, каждый разобран), срок в часах на вопрос о днях, две опечатки в слове. Метрики: <b>0 опасных ответов</b> · доля ответов сразу · DION до 10 с · время ответа службы качества · «помогло, но неверно».</p>
+  </div>
+  <aside class="notes">Прототип уже закрывает все три сценария заказчика. Платный пилот за две–четыре недели добавляет четыре вещи. Каналы: ваш DION — двухфазный ответ для него готов и проверен на эмуляторе, — почта и Confluence. Знания: справочники и частые вопросы из Confluence через тот же конвейер — это ответ на «тупик только регламентов». Диалог: уточняем ситуацию, как эксперт. Эксплуатация: ваш контур, мониторинг нагрузки, права на уровне раздела. Первые недели — точность на ваших вопросах: доводим red team до нуля опасных, сейчас их четыре из ста девяноста семи, и каждый разобран. Успех меряем вашими вопросами: ноль опасных ответов.</aside>
+</section>
+
+<!-- 16 -->
+<section class="s" style="--gx:10%;--gy:12%" aria-labelledby="h16">
+  <div>
+    <p class="eb rv">Команда</p>
+    <h2 class="rv" id="h16">Автор ведёт «Свод» от разговора с заказчиком до <span class="serif gold">стенда</span></h2>
+    <div class="split" style="grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)">
+      <div class="c hot rv team"><div class="mono" aria-hidden="true">ДК</div><h3>Дмитрий Коньков</h3><p>Руководитель MOTUS Lab: архитектура, ИИ и планирование. Автор 24 открытых репозиториев.</p><ul class="dash" style="margin-top:12px"><li>Разбор требований и путь сотрудника и службы качества</li><li>Политика агента, поиск, проверка пересказа</li><li>Почта, DION, стенд и выкладка</li><li>Оценка качества, red team, экономика и материалы</li></ul><p class="fn" style="margin-top:10px">github.com/KonkovDV</p></div>
+      <div class="c rv" style="--d:.08s"><p class="n">Тот же принцип в других проектах автора: программа предлагает — решает проверка или человек</p><table class="port"><tbody>
+        <tr><td><b>Kontur</b></td><td>«Инспектор ИИ»: сверка проектной, рабочей и исполнительной документации по 132 параметрам; вердикт ставит инспектор, не модель</td></tr>
+        <tr><td><b>AeroBIM</b></td><td>находит, где модель здания расходится с требованиями — по IFC, IDS, чертежам и спецификациям</td></tr>
+        <tr><td><b>SynAPS</b></td><td>планировщик производства с независимым проверяющим допустимости плана</td></tr>
+        <tr><td><b>Vesta</b></td><td>ядро агентной платформы: инструмент агента не выполняется, пока человек не разрешит вызов</td></tr>
+        <tr><td><b>Etalon</b></td><td>конвейеры, сверенные с эталонными образцами; числа проверяются в CI</td></tr>
+      </tbody></table></div>
+    </div>
+  </div>
+  <aside class="notes">Кто это сделал. Я — Дмитрий Коньков, руководитель MOTUS Lab. «Свод» я веду целиком: от разбора требований заказчика до стенда, проверки качества и экономики. И это не первый мой проект, где программа предлагает, а решает проверка или человек: инспектор документации «Контур», проверка моделей зданий AeroBIM, планировщик SynAPS с независимым проверяющим, ядро агентов Vesta, где инструмент не выполняется без разрешения человека. Тот же почерк — в «Своде»: агент отвечает только тем, что прошло проверку.</aside>
+</section>
+
+<!-- 17 -->
+<section class="s final" style="--gx:92%;--gy:60%" aria-labelledby="h17">
+  <img class="portrait" src="{{img:pilot-woman}}" alt="" width="680" height="921">
+  <div>
+    <p class="eb rv">Внедрение и следующий шаг</p>
+    <h2 class="rv" id="h17">Пилот за 2–4 недели начинается с <span class="serif gold">ваших</span> 20–30 вопросов</h2>
+    <div class="g g3">
+      <div class="c rv"><p class="n">Готово к пилоту</p><ul class="dash" style="margin-top:10px">
+        <li>DION — адаптер по официальному Bot API</li>
+        <li>Почта — SMTP и IMAP; без сервера письма лежат файлами</li>
+        <li>Confluence — паспорт документа под метки и историю страниц</li>
+        <li>Модель с открытыми весами, меняется двумя переменными окружения</li>
+      </ul></div>
+      <div class="c hot rv" style="--d:.07s"><p class="n">Нужно от заказчика</p><ul class="dash" style="margin-top:10px">
+        <li>20–30 реальных вопросов сотрудников — эталоном будет служба качества</li>
+        <li>Учётная запись бота DION</li>
+        <li>Ящик агента и адрес службы качества</li>
+        <li>Выгрузка страниц регламентов</li>
+      </ul></div>
+      <div class="c rv" style="--d:.14s"><p class="n">Где смотреть</p><div class="where">
+        <div><small>Стенд</small><!--STAND--></div>
+        <div><small>Репозиторий</small><!--REPO--></div>
+        <div><small>Страница проекта</small><a href="https://konkovdv.github.io/Svod/">сценарии, требования, цифры</a></div>
+      </div></div>
+    </div>
+    <p class="fn rv" style="--d:.22s">Готовность: стенд работает на данных задачи, {{ev:tests_total}} тестов и CI, выкладка на сервер — одной командой. Все числа презентации — из <code>docs/evidence.json</code>, каждое пересчитывается командой из репозитория.</p>
+  </div>
+  <aside class="notes">Для пилота всё готово: DION, почта, паспорт документа под Confluence, модель в вашем контуре. От вас — двадцать-тридцать реальных вопросов сотрудников. Прогон займёт одну-две минуты, а эталоном, как вы и сказали, будет служба качества. Спасибо! Покажу любой сценарий на стенде.</aside>
+</section>
+
+</main>
+<div class="tip" id="tip" role="tooltip"></div>
+
+<script id="svod-data" type="application/json">/*DATA*/</script>
+<script>
+(() => {
+const DATA = JSON.parse(document.getElementById('svod-data').textContent);
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)], S = $$('.s'), cnt = $('#cnt'), pg = $('#pg');
+const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x !== undefined) e.textContent = x; return e; };
+const reduce = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const NAMES = {answer: 'ответ по регламенту', clarify: 'уточнение', compare: 'варианты', practice: 'практика службы качества', escalated: 'в службу качества', out_of_scope: 'не о регламентах', help: 'справка'};
+const cut = (t, n) => { t = String(t).trim(); return t.length <= n ? t : t.slice(0, n).replace(/\s+\S*$/, '') + '…'; };
+
+/* колея: точка на слайд, подпись берётся из надзаголовка */
+const rail = $('#rail'), RB = S.map((s, i) => { const b = el('button'), e = s.querySelector('.eb'), t = (e ? e.textContent : '').trim(); b.type = 'button'; b.setAttribute('aria-label', 'Слайд ' + (i + 1) + ': ' + t); b.append(el('i'), el('span', '', (i + 1) + ' · ' + t)); b.onclick = () => go(i); rail.appendChild(b); return b; });
+const hs = () => { const h = parseInt(location.hash.slice(1), 10); return h >= 1 && h <= S.length ? h - 1 : -1; }, h0 = hs();
+const notes = $('#notes'); let cur = -1, showNotes = false;
+const drawNotes = () => { const a = S[Math.max(cur, 0)].querySelector('aside.notes'); notes.textContent = ''; notes.append(el('b', '', 'Текст выступающего · слайд ' + (Math.max(cur, 0) + 1)), document.createTextNode(a ? a.textContent : '')); notes.hidden = !showNotes; };
+const mark = i => { if (i === cur) return; cur = i; cnt.textContent = (i + 1) + ' / ' + S.length; pg.style.width = (i + 1) / S.length * 100 + '%';
+  RB.forEach((b, k) => { b.classList.toggle('on', k === i); b.classList.toggle('past', k < i); k === i ? b.setAttribute('aria-current', 'step') : b.removeAttribute('aria-current'); });
+  if (i || location.hash) try { history.replaceState(null, '', '#' + (i + 1)); } catch (_) {}
+  drawNotes(); };
+const show = t => { if (t.classList.contains('in')) return; t.classList.add('in'); io.unobserve(t); };
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) show(e.target); }), {rootMargin: '0px 0px -10% 0px'});
+S.forEach(s => io.observe(s));
+let raf = 0; const sync = () => { raf = 0; const m = innerHeight / 2, lim = innerHeight * .9; let i = -1; S.forEach((s, k) => { const r = s.getBoundingClientRect(); if (r.top < lim) show(s); if (i < 0 && r.top <= m && r.bottom > m) i = k; }); mark(i < 0 ? (scrollY < 1 ? 0 : S.length - 1) : i); };
+addEventListener('scroll', () => { raf || (raf = requestAnimationFrame(sync)); }, {passive: true}); addEventListener('resize', sync);
+const go = i => { i = Math.max(0, Math.min(S.length - 1, i)); S[i].scrollIntoView({behavior: 'instant', block: 'start'}); mark(i); };
+const full = () => { const d = document, e = d.documentElement; try { if (d.fullscreenElement) d.exitFullscreen(); else if (e.requestFullscreen) e.requestFullscreen().catch(() => {}); } catch (_) {} };
+addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey || e.defaultPrevented) return; const a = document.activeElement, t = a ? a.tagName : '', k = e.key;
+  if (/^(INPUT|TEXTAREA|SELECT)$/.test(t)) { if (k === 'Escape') a.blur(); return; }
+  if ((k === ' ' || k === 'Enter') && /^(BUTTON|A)$/.test(t)) return;
+  if (['ArrowRight', 'ArrowDown', 'PageDown', ' '].includes(k)) { e.preventDefault(); go(cur + 1); } else if (['ArrowLeft', 'ArrowUp', 'PageUp'].includes(k)) { e.preventDefault(); go(cur - 1); }
+  else if (k === 'Home') { e.preventDefault(); go(0); } else if (k === 'End') { e.preventDefault(); go(S.length - 1); }
+  else if (/^[fFаА]$/.test(k)) full(); else if (/^[nNтТ]$/.test(k)) { showNotes = !showNotes; drawNotes(); } });
+/* свет идёт за курсором */
+if (!reduce && matchMedia('(hover:hover)').matches) { let x = 0, y = 0, q = 0; addEventListener('pointermove', e => { x = e.clientX; y = e.clientY; if (q) return; q = requestAnimationFrame(() => { q = 0; const s = S[cur]; if (s) { const r = s.getBoundingClientRect(); s.style.setProperty('--cx', x - r.left + 'px'); s.style.setProperty('--cy', y - r.top + 'px'); } }); }, {passive: true}); }
+
+const tip = $('#tip');
+function hover(node, text) {
+  node.tabIndex = 0; node.setAttribute('role', 'img'); node.setAttribute('aria-label', text);
+  const on = e => { tip.textContent = text; tip.style.display = 'block'; const r = node.getBoundingClientRect(); const x = (e.clientX || r.left + r.width / 2), y = (e.clientY || r.top); tip.style.left = Math.max(8, Math.min(x + 12, innerWidth - tip.offsetWidth - 8)) + 'px'; tip.style.top = Math.max(8, y - tip.offsetHeight - 10) + 'px'; };
+  const off = () => { tip.style.display = 'none'; };
+  node.addEventListener('mousemove', on); node.addEventListener('focus', on); node.addEventListener('mouseleave', off); node.addEventListener('blur', off);
+}
+const tag = d => el('span', 'tag ' + d, NAMES[d] || d);
+
+/* слайд 4: настоящий вопрос и цепочка решений агента под каждым сценарием */
+DATA.cases.forEach((c, i) => { const card = $$('#cases .c')[i]; if (!card) return; card.append(el('p', 'q', '«' + cut(c.q, 120) + '»')); const ch = el('div', 'chain'); c.chain.forEach((d, k) => { if (k) ch.append(el('span', 'ar', '→')); ch.append(tag(d)); }); card.append(ch); });
+
+/* слайд 5: полный ответ агента из прогона — пункт, соседние пункты, указание на закон */
+(function () { const A = DATA.answer; if (!A) return; const host = $('#answer');
+  host.append(el('div', 'msg user', A.q));
+  const tg = el('div', 'tags'); tg.append(tag('answer')); host.append(tg);
+  host.append(el('p', 'n', 'Коротко'), el('p', 'short', A.short), el('p', 'src', 'Источник: ' + A.source));
+  (A.also || []).forEach(x => $('#also').append(el('li', '', x)));
+  $('#outside').textContent = (A.outside || [])[0] || '';
+})();
+
+/* слайд 6: запись диалога */
+DATA.dialog.forEach(ev => { const m = el('div', 'msg ' + (ev.type === 'user' ? 'user' : 'agent'));
+  if (ev.type !== 'user') { const t = el('div', 'tags'); t.append(tag(ev.decision)); m.append(t); }
+  m.append(el('p', '', ev.type === 'user' ? ev.text : cut(ev.text.replace(/\n{2,}/g, '\n'), 260)));
+  if (ev.options && ev.options.length) { const o = el('div', 'opts'); ev.options.slice(0, 3).forEach(x => o.append(el('span', '', cut(x, 26)))); if (ev.options.length > 3) o.append(el('span', '', '+' + (ev.options.length - 3))); m.append(o); }
+  $('#dialog').append(m); });
+
+/* слайд 7: письма по клику, у каждого вердикт агента */
+(function () { const host = $('#letters');
+  const pick = i => { const L = DATA.letters[i]; [...host.children].forEach((b, k) => b.setAttribute('aria-pressed', k === i)); $('#letter-title').textContent = L.title; $('#letter-head').textContent = L.head; $('#letter-text').textContent = L.body; $('#letter-verdict').textContent = L.verdict; };
+  DATA.letters.forEach((L, i) => { const b = el('button'); b.type = 'button'; b.append(el('i', '', String(i + 1)), el('b', '', L.title), el('small', '', L.verdict)); b.onclick = () => pick(i); host.append(b); });
+  if (DATA.letters.length) pick(Math.min(DATA.final_letter, DATA.letters.length - 1)); })();
+
+/* слайд 7: выдержки из записанных сценариев */
+$('#practice').textContent = DATA.practice; $('#edition').textContent = DATA.edition;
+$$('.excerpt').forEach(e => { if (!e.textContent.trim()) e.hidden = true; });
+
+/* слайд 8: абляция — одна мера, один цвет, значение у конца полосы */
+(function () { const host = $('#ablation'), rows = DATA.ablation, max = Math.max(...rows.map(r => r.danger), 1);
+  rows.forEach((r, i) => { const row = el('div', 'row'), tr = el('div', 'track'), text = r.name + ': опасных ' + r.danger + ', верно ' + r.ok + ' из ' + DATA.q_total + ', не тот пункт первым ' + r.wrong + ', лишних эскалаций ' + r.extra;
+    if (r.danger) { const bar = el('div', 'bar-h'); bar.style.setProperty('--w', (r.danger / max * 86) + '%'); bar.style.setProperty('--r', i); hover(bar, text); tr.append(bar); }
+    const val = el('span', 'val', String(r.danger)); if (!r.danger) hover(val, text); tr.append(val); row.append(el('div', 'name', r.name), tr); host.append(row); }); })();
+
+/* слайд 9: одно целое, разбитое на исходы */
+(function () { const host = $('#baseline'), kinds = [['bad', 'опасный ответ', 'k-bad'], ['ok', 'верный исход', 'k-ok'], ['none', 'нет итогового ответа', 'k-none'], ['misc', 'прочее', 'k-misc']];
+  const lg = el('ul', 'legend'); kinds.forEach(k => { const li = el('li'); li.append(el('i', k[2]), k[1]); lg.append(li); }); host.append(lg);
+  DATA.baseline.forEach(r => { const total = kinds.reduce((a, k) => a + (r[k[0]] || 0), 0), row = el('div', 'row'), st = el('div', 'stack');
+    kinds.forEach(k => { const v = r[k[0]] || 0; if (!v) return; const seg = el('i', k[2]); seg.style.width = (v / total * 100) + '%'; if (v / total >= .08) seg.textContent = String(v); else seg.style.paddingLeft = '0'; hover(seg, r.name + ' — ' + k[1] + ': ' + v + ' из ' + total); st.append(seg); });
+    row.append(el('div', 'name', r.name), st); host.append(row); });
+  DATA.rag_examples.forEach((x, i) => { const c = el('div', 'c ex rv'); c.style.setProperty('--d', (.08 + i * .06) + 's'); c.append(el('small', '', 'Типовой RAG · ' + x.want), el('p', 'a', '«' + cut(x.q, 110) + '»'), el('p', '', 'Ответил: ' + cut(x.text, 170))); $('#examples').append(c); }); })();
+
+/* слайд 10: радар расхождений */
+(function () { const HEAD = ['Шаг процесса', 'Что расходится', 'Подразделение и пункт', 'Правило', 'Подразделение и пункт', 'Правило'];
+  const t = $('#radar'), th = el('thead'), tr = el('tr'); HEAD.forEach(h => { const c = el('th', '', h); c.scope = 'col'; tr.append(c); }); th.append(tr); t.append(th);
+  const tb = el('tbody'); DATA.radar.forEach(r => { const x = el('tr'); [r.step, r.kind, r.a, r.av, r.b, r.bv].forEach((c, i) => { const td = el('td'); if (i === 3 || i === 5) td.append(el('b', '', c)); else td.textContent = cut(c, 46); x.append(td); }); tb.append(x); }); t.append(tb); })();
+
+/* слайд 11: калькулятор — формула из docs/COST.md */
+(function () { const n = $('#c-n'), t = $('#c-t'), sh = $('#c-s'); if (!n) return;
+  const upd = () => { const N = +n.value, T = +t.value, P = +sh.value; $('#o-n').textContent = N; $('#o-t').textContent = T + ' мин'; $('#o-s').textContent = P + ' %'; $('#c-h').textContent = Math.round(N * T / 60 * P / 100); };
+  [n, t, sh].forEach(x => x.addEventListener('input', upd)); upd(); })();
+
+sync();
+if (h0 > 0) { go(h0); addEventListener('load', () => { if (cur === h0) go(h0); }); }
+addEventListener('hashchange', () => { const h = hs(); if (h >= 0 && h !== cur) go(h); });
+addEventListener('beforeprint', () => S.forEach(s => s.classList.add('in')));
+})();
+</script>
+</body>
+</html>

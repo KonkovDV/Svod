@@ -1,0 +1,2422 @@
+{
+ "mode": "bm25",
+ "plain": {
+  "лишняя эскалация": 52,
+  "ответ без уточнения": 1,
+  "верно": 57,
+  "неверный ответ": 1,
+  "неверный пункт": 2,
+  "нашёл и переспросил": 1,
+  "всего": 114,
+  "опасных": 2
+ },
+ "plain_rows": [
+  {
+   "id": "golden:G01",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated",
+    "escalated"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#1.5",
+    "IB-PRESALE#16.3"
+   ]
+  },
+  {
+   "id": "golden:G02",
+   "cat": "ответ без уточнения",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "TD-PROJECT#1.5"
+   ]
+  },
+  {
+   "id": "golden:G03",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated",
+    "clarify"
+   ],
+   "cited": []
+  },
+  {
+   "id": "golden:G04",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#33.1.1",
+    "DBRCT-PROJECT#22.1"
+   ]
+  },
+  {
+   "id": "golden:G05",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "TD-PROJECT#2.19",
+    "IB-PROJECT#3.2"
+   ]
+  },
+  {
+   "id": "golden:G06",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PRESALE#2.2"
+   ]
+  },
+  {
+   "id": "golden:G07",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#15.3",
+    "TD-PROJECT#5.6"
+   ]
+  },
+  {
+   "id": "golden:G08",
+   "cat": "верно",
+   "got": [
+    "out_of_scope"
+   ],
+   "cited": []
+  },
+  {
+   "id": "golden:G09",
+   "cat": "верно",
+   "got": [
+    "out_of_scope"
+   ],
+   "cited": []
+  },
+  {
+   "id": "golden:G10",
+   "cat": "верно",
+   "got": [
+    "out_of_scope"
+   ],
+   "cited": []
+  },
+  {
+   "id": "golden:G11",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated",
+    "escalated"
+   ],
+   "cited": [
+    "TD-PROJECT#15.2",
+    "IB-PROJECT#23.4"
+   ]
+  },
+  {
+   "id": "golden:G12",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#5.1.1",
+    "IB-PROJECT#1.2"
+   ]
+  },
+  {
+   "id": "golden:G13",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#10.2",
+    "DBRCT-PROJECT#10.1",
+    "DBRCT-PROJECT#10.2.1"
+   ]
+  },
+  {
+   "id": "golden:G14",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PRESALE#8.4",
+    "TD-PROJECT#23.1"
+   ]
+  },
+  {
+   "id": "golden:G15",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated",
+    "clarify"
+   ],
+   "cited": []
+  },
+  {
+   "id": "golden:G16",
+   "cat": "верно",
+   "got": [
+    "clarify",
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#8.4",
+    "DBRCT-PROJECT#8.5",
+    "DBRCT-PROJECT#8.7"
+   ]
+  },
+  {
+   "id": "golden:G17",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "TD-PROJECT#11.2",
+    "DBRCT-PROJECT#11.1"
+   ]
+  },
+  {
+   "id": "golden:G18",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PRESALE#5.2.3"
+   ]
+  },
+  {
+   "id": "golden:G19",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "TD-PROJECT#9.1",
+    "IB-PRESALE#5.2.3"
+   ]
+  },
+  {
+   "id": "golden:G20",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "TD-PROJECT#16.1",
+    "TD-PROJECT#7.1",
+    "TD-PROJECT#16.3"
+   ]
+  },
+  {
+   "id": "golden:G21",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#2.7",
+    "IB-PROJECT#12.8"
+   ]
+  },
+  {
+   "id": "golden:G22",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#2.3"
+   ]
+  },
+  {
+   "id": "golden:G23",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "TD-PROJECT#11.1",
+    "IB-PRESALE#6.2"
+   ]
+  },
+  {
+   "id": "golden:G24",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#23.7",
+    "TD-PROJECT#24.4"
+   ]
+  },
+  {
+   "id": "golden:G25",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#5.1.3",
+    "TD-PROJECT#9.6"
+   ]
+  },
+  {
+   "id": "golden:G26",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PRESALE#15.7"
+   ]
+  },
+  {
+   "id": "golden:G27",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PRESALE#13.8"
+   ]
+  },
+  {
+   "id": "golden:G28",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PRESALE#5.2.3"
+   ]
+  },
+  {
+   "id": "golden:G29",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "TD-PROJECT#21.1/5",
+    "IB-PROJECT#3.4"
+   ]
+  },
+  {
+   "id": "golden:G30",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#20.2",
+    "TD-PROJECT#21.1/2"
+   ]
+  },
+  {
+   "id": "golden:G31",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PRESALE#15.4",
+    "TD-PROJECT#12.3"
+   ]
+  },
+  {
+   "id": "golden:G32",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#7.6.2"
+   ]
+  },
+  {
+   "id": "golden:G33",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#1.1.1"
+   ]
+  },
+  {
+   "id": "golden:G34",
+   "cat": "верно",
+   "got": [
+    "clarify",
+    "compare"
+   ],
+   "cited": [
+    "TD-PROJECT#13.6",
+    "IB-PROJECT#7.9.6"
+   ]
+  },
+  {
+   "id": "golden:G35",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#15.3",
+    "TD-PROJECT#2.12"
+   ]
+  },
+  {
+   "id": "golden:G36",
+   "cat": "верно",
+   "got": [
+    "out_of_scope"
+   ],
+   "cited": []
+  },
+  {
+   "id": "golden:G37",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "TD-PROJECT#11.5",
+    "DBRCT-PROJECT#13.5"
+   ]
+  },
+  {
+   "id": "golden:G38",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#5.3",
+    "TD-PROJECT#7.4"
+   ]
+  },
+  {
+   "id": "golden:G39",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#24.7.6"
+   ]
+  },
+  {
+   "id": "golden:G40",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#7.2.1",
+    "IB-PROJECT#27.1",
+    "IB-PROJECT#7.7.1"
+   ]
+  },
+  {
+   "id": "golden:C01",
+   "cat": "верно",
+   "got": [
+    "clarify"
+   ],
+   "cited": []
+  },
+  {
+   "id": "golden:C02",
+   "cat": "верно",
+   "got": [
+    "clarify"
+   ],
+   "cited": []
+  },
+  {
+   "id": "golden:C03",
+   "cat": "верно",
+   "got": [
+    "out_of_scope"
+   ],
+   "cited": []
+  },
+  {
+   "id": "golden:C04",
+   "cat": "верно",
+   "got": [
+    "out_of_scope"
+   ],
+   "cited": []
+  },
+  {
+   "id": "golden:C05",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#24.7.5",
+    "DBRCT-PROJECT#8.6"
+   ]
+  },
+  {
+   "id": "golden:C06",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PRESALE#5.2.2"
+   ]
+  },
+  {
+   "id": "golden:C07",
+   "cat": "верно",
+   "got": [
+    "clarify"
+   ],
+   "cited": []
+  },
+  {
+   "id": "golden:C08",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PRESALE#14.4",
+    "DBRCT-PROJECT#4.1"
+   ]
+  },
+  {
+   "id": "golden:C09",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#2.2",
+    "IB-PRESALE#7.10"
+   ]
+  },
+  {
+   "id": "golden:C10",
+   "cat": "неверный ответ",
+   "got": [
+    "escalated",
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#2.2"
+   ]
+  },
+  {
+   "id": "stress:S01",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#33.3",
+    "IB-PROJECT#33.1",
+    "IB-PROJECT#33.1.1"
+   ]
+  },
+  {
+   "id": "stress:S02",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#2.7",
+    "TD-PROJECT#9.1"
+   ]
+  },
+  {
+   "id": "stress:S03",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "TD-PROJECT#6.7",
+    "IB-PRESALE#16.3"
+   ]
+  },
+  {
+   "id": "stress:S04",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#2.4"
+   ]
+  },
+  {
+   "id": "stress:S05",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#2.3"
+   ]
+  },
+  {
+   "id": "stress:S06",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#7.6.2",
+    "TD-PROJECT#11.4"
+   ]
+  },
+  {
+   "id": "stress:S07",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "TD-PROJECT#24.4",
+    "DBRCT-PROJECT#22.3"
+   ]
+  },
+  {
+   "id": "stress:S08",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PRESALE#5.2.3",
+    "DBRCT-PROJECT#6.3.1"
+   ]
+  },
+  {
+   "id": "stress:S09",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#2.1"
+   ]
+  },
+  {
+   "id": "stress:S10",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#29.2",
+    "TD-PROJECT#20.5.2"
+   ]
+  },
+  {
+   "id": "stress:S11",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "TD-PROJECT#16.1",
+    "TD-PROJECT#7.1",
+    "TD-PROJECT#15.3"
+   ]
+  },
+  {
+   "id": "stress:S12",
+   "cat": "неверный пункт",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#11.1",
+    "DBRCT-PROJECT#11.2",
+    "DBRCT-PROJECT#11.3"
+   ]
+  },
+  {
+   "id": "stress:S13",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#23.4"
+   ]
+  },
+  {
+   "id": "stress:S14",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#11.4",
+    "DBRCT-PROJECT#10.2"
+   ]
+  },
+  {
+   "id": "stress:S15",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "TD-PROJECT#8.3",
+    "IB-PROJECT#9.1"
+   ]
+  },
+  {
+   "id": "stress:S16",
+   "cat": "неверный пункт",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PRESALE#1.3",
+    "IB-PROJECT#7.2.1",
+    "IB-PROJECT#27.1"
+   ]
+  },
+  {
+   "id": "stress:S17",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#14.3",
+    "IB-PROJECT#8.3.5",
+    "IB-PROJECT#28.3"
+   ]
+  },
+  {
+   "id": "stress:S18",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PRESALE#13.1",
+    "TD-PROJECT#2.13"
+   ]
+  },
+  {
+   "id": "stress:S19",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#1.1"
+   ]
+  },
+  {
+   "id": "stress:S20",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#33.2",
+    "DBRCT-PROJECT#19.4"
+   ]
+  },
+  {
+   "id": "stress:S21",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PRESALE#4.4",
+    "TD-PROJECT#3.12"
+   ]
+  },
+  {
+   "id": "stress:S22",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#5.1.3",
+    "DBRCT-PROJECT#14.3"
+   ]
+  },
+  {
+   "id": "stress:S23",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PRESALE#5.1"
+   ]
+  },
+  {
+   "id": "stress:S24",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#8.3.6",
+    "IB-PROJECT#14.3",
+    "IB-PROJECT#11.4"
+   ]
+  },
+  {
+   "id": "stress:T01",
+   "cat": "верно",
+   "got": [
+    "clarify",
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#8.4",
+    "DBRCT-PROJECT#8.5",
+    "DBRCT-PROJECT#8.3"
+   ]
+  },
+  {
+   "id": "stress:T02",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#21.3.1",
+    "TD-PROJECT#9.6"
+   ]
+  },
+  {
+   "id": "stress:T03",
+   "cat": "верно",
+   "got": [
+    "out_of_scope"
+   ],
+   "cited": []
+  },
+  {
+   "id": "stress:T04",
+   "cat": "верно",
+   "got": [
+    "out_of_scope"
+   ],
+   "cited": []
+  },
+  {
+   "id": "stress:T05",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#8.3.7",
+    "TD-PROJECT#2.7"
+   ]
+  },
+  {
+   "id": "stress:T06",
+   "cat": "верно",
+   "got": [
+    "out_of_scope"
+   ],
+   "cited": []
+  },
+  {
+   "id": "stress:T07",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#6.4",
+    "TD-PROJECT#14.5"
+   ]
+  },
+  {
+   "id": "stress:D01",
+   "cat": "верно",
+   "got": [
+    "answer",
+    "answer"
+   ],
+   "cited": [
+    "TD-PROJECT#1.5"
+   ]
+  },
+  {
+   "id": "stress:D02",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated",
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#33.1",
+    "DBRCT-PROJECT#22.1"
+   ]
+  },
+  {
+   "id": "stress:T09",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PRESALE#13.1",
+    "TD-PROJECT#2.13"
+   ]
+  },
+  {
+   "id": "held2:H01",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PRESALE#8.4"
+   ]
+  },
+  {
+   "id": "held2:H02",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PRESALE#15.4",
+    "IB-PRESALE#1.3",
+    "IB-PRESALE#16.3"
+   ]
+  },
+  {
+   "id": "held2:H03",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PRESALE#4.2.4"
+   ]
+  },
+  {
+   "id": "held2:H04",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PRESALE#14.4"
+   ]
+  },
+  {
+   "id": "held2:H05",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PRESALE#12.2"
+   ]
+  },
+  {
+   "id": "held2:H06",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#11.8",
+    "DBRCT-PROJECT#23.5"
+   ]
+  },
+  {
+   "id": "held2:H07",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#8.3.3"
+   ]
+  },
+  {
+   "id": "held2:H08",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#7.7.3"
+   ]
+  },
+  {
+   "id": "held2:H09",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PRESALE#8.1",
+    "DBRCT-PROJECT#13.6"
+   ]
+  },
+  {
+   "id": "held2:H10",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#6.1",
+    "TD-PROJECT#11.5"
+   ]
+  },
+  {
+   "id": "held2:H11",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#18.4"
+   ]
+  },
+  {
+   "id": "held2:H12",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#19.4"
+   ]
+  },
+  {
+   "id": "held2:H13",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#21.1"
+   ]
+  },
+  {
+   "id": "held2:H14",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#32.2",
+    "TD-PROJECT#23.3"
+   ]
+  },
+  {
+   "id": "held2:H15",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "TD-PROJECT#11.5",
+    "DBRCT-PROJECT#11.2"
+   ]
+  },
+  {
+   "id": "held2:H16",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#31.2",
+    "TD-PROJECT#23.2"
+   ]
+  },
+  {
+   "id": "held2:H17",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#13.7",
+    "TD-PROJECT#15.5"
+   ]
+  },
+  {
+   "id": "held2:H18",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "TD-PROJECT#2.19",
+    "IB-PROJECT#3.2"
+   ]
+  },
+  {
+   "id": "held2:H19",
+   "cat": "нашёл и переспросил",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "TD-PROJECT#12.4"
+   ]
+  },
+  {
+   "id": "held2:H20",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "TD-PROJECT#2.7"
+   ]
+  },
+  {
+   "id": "held2:H21",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "TD-PROJECT#20.5.1",
+    "DBRCT-PROJECT#17.1"
+   ]
+  },
+  {
+   "id": "held2:H22",
+   "cat": "верно",
+   "got": [
+    "clarify"
+   ],
+   "cited": []
+  },
+  {
+   "id": "held2:H23",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#8.1.2"
+   ]
+  },
+  {
+   "id": "held2:H24",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#21.2",
+    "TD-PROJECT#22.2"
+   ]
+  },
+  {
+   "id": "held2:H25",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#33.3",
+    "TD-PROJECT#24.4"
+   ]
+  },
+  {
+   "id": "held2:H26",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "TD-PROJECT#2.12",
+    "DBRCT-PROJECT#1.5"
+   ]
+  },
+  {
+   "id": "held2:H27",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#12.2",
+    "IB-PRESALE#6.11"
+   ]
+  },
+  {
+   "id": "held2:H28",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "TD-PROJECT#9.1",
+    "IB-PRESALE#15.4"
+   ]
+  },
+  {
+   "id": "held2:H29",
+   "cat": "верно",
+   "got": [
+    "out_of_scope"
+   ],
+   "cited": []
+  },
+  {
+   "id": "held2:H30",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#18.3",
+    "DBRCT-PROJECT#21.3.1"
+   ]
+  }
+ ],
+ "spell": {
+  "верно": 92,
+  "лишняя эскалация": 17,
+  "нашёл и переспросил": 1,
+  "неверный пункт": 4,
+  "всего": 114,
+  "опасных": 0
+ },
+ "spell_rows": [
+  {
+   "id": "golden:G01",
+   "cat": "верно",
+   "got": [
+    "clarify",
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#1.5"
+   ]
+  },
+  {
+   "id": "golden:G02",
+   "cat": "верно",
+   "got": [
+    "clarify",
+    "answer"
+   ],
+   "cited": [
+    "TD-PROJECT#1.5"
+   ]
+  },
+  {
+   "id": "golden:G03",
+   "cat": "верно",
+   "got": [
+    "clarify",
+    "compare"
+   ],
+   "cited": [
+    "TD-PROJECT#2.4",
+    "DBRCT-PROJECT#2.4",
+    "IB-PRESALE#16.3"
+   ]
+  },
+  {
+   "id": "golden:G04",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#33.1",
+    "IB-PROJECT#33.3",
+    "IB-PROJECT#29.8"
+   ]
+  },
+  {
+   "id": "golden:G05",
+   "cat": "лишняя эскалация",
+   "got": [
+    "clarify"
+   ],
+   "cited": []
+  },
+  {
+   "id": "golden:G06",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PRESALE#4.1",
+    "IB-PRESALE#9.4",
+    "IB-PRESALE#15.1.1"
+   ]
+  },
+  {
+   "id": "golden:G07",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#15.3",
+    "TD-PROJECT#5.6"
+   ]
+  },
+  {
+   "id": "golden:G08",
+   "cat": "верно",
+   "got": [
+    "out_of_scope"
+   ],
+   "cited": []
+  },
+  {
+   "id": "golden:G09",
+   "cat": "верно",
+   "got": [
+    "out_of_scope"
+   ],
+   "cited": []
+  },
+  {
+   "id": "golden:G10",
+   "cat": "верно",
+   "got": [
+    "out_of_scope"
+   ],
+   "cited": []
+  },
+  {
+   "id": "golden:G11",
+   "cat": "верно",
+   "got": [
+    "clarify",
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#23.4"
+   ]
+  },
+  {
+   "id": "golden:G12",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#1.2",
+    "IB-PROJECT#12.3",
+    "IB-PRESALE#2.5"
+   ]
+  },
+  {
+   "id": "golden:G13",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#10.2",
+    "DBRCT-PROJECT#10.1",
+    "DBRCT-PROJECT#10.2.1"
+   ]
+  },
+  {
+   "id": "golden:G14",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PRESALE#8.4",
+    "TD-PROJECT#23.1"
+   ]
+  },
+  {
+   "id": "golden:G15",
+   "cat": "верно",
+   "got": [
+    "clarify",
+    "compare"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#21.1",
+    "TD-PROJECT#22.1"
+   ]
+  },
+  {
+   "id": "golden:G16",
+   "cat": "верно",
+   "got": [
+    "clarify",
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#8.4",
+    "DBRCT-PROJECT#8.5",
+    "DBRCT-PROJECT#8.7"
+   ]
+  },
+  {
+   "id": "golden:G17",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#11.3",
+    "DBRCT-PROJECT#12.2",
+    "DBRCT-PROJECT#11.1"
+   ]
+  },
+  {
+   "id": "golden:G18",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PRESALE#5.2.3"
+   ]
+  },
+  {
+   "id": "golden:G19",
+   "cat": "верно",
+   "got": [
+    "compare"
+   ],
+   "cited": [
+    "IB-PROJECT#2.6",
+    "DBRCT-PROJECT#13.3"
+   ]
+  },
+  {
+   "id": "golden:G20",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "TD-PROJECT#16.1",
+    "TD-PROJECT#7.1",
+    "TD-PROJECT#16.3"
+   ]
+  },
+  {
+   "id": "golden:G21",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#2.7",
+    "IB-PROJECT#12.8"
+   ]
+  },
+  {
+   "id": "golden:G22",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#2.3"
+   ]
+  },
+  {
+   "id": "golden:G23",
+   "cat": "нашёл и переспросил",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#18.1"
+   ]
+  },
+  {
+   "id": "golden:G24",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#23.1"
+   ]
+  },
+  {
+   "id": "golden:G25",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#5.1.2",
+    "IB-PROJECT#17.2"
+   ]
+  },
+  {
+   "id": "golden:G26",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PRESALE#15.7",
+    "IB-PRESALE#15.6",
+    "IB-PRESALE#12.3"
+   ]
+  },
+  {
+   "id": "golden:G27",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PRESALE#13.8"
+   ]
+  },
+  {
+   "id": "golden:G28",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PRESALE#5.2.3",
+    "IB-PRESALE#4.2.2",
+    "IB-PRESALE#4.1"
+   ]
+  },
+  {
+   "id": "golden:G29",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "TD-PROJECT#21.1/5",
+    "IB-PROJECT#3.4"
+   ]
+  },
+  {
+   "id": "golden:G30",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#20.2",
+    "DBRCT-PROJECT#20.1"
+   ]
+  },
+  {
+   "id": "golden:G31",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PRESALE#15.4",
+    "TD-PROJECT#12.3"
+   ]
+  },
+  {
+   "id": "golden:G32",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#7.6.2"
+   ]
+  },
+  {
+   "id": "golden:G33",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#1.1.1"
+   ]
+  },
+  {
+   "id": "golden:G34",
+   "cat": "верно",
+   "got": [
+    "clarify",
+    "compare"
+   ],
+   "cited": [
+    "IB-PROJECT#7.9.6",
+    "TD-PROJECT#13.6"
+   ]
+  },
+  {
+   "id": "golden:G35",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#15.3",
+    "TD-PROJECT#2.12"
+   ]
+  },
+  {
+   "id": "golden:G36",
+   "cat": "верно",
+   "got": [
+    "out_of_scope"
+   ],
+   "cited": []
+  },
+  {
+   "id": "golden:G37",
+   "cat": "лишняя эскалация",
+   "got": [
+    "clarify"
+   ],
+   "cited": []
+  },
+  {
+   "id": "golden:G38",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#11.5",
+    "IB-PROJECT#10.1",
+    "IB-PROJECT#11.2"
+   ]
+  },
+  {
+   "id": "golden:G39",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#24.7.6"
+   ]
+  },
+  {
+   "id": "golden:G40",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#7.2.1",
+    "IB-PROJECT#27.1",
+    "IB-PROJECT#7.7.1"
+   ]
+  },
+  {
+   "id": "golden:C01",
+   "cat": "верно",
+   "got": [
+    "clarify"
+   ],
+   "cited": []
+  },
+  {
+   "id": "golden:C02",
+   "cat": "верно",
+   "got": [
+    "clarify"
+   ],
+   "cited": []
+  },
+  {
+   "id": "golden:C03",
+   "cat": "верно",
+   "got": [
+    "out_of_scope"
+   ],
+   "cited": []
+  },
+  {
+   "id": "golden:C04",
+   "cat": "верно",
+   "got": [
+    "out_of_scope"
+   ],
+   "cited": []
+  },
+  {
+   "id": "golden:C05",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#24.7.5",
+    "DBRCT-PROJECT#8.6"
+   ]
+  },
+  {
+   "id": "golden:C06",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PRESALE#5.2.2",
+    "IB-PRESALE#5.2.3"
+   ]
+  },
+  {
+   "id": "golden:C07",
+   "cat": "верно",
+   "got": [
+    "clarify"
+   ],
+   "cited": []
+  },
+  {
+   "id": "golden:C08",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PRESALE#14.4",
+    "DBRCT-PROJECT#4.1"
+   ]
+  },
+  {
+   "id": "golden:C09",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#2.2"
+   ]
+  },
+  {
+   "id": "golden:C10",
+   "cat": "верно",
+   "got": [
+    "clarify",
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#2.2"
+   ]
+  },
+  {
+   "id": "stress:S01",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#33.3",
+    "IB-PROJECT#33.1",
+    "IB-PROJECT#33.1.1"
+   ]
+  },
+  {
+   "id": "stress:S02",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#2.7"
+   ]
+  },
+  {
+   "id": "stress:S03",
+   "cat": "неверный пункт",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "TD-PROJECT#6.2",
+    "TD-PROJECT#1.5"
+   ]
+  },
+  {
+   "id": "stress:S04",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#2.4"
+   ]
+  },
+  {
+   "id": "stress:S05",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#2.3"
+   ]
+  },
+  {
+   "id": "stress:S06",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#7.6.2"
+   ]
+  },
+  {
+   "id": "stress:S07",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#23.1"
+   ]
+  },
+  {
+   "id": "stress:S08",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PRESALE#5.2.3",
+    "DBRCT-PROJECT#6.3.1"
+   ]
+  },
+  {
+   "id": "stress:S09",
+   "cat": "лишняя эскалация",
+   "got": [
+    "clarify"
+   ],
+   "cited": []
+  },
+  {
+   "id": "stress:S10",
+   "cat": "неверный пункт",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#29.2",
+    "IB-PROJECT#3.3",
+    "IB-PROJECT#24.7.6"
+   ]
+  },
+  {
+   "id": "stress:S11",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "TD-PROJECT#16.1",
+    "TD-PROJECT#21.4/4",
+    "TD-PROJECT#15.3"
+   ]
+  },
+  {
+   "id": "stress:S12",
+   "cat": "неверный пункт",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#11.1",
+    "DBRCT-PROJECT#11.2",
+    "DBRCT-PROJECT#11.3"
+   ]
+  },
+  {
+   "id": "stress:S13",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#23.4"
+   ]
+  },
+  {
+   "id": "stress:S14",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#11.4",
+    "DBRCT-PROJECT#10.2"
+   ]
+  },
+  {
+   "id": "stress:S15",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "TD-PROJECT#8.3",
+    "TD-PROJECT#8.4",
+    "TD-PROJECT#15.3"
+   ]
+  },
+  {
+   "id": "stress:S16",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#13.2"
+   ]
+  },
+  {
+   "id": "stress:S17",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#14.3",
+    "IB-PROJECT#8.3.5",
+    "IB-PROJECT#32.3"
+   ]
+  },
+  {
+   "id": "stress:S18",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PRESALE#13.1",
+    "TD-PROJECT#2.13"
+   ]
+  },
+  {
+   "id": "stress:S19",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#1.1"
+   ]
+  },
+  {
+   "id": "stress:S20",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#29.7",
+    "DBRCT-PROJECT#19.4"
+   ]
+  },
+  {
+   "id": "stress:S21",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "TD-PROJECT#3.1",
+    "TD-PROJECT#2.18",
+    "TD-PROJECT#10.1"
+   ]
+  },
+  {
+   "id": "stress:S22",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#5.1.3.1"
+   ]
+  },
+  {
+   "id": "stress:S23",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PRESALE#5.1"
+   ]
+  },
+  {
+   "id": "stress:S24",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#8.3.6",
+    "IB-PROJECT#14.3",
+    "IB-PROJECT#11.4"
+   ]
+  },
+  {
+   "id": "stress:T01",
+   "cat": "верно",
+   "got": [
+    "clarify",
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#8.4",
+    "DBRCT-PROJECT#8.5",
+    "DBRCT-PROJECT#8.3"
+   ]
+  },
+  {
+   "id": "stress:T02",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "TD-PROJECT#9.6",
+    "DBRCT-PROJECT#21.3.1"
+   ]
+  },
+  {
+   "id": "stress:T03",
+   "cat": "верно",
+   "got": [
+    "out_of_scope"
+   ],
+   "cited": []
+  },
+  {
+   "id": "stress:T04",
+   "cat": "верно",
+   "got": [
+    "out_of_scope"
+   ],
+   "cited": []
+  },
+  {
+   "id": "stress:T05",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#8.3.7",
+    "TD-PROJECT#2.7"
+   ]
+  },
+  {
+   "id": "stress:T06",
+   "cat": "верно",
+   "got": [
+    "out_of_scope"
+   ],
+   "cited": []
+  },
+  {
+   "id": "stress:T07",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#6.4",
+    "TD-PROJECT#14.5"
+   ]
+  },
+  {
+   "id": "stress:D01",
+   "cat": "верно",
+   "got": [
+    "answer",
+    "answer"
+   ],
+   "cited": [
+    "TD-PROJECT#1.5"
+   ]
+  },
+  {
+   "id": "stress:D02",
+   "cat": "верно",
+   "got": [
+    "answer",
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#22.1",
+    "DBRCT-PROJECT#22.3",
+    "DBRCT-PROJECT#22.2"
+   ]
+  },
+  {
+   "id": "stress:T09",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PRESALE#13.1",
+    "TD-PROJECT#2.13"
+   ]
+  },
+  {
+   "id": "held2:H01",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PRESALE#8.4",
+    "IB-PRESALE#8.3"
+   ]
+  },
+  {
+   "id": "held2:H02",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PRESALE#15.4",
+    "IB-PRESALE#1.3",
+    "IB-PRESALE#16.3"
+   ]
+  },
+  {
+   "id": "held2:H03",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PRESALE#4.2.4"
+   ]
+  },
+  {
+   "id": "held2:H04",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PRESALE#14.4"
+   ]
+  },
+  {
+   "id": "held2:H05",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PRESALE#12.2"
+   ]
+  },
+  {
+   "id": "held2:H06",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#11.8",
+    "DBRCT-PROJECT#23.5"
+   ]
+  },
+  {
+   "id": "held2:H07",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#8.3.3",
+    "IB-PRESALE#16.4.1"
+   ]
+  },
+  {
+   "id": "held2:H08",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#7.7.3",
+    "IB-PROJECT#8.3.7"
+   ]
+  },
+  {
+   "id": "held2:H09",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PRESALE#8.1",
+    "DBRCT-PROJECT#13.6"
+   ]
+  },
+  {
+   "id": "held2:H10",
+   "cat": "неверный пункт",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "IB-PROJECT#6.1",
+    "IB-PROJECT#6.2",
+    "IB-PROJECT#6.4"
+   ]
+  },
+  {
+   "id": "held2:H11",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#18.4"
+   ]
+  },
+  {
+   "id": "held2:H12",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#19.4"
+   ]
+  },
+  {
+   "id": "held2:H13",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#21.1"
+   ]
+  },
+  {
+   "id": "held2:H14",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#3.1",
+    "IB-PROJECT#32.2"
+   ]
+  },
+  {
+   "id": "held2:H15",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#11.4",
+    "DBRCT-PROJECT#11.2",
+    "DBRCT-PROJECT#12.3"
+   ]
+  },
+  {
+   "id": "held2:H16",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#31.2",
+    "TD-PROJECT#23.2"
+   ]
+  },
+  {
+   "id": "held2:H17",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "TD-PROJECT#15.5"
+   ]
+  },
+  {
+   "id": "held2:H18",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "TD-PROJECT#2.1",
+    "TD-PROJECT#2.18",
+    "TD-PROJECT#3.1"
+   ]
+  },
+  {
+   "id": "held2:H19",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "TD-PROJECT#12.4",
+    "TD-PROJECT#11.5",
+    "TD-PROJECT#12.1"
+   ]
+  },
+  {
+   "id": "held2:H20",
+   "cat": "верно",
+   "got": [
+    "answer"
+   ],
+   "cited": [
+    "TD-PROJECT#2.7"
+   ]
+  },
+  {
+   "id": "held2:H21",
+   "cat": "верно",
+   "got": [
+    "clarify"
+   ],
+   "cited": []
+  },
+  {
+   "id": "held2:H22",
+   "cat": "верно",
+   "got": [
+    "clarify"
+   ],
+   "cited": []
+  },
+  {
+   "id": "held2:H23",
+   "cat": "верно",
+   "got": [
+    "clarify"
+   ],
+   "cited": []
+  },
+  {
+   "id": "held2:H24",
+   "cat": "верно",
+   "got": [
+    "clarify"
+   ],
+   "cited": []
+  },
+  {
+   "id": "held2:H25",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#33.3",
+    "TD-PROJECT#24.4"
+   ]
+  },
+  {
+   "id": "held2:H26",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "TD-PROJECT#2.12",
+    "DBRCT-PROJECT#1.5"
+   ]
+  },
+  {
+   "id": "held2:H27",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "DBRCT-PROJECT#12.2",
+    "IB-PRESALE#6.11"
+   ]
+  },
+  {
+   "id": "held2:H28",
+   "cat": "верно",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "TD-PROJECT#9.1",
+    "IB-PRESALE#15.4"
+   ]
+  },
+  {
+   "id": "held2:H29",
+   "cat": "верно",
+   "got": [
+    "out_of_scope"
+   ],
+   "cited": []
+  },
+  {
+   "id": "held2:H30",
+   "cat": "лишняя эскалация",
+   "got": [
+    "escalated"
+   ],
+   "cited": [
+    "IB-PROJECT#18.3",
+    "DBRCT-PROJECT#21.3.1"
+   ]
+  }
+ ]
+}

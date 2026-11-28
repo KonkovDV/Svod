@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Свод — демо-видео</title>
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<style>
+:root{--bg:#f4f6fa;--card:#fff;--ink:#1d1d20;--soft:#55555c;--red:#cc1e34;--line:#e3e5ea}
+@media (prefers-color-scheme:dark){:root{--bg:#141417;--card:#1d1d21;--ink:#f2f2f4;--soft:#b4b4bb;--red:#ff5a6e;--line:#33333a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Arial,Arimo,"Helvetica Neue",sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:28px 16px 48px}
+.eb{display:inline-flex;align-items:center;gap:8px;padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:14px;color:var(--soft)}
+.eb::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red)}
+h1{font-size:clamp(26px,4vw,40px);line-height:1.15;margin:14px 0 8px;letter-spacing:-.01em}
+p.lead{color:var(--soft);margin:0 0 20px;max-width:760px}
+video{display:block;width:100%;height:auto;border-radius:16px;background:#000;border:1px solid var(--line)}
+ol{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:6px}
+ol button{width:100%;text-align:left;display:flex;gap:12px;align-items:baseline;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+ol button:hover,ol button:focus-visible{border-color:var(--red);outline:none}
+.t{font-variant-numeric:tabular-nums;color:var(--red);font-weight:700;min-width:44px}
+footer{margin-top:24px;color:var(--soft);font-size:14px}
+.logo{display:block;width:230px;height:auto;margin:0 0 16px}
+a{color:var(--red)}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/logo-dark.png"><img class="logo" src="../assets/logo.png" alt="Свод — ответы по регламентам" width="230" height="75"></picture>
+  <p class="eb">Демо-видео · 2:03 · без звука</p>
+  <h1>«Свод» на регламентах задачи — одним дублем</h1>
+  <p class="lead">Три сценария заказчика на живом стенде: ответ с источником, уточнение подразделения, письмо в службу качества и её ответ из почты, затем аналитика и проверка пересказа. Запись непрерывная, без монтажа и без наложений: только экран стенда. Сцены перечислены под видео, по ним можно переходить.</p>
+  <video id="v" controls preload="metadata" playsinline><source src="svod-demo.mp4" type="video/mp4"><source src="svod-demo.webm" type="video/webm"></video>
+  <ol>
+      <li><button type="button" data-t="0"><span class="t">00:00</span>1. Стенд: четыре регламента задачи и поиск; ответы словами пунктов, без модели</button></li>
+      <li><button type="button" data-t="5"><span class="t">00:05</span>2. Правила подразделений разные — агент спрашивает, затем отвечает по п. 8.4 и подсказывает, что ещё учесть</button></li>
+      <li><button type="button" data-t="23"><span class="t">00:23</span>3. Комплексный проект — правила раздельно, чужое правило не подставляется</button></li>
+      <li><button type="button" data-t="33"><span class="t">00:33</span>4. В пункте два случая — агент спрашивает, какой ваш, и даёт однозначную инструкцию</button></li>
+      <li><button type="button" data-t="48"><span class="t">00:48</span>5. Другими словами и по-английски; ход рассуждения агента</button></li>
+      <li><button type="button" data-t="58"><span class="t">00:58</span>6. Ответа в регламентах нет — пример заказчика: письмо в службу качества, сотрудник в копии</button></li>
+      <li><button type="button" data-t="68"><span class="t">01:08</span>7. Служба качества отвечает из почты: промежуточное письмо, затем ответ владельца процесса</button></li>
+      <li><button type="button" data-t="85"><span class="t">01:25</span>8. Другой сотрудник спрашивает то же своими словами — ответ службы качества сразу</button></li>
+      <li><button type="button" data-t="97"><span class="t">01:37</span>9. Аналитика для службы качества: чего нет в регламентах, радар расхождений</button></li>
+      <li><button type="button" data-t="111"><span class="t">01:51</span>10. Проверка пересказа: подставная модель ошибается — проверка отклоняет каждую ошибку</button></li>
+  </ol>
+  <footer>Файл видео: <a href="svod-demo.mp4" download>svod-demo.mp4</a> · <a href="../index.html">страница проекта</a> · <a href="https://github.com/KonkovDV/Svod">репозиторий</a></footer>
+</main>
+<script>
+document.querySelectorAll('[data-t]').forEach(function(b){b.addEventListener('click',function(){var v=document.getElementById('v');v.currentTime=+b.dataset.t;v.play()})});
+</script>
+</body>
+</html>

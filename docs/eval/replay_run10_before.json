@@ -1,0 +1,20 @@
+{
+ "run": 10,
+ "dense": true,
+ "questions": 115,
+ "ok": 106,
+ "asked": 1,
+ "danger": 0,
+ "answers_by_model_or_extract": 64,
+ "answers_paraphrased": 40,
+ "claims_shown": 76,
+ "claims_total": 89,
+ "model_calls": {
+  "первые": 66,
+  "повторные": 18
+ },
+ "replayed_calls_missing": {
+  "другие пункты": 10
+ },
+ "code": "до правок проверки этапа 8 (как в прогоне 10)"
+}

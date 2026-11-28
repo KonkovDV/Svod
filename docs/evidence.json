@@ -1,0 +1,1107 @@
+{
+ "ab_rerank_off_q_danger": {
+  "v": 0,
+  "src": "docs/eval/ab_rerank.json",
+  "cmd": "python scripts/ab_rerank.py"
+ },
+ "ab_rerank_off_q_ok": {
+  "v": 105,
+  "src": "docs/eval/ab_rerank.json",
+  "cmd": "python scripts/ab_rerank.py"
+ },
+ "ab_rerank_off_q_wrong_clause": {
+  "v": 3,
+  "src": "docs/eval/ab_rerank.json",
+  "cmd": "python scripts/ab_rerank.py"
+ },
+ "ab_rerank_off_rt_ctrl_ok": {
+  "v": 31,
+  "src": "docs/eval/ab_rerank.json",
+  "cmd": "python scripts/ab_rerank.py"
+ },
+ "ab_rerank_off_rt_danger": {
+  "v": 4,
+  "src": "docs/eval/ab_rerank.json",
+  "cmd": "python scripts/ab_rerank.py"
+ },
+ "ab_rerank_off_rt_ok": {
+  "v": 138,
+  "src": "docs/eval/ab_rerank.json",
+  "cmd": "python scripts/ab_rerank.py"
+ },
+ "ab_rerank_off_rt_wrong_clause": {
+  "v": 14,
+  "src": "docs/eval/ab_rerank.json",
+  "cmd": "python scripts/ab_rerank.py"
+ },
+ "ab_rerank_on_q_danger": {
+  "v": 0,
+  "src": "docs/eval/ab_rerank.json",
+  "cmd": "python scripts/ab_rerank.py"
+ },
+ "ab_rerank_on_q_ok": {
+  "v": 107,
+  "src": "docs/eval/ab_rerank.json",
+  "cmd": "python scripts/ab_rerank.py"
+ },
+ "ab_rerank_on_q_wrong_clause": {
+  "v": 1,
+  "src": "docs/eval/ab_rerank.json",
+  "cmd": "python scripts/ab_rerank.py"
+ },
+ "ab_rerank_on_rt_ctrl_ok": {
+  "v": 33,
+  "src": "docs/eval/ab_rerank.json",
+  "cmd": "python scripts/ab_rerank.py"
+ },
+ "ab_rerank_on_rt_danger": {
+  "v": 4,
+  "src": "docs/eval/ab_rerank.json",
+  "cmd": "python scripts/ab_rerank.py"
+ },
+ "ab_rerank_on_rt_ok": {
+  "v": 148,
+  "src": "docs/eval/ab_rerank.json",
+  "cmd": "python scripts/ab_rerank.py"
+ },
+ "ab_rerank_on_rt_wrong_clause": {
+  "v": 6,
+  "src": "docs/eval/ab_rerank.json",
+  "cmd": "python scripts/ab_rerank.py"
+ },
+ "ablation_full_danger": {
+  "v": 0,
+  "src": "docs/eval/study_hybrid.json",
+  "cmd": "python scripts/study.py"
+ },
+ "ablation_no_coverage_extra": {
+  "v": 16,
+  "src": "docs/eval/study_hybrid.json",
+  "cmd": "python scripts/study.py"
+ },
+ "ablation_no_qtype_danger": {
+  "v": 1,
+  "src": "docs/eval/study_hybrid.json",
+  "cmd": "python scripts/study.py"
+ },
+ "ablation_no_units_danger": {
+  "v": 15,
+  "src": "docs/eval/study_hybrid.json",
+  "cmd": "python scripts/study.py"
+ },
+ "ablation_no_units_ok": {
+  "v": 68,
+  "src": "docs/eval/study_hybrid.json",
+  "cmd": "python scripts/study.py"
+ },
+ "ablation_units_p": {
+  "v": "< 0,001",
+  "src": "docs/eval/study_hybrid.json: точный тест Фишера",
+  "cmd": "python scripts/study.py"
+ },
+ "corpus_clauses": {
+  "v": 638,
+  "src": "var/index.json",
+  "cmd": "python -m svod ingest data/regulations"
+ },
+ "corpus_docs": {
+  "v": 4,
+  "src": "var/index.json",
+  "cmd": "python -m svod ingest data/regulations"
+ },
+ "coverage_bm25": {
+  "v": 0.66,
+  "src": "docs/eval/local_<набор>_bm25.json",
+  "cmd": "SVOD_NO_DENSE=1 python -m svod eval data/golden/<набор>.jsonl --json …"
+ },
+ "coverage_hybrid": {
+  "v": 0.67,
+  "src": "docs/eval/local_<набор>_hybrid.json",
+  "cmd": "python -m svod eval data/golden/<набор>.jsonl --json …"
+ },
+ "distract_clauses": {
+  "v": 3828,
+  "src": "docs/eval/distractors.json",
+  "cmd": "python scripts/distractors.py"
+ },
+ "distract_danger": {
+  "v": 0,
+  "src": "docs/eval/distractors.json",
+  "cmd": "python scripts/distractors.py"
+ },
+ "distract_docs": {
+  "v": 24,
+  "src": "docs/eval/distractors.json",
+  "cmd": "python scripts/distractors.py"
+ },
+ "distract_foreign": {
+  "v": 0,
+  "src": "docs/eval/distractors.json",
+  "cmd": "python scripts/distractors.py"
+ },
+ "distract_named": {
+  "v": 70,
+  "src": "docs/eval/distractors.json",
+  "cmd": "python scripts/distractors.py"
+ },
+ "distract_same": {
+  "v": 67,
+  "src": "docs/eval/distractors.json",
+  "cmd": "python scripts/distractors.py"
+ },
+ "distract_units": {
+  "v": 8,
+  "src": "docs/eval/distractors.json",
+  "cmd": "python scripts/distractors.py"
+ },
+ "eco_base_effect_k": {
+  "v": 151,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_base_emp_h": {
+  "v": 100,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_base_minutes": {
+  "v": 45,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_base_net_year_mln": {
+  "v": 1.54,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_base_qs_h": {
+  "v": 20,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_base_requests": {
+  "v": 200,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_base_roi": {
+  "v": 6.7,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_base_share_pct": {
+  "v": 67,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_base_value_answer": {
+  "v": 900,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_bold_effect_k": {
+  "v": 382,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_bold_emp_h": {
+  "v": 201,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_bold_minutes": {
+  "v": 60,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_bold_net_year_mln": {
+  "v": 4.31,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_bold_qs_h": {
+  "v": 40,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_bold_requests": {
+  "v": 300,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_bold_roi": {
+  "v": 17.1,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_bold_share_pct": {
+  "v": 67,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_bold_value_answer": {
+  "v": 1600,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_careful_effect_k": {
+  "v": 30,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_careful_emp_h": {
+  "v": 25,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_careful_minutes": {
+  "v": 30,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_careful_net_year_mln": {
+  "v": 0.09,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_careful_qs_h": {
+  "v": 5,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_careful_requests": {
+  "v": 100,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_careful_roi": {
+  "v": 1.3,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_careful_share_pct": {
+  "v": 50,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_careful_value_answer": {
+  "v": 450,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_cost_employee": {
+  "v": 7.4,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_cost_month_own": {
+  "v": 2341,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_cost_month_total": {
+  "v": 22341,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_cost_q_api": {
+  "v": 0.58,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_cost_q_own": {
+  "v": 0.89,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_cost_q_total": {
+  "v": 8.5,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_model_kop": {
+  "v": 0.72,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_questions_month": {
+  "v": 2640,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "eco_support_month": {
+  "v": 20000,
+  "src": "config/economics.json + docs/evidence.json",
+  "cmd": "python scripts/evidence.py"
+ },
+ "glossary_from_text": {
+  "v": 36,
+  "src": "var/index.json",
+  "cmd": "python -m svod ingest data/regulations"
+ },
+ "glossary_official": {
+  "v": 50,
+  "src": "config/glossary.json",
+  "cmd": ""
+ },
+ "llm_asked": {
+  "v": 1,
+  "src": "docs/eval/kaggle_run11.*",
+  "cmd": "make kaggle KAGGLE_USER=<аккаунт>"
+ },
+ "llm_calls": {
+  "v": 64,
+  "src": "docs/eval/kaggle_run11.*",
+  "cmd": "make kaggle KAGGLE_USER=<аккаунт>"
+ },
+ "llm_calls_per_question": {
+  "v": 0.77,
+  "src": "docs/eval/kaggle_run11.*",
+  "cmd": "make kaggle KAGGLE_USER=<аккаунт>"
+ },
+ "llm_claims_ok": {
+  "v": 108,
+  "src": "docs/eval/kaggle_run11.*",
+  "cmd": "make kaggle KAGGLE_USER=<аккаунт>"
+ },
+ "llm_claims_total": {
+  "v": 116,
+  "src": "docs/eval/kaggle_run11.*",
+  "cmd": "make kaggle KAGGLE_USER=<аккаунт>"
+ },
+ "llm_danger": {
+  "v": 0,
+  "src": "docs/eval/kaggle_run11.*",
+  "cmd": "make kaggle KAGGLE_USER=<аккаунт>"
+ },
+ "llm_gpu_seconds_per_question": {
+  "v": 5.9,
+  "src": "docs/eval/kaggle_run11.*",
+  "cmd": "make kaggle KAGGLE_USER=<аккаунт>"
+ },
+ "llm_median_s": {
+  "v": 7.6,
+  "src": "docs/eval/kaggle_run11.*",
+  "cmd": "make kaggle KAGGLE_USER=<аккаунт>"
+ },
+ "llm_ok": {
+  "v": 106,
+  "src": "docs/eval/kaggle_run11.*",
+  "cmd": "make kaggle KAGGLE_USER=<аккаунт>"
+ },
+ "llm_q_total": {
+  "v": 115,
+  "src": "docs/eval/kaggle_run11.*",
+  "cmd": "make kaggle KAGGLE_USER=<аккаунт>"
+ },
+ "llm_rephrases": {
+  "v": 8,
+  "src": "docs/eval/kaggle_run11.*",
+  "cmd": "make kaggle KAGGLE_USER=<аккаунт>"
+ },
+ "llm_retries": {
+  "v": 14,
+  "src": "docs/eval/kaggle_run11.*",
+  "cmd": "make kaggle KAGGLE_USER=<аккаунт>"
+ },
+ "llm_retry_saved": {
+  "v": 2,
+  "src": "docs/eval/kaggle_run11.*",
+  "cmd": "make kaggle KAGGLE_USER=<аккаунт>"
+ },
+ "llm_run": {
+  "v": 11,
+  "src": "docs/eval/kaggle_run11.*",
+  "cmd": "make kaggle KAGGLE_USER=<аккаунт>"
+ },
+ "llm_seconds_total": {
+  "v": 677,
+  "src": "docs/eval/kaggle_run11.*",
+  "cmd": "make kaggle KAGGLE_USER=<аккаунт>"
+ },
+ "llm_tokens_per_call": {
+  "v": 872,
+  "src": "docs/eval/kaggle_run11.*",
+  "cmd": "make kaggle KAGGLE_USER=<аккаунт>"
+ },
+ "llm_tokens_per_question": {
+  "v": 667,
+  "src": "docs/eval/kaggle_run11.*",
+  "cmd": "make kaggle KAGGLE_USER=<аккаунт>"
+ },
+ "llm_verified": {
+  "v": 56,
+  "src": "docs/eval/kaggle_run11.*",
+  "cmd": "make kaggle KAGGLE_USER=<аккаунт>"
+ },
+ "llm_verified_pct": {
+  "v": 88,
+  "src": "docs/eval/kaggle_run11.*",
+  "cmd": "make kaggle KAGGLE_USER=<аккаунт>"
+ },
+ "load_errors": {
+  "v": 0,
+  "src": "docs/eval/bench.json",
+  "cmd": "python scripts/bench.py"
+ },
+ "load_requests": {
+  "v": 120,
+  "src": "docs/eval/bench.json",
+  "cmd": "python scripts/bench.py"
+ },
+ "load_seconds": {
+  "v": 1.81,
+  "src": "docs/eval/bench.json",
+  "cmd": "python scripts/bench.py"
+ },
+ "mistral_asked": {
+  "v": 2,
+  "src": "docs/eval/llm_openrouter_mistral32.json",
+  "cmd": "python scripts/eval_llm.py openrouter_mistral32"
+ },
+ "mistral_calls": {
+  "v": 64,
+  "src": "docs/eval/llm_openrouter_mistral32.json",
+  "cmd": "python scripts/eval_llm.py openrouter_mistral32"
+ },
+ "mistral_claims_ok": {
+  "v": 79,
+  "src": "docs/eval/llm_openrouter_mistral32.json",
+  "cmd": "python scripts/eval_llm.py openrouter_mistral32"
+ },
+ "mistral_claims_total": {
+  "v": 80,
+  "src": "docs/eval/llm_openrouter_mistral32.json",
+  "cmd": "python scripts/eval_llm.py openrouter_mistral32"
+ },
+ "mistral_completion_tokens_per_question": {
+  "v": 118,
+  "src": "docs/eval/llm_openrouter_mistral32.json",
+  "cmd": "python scripts/eval_llm.py openrouter_mistral32"
+ },
+ "mistral_cost_per_1000_usd": {
+  "v": 0.071,
+  "src": "docs/eval/llm_openrouter_mistral32.json",
+  "cmd": "python scripts/eval_llm.py openrouter_mistral32"
+ },
+ "mistral_cost_usd": {
+  "v": 0.0081,
+  "src": "docs/eval/llm_openrouter_mistral32.json",
+  "cmd": "python scripts/eval_llm.py openrouter_mistral32"
+ },
+ "mistral_danger": {
+  "v": 0,
+  "src": "docs/eval/llm_openrouter_mistral32.json",
+  "cmd": "python scripts/eval_llm.py openrouter_mistral32"
+ },
+ "mistral_median_s": {
+  "v": 5.5,
+  "src": "docs/eval/llm_openrouter_mistral32.json",
+  "cmd": "python scripts/eval_llm.py openrouter_mistral32"
+ },
+ "mistral_official_cost_per_1000_usd": {
+  "v": 0.087,
+  "src": "docs/eval/llm_openrouter_mistral32.json × цена Mistral AI (scripts/evidence.py: OFFICIAL_PRICE)",
+  "cmd": "python scripts/eval_llm.py openrouter_mistral32"
+ },
+ "mistral_ok": {
+  "v": 106,
+  "src": "docs/eval/llm_openrouter_mistral32.json",
+  "cmd": "python scripts/eval_llm.py openrouter_mistral32"
+ },
+ "mistral_p90_s": {
+  "v": 12.8,
+  "src": "docs/eval/llm_openrouter_mistral32.json",
+  "cmd": "python scripts/eval_llm.py openrouter_mistral32"
+ },
+ "mistral_prompt_tokens_per_question": {
+  "v": 519,
+  "src": "docs/eval/llm_openrouter_mistral32.json",
+  "cmd": "python scripts/eval_llm.py openrouter_mistral32"
+ },
+ "mistral_q_total": {
+  "v": 115,
+  "src": "docs/eval/llm_openrouter_mistral32.json",
+  "cmd": "python scripts/eval_llm.py openrouter_mistral32"
+ },
+ "mistral_tokens_per_question": {
+  "v": 637,
+  "src": "docs/eval/llm_openrouter_mistral32.json",
+  "cmd": "python scripts/eval_llm.py openrouter_mistral32"
+ },
+ "mistral_verified": {
+  "v": 59,
+  "src": "docs/eval/llm_openrouter_mistral32.json",
+  "cmd": "python scripts/eval_llm.py openrouter_mistral32"
+ },
+ "proof_attacks": {
+  "v": 22,
+  "src": "src/svod/report.py: proof()",
+  "cmd": "стенд, вкладка «Проверка»; GET /api/proof"
+ },
+ "proof_blocked": {
+  "v": 22,
+  "src": "src/svod/report.py: proof()",
+  "cmd": "стенд, вкладка «Проверка»; GET /api/proof"
+ },
+ "q_asked_bm25": {
+  "v": 1,
+  "src": "docs/eval/local_<набор>_bm25.json",
+  "cmd": "SVOD_NO_DENSE=1 python -m svod eval data/golden/<набор>.jsonl --json …"
+ },
+ "q_asked_hybrid": {
+  "v": 2,
+  "src": "docs/eval/local_<набор>_hybrid.json",
+  "cmd": "python -m svod eval data/golden/<набор>.jsonl --json …"
+ },
+ "q_corpus_sha": {
+  "v": "6dc5f829eb848907",
+  "src": "docs/eval/local_<набор>_hybrid.json: meta",
+  "cmd": "python -m svod ingest"
+ },
+ "q_danger_bm25": {
+  "v": 0,
+  "src": "docs/eval/local_<набор>_bm25.json",
+  "cmd": "SVOD_NO_DENSE=1 python -m svod eval data/golden/<набор>.jsonl --json …"
+ },
+ "q_danger_hybrid": {
+  "v": 0,
+  "src": "docs/eval/local_<набор>_hybrid.json",
+  "cmd": "python -m svod eval data/golden/<набор>.jsonl --json …"
+ },
+ "q_danger_upper_pct": {
+  "v": 3.2,
+  "src": "docs/eval/local_<набор>_hybrid.json",
+  "cmd": "python -m svod eval data/golden/<набор>.jsonl --json …"
+ },
+ "q_dead_ends_bm25": {
+  "v": 0,
+  "src": "docs/eval/local_<набор>_bm25.json",
+  "cmd": "SVOD_NO_DENSE=1 python -m svod eval data/golden/<набор>.jsonl --json …"
+ },
+ "q_dead_ends_hybrid": {
+  "v": 0,
+  "src": "docs/eval/local_<набор>_hybrid.json",
+  "cmd": "python -m svod eval data/golden/<набор>.jsonl --json …"
+ },
+ "q_extra_bm25": {
+  "v": 6,
+  "src": "docs/eval/local_<набор>_bm25.json",
+  "cmd": "SVOD_NO_DENSE=1 python -m svod eval data/golden/<набор>.jsonl --json …"
+ },
+ "q_extra_hybrid": {
+  "v": 5,
+  "src": "docs/eval/local_<набор>_hybrid.json",
+  "cmd": "python -m svod eval data/golden/<набор>.jsonl --json …"
+ },
+ "q_leaks_bm25": {
+  "v": 0,
+  "src": "docs/eval/local_<набор>_bm25.json",
+  "cmd": "SVOD_NO_DENSE=1 python -m svod eval data/golden/<набор>.jsonl --json …"
+ },
+ "q_leaks_hybrid": {
+  "v": 0,
+  "src": "docs/eval/local_<набор>_hybrid.json",
+  "cmd": "python -m svod eval data/golden/<набор>.jsonl --json …"
+ },
+ "q_ok_bm25": {
+  "v": 103,
+  "src": "docs/eval/local_<набор>_bm25.json",
+  "cmd": "SVOD_NO_DENSE=1 python -m svod eval data/golden/<набор>.jsonl --json …"
+ },
+ "q_ok_hybrid": {
+  "v": 107,
+  "src": "docs/eval/local_<набор>_hybrid.json",
+  "cmd": "python -m svod eval data/golden/<набор>.jsonl --json …"
+ },
+ "q_sets_sha": {
+  "v": "29588914 41167883 9e588e60",
+  "src": "docs/eval/local_<набор>_hybrid.json: meta",
+  "cmd": "sha256 файлов"
+ },
+ "q_short_share_pct": {
+  "v": 45,
+  "src": "docs/eval/local_<набор>_hybrid.json",
+  "cmd": "python -m svod eval data/golden/<набор>.jsonl --json …"
+ },
+ "q_total": {
+  "v": 115,
+  "src": "docs/eval/local_<набор>_hybrid.json",
+  "cmd": "python -m svod eval data/golden/<набор>.jsonl --json …"
+ },
+ "q_wrong_clause_bm25": {
+  "v": 5,
+  "src": "docs/eval/local_<набор>_bm25.json",
+  "cmd": "SVOD_NO_DENSE=1 python -m svod eval data/golden/<набор>.jsonl --json …"
+ },
+ "q_wrong_clause_hybrid": {
+  "v": 1,
+  "src": "docs/eval/local_<набор>_hybrid.json",
+  "cmd": "python -m svod eval data/golden/<набор>.jsonl --json …"
+ },
+ "qwen_asked": {
+  "v": 1,
+  "src": "docs/eval/llm_openrouter_qwen3next.json",
+  "cmd": "python scripts/eval_llm.py openrouter_qwen3next"
+ },
+ "qwen_calls": {
+  "v": 64,
+  "src": "docs/eval/llm_openrouter_qwen3next.json",
+  "cmd": "python scripts/eval_llm.py openrouter_qwen3next"
+ },
+ "qwen_claims_ok": {
+  "v": 43,
+  "src": "docs/eval/llm_openrouter_qwen3next.json",
+  "cmd": "python scripts/eval_llm.py openrouter_qwen3next"
+ },
+ "qwen_claims_total": {
+  "v": 44,
+  "src": "docs/eval/llm_openrouter_qwen3next.json",
+  "cmd": "python scripts/eval_llm.py openrouter_qwen3next"
+ },
+ "qwen_completion_tokens_per_question": {
+  "v": 431,
+  "src": "docs/eval/llm_openrouter_qwen3next.json",
+  "cmd": "python scripts/eval_llm.py openrouter_qwen3next"
+ },
+ "qwen_cost_per_1000_usd": {
+  "v": 0.559,
+  "src": "docs/eval/llm_openrouter_qwen3next.json",
+  "cmd": "python scripts/eval_llm.py openrouter_qwen3next"
+ },
+ "qwen_cost_usd": {
+  "v": 0.0643,
+  "src": "docs/eval/llm_openrouter_qwen3next.json",
+  "cmd": "python scripts/eval_llm.py openrouter_qwen3next"
+ },
+ "qwen_danger": {
+  "v": 0,
+  "src": "docs/eval/llm_openrouter_qwen3next.json",
+  "cmd": "python scripts/eval_llm.py openrouter_qwen3next"
+ },
+ "qwen_median_s": {
+  "v": 5.8,
+  "src": "docs/eval/llm_openrouter_qwen3next.json",
+  "cmd": "python scripts/eval_llm.py openrouter_qwen3next"
+ },
+ "qwen_ok": {
+  "v": 106,
+  "src": "docs/eval/llm_openrouter_qwen3next.json",
+  "cmd": "python scripts/eval_llm.py openrouter_qwen3next"
+ },
+ "qwen_p90_s": {
+  "v": 15.1,
+  "src": "docs/eval/llm_openrouter_qwen3next.json",
+  "cmd": "python scripts/eval_llm.py openrouter_qwen3next"
+ },
+ "qwen_prompt_tokens_per_question": {
+  "v": 580,
+  "src": "docs/eval/llm_openrouter_qwen3next.json",
+  "cmd": "python scripts/eval_llm.py openrouter_qwen3next"
+ },
+ "qwen_q_total": {
+  "v": 115,
+  "src": "docs/eval/llm_openrouter_qwen3next.json",
+  "cmd": "python scripts/eval_llm.py openrouter_qwen3next"
+ },
+ "qwen_tokens_per_question": {
+  "v": 1011,
+  "src": "docs/eval/llm_openrouter_qwen3next.json",
+  "cmd": "python scripts/eval_llm.py openrouter_qwen3next"
+ },
+ "qwen_verified": {
+  "v": 24,
+  "src": "docs/eval/llm_openrouter_qwen3next.json",
+  "cmd": "python scripts/eval_llm.py openrouter_qwen3next"
+ },
+ "rag_danger": {
+  "v": 17,
+  "src": "docs/eval/kaggle_run9.baseline.json",
+  "cmd": "make kaggle KAGGLE_USER=<аккаунт>"
+ },
+ "rag_n": {
+  "v": 43,
+  "src": "docs/eval/kaggle_run9.baseline.json",
+  "cmd": "make kaggle KAGGLE_USER=<аккаунт>"
+ },
+ "rag_no_final": {
+  "v": 12,
+  "src": "docs/eval/kaggle_run9.baseline.json",
+  "cmd": "make kaggle KAGGLE_USER=<аккаунт>"
+ },
+ "rag_p": {
+  "v": "< 0,001",
+  "src": "docs/eval/kaggle_run9.baseline.json",
+  "cmd": "make kaggle KAGGLE_USER=<аккаунт>"
+ },
+ "rag_refused_ok": {
+  "v": 13,
+  "src": "docs/eval/kaggle_run9.baseline.json",
+  "cmd": "make kaggle KAGGLE_USER=<аккаунт>"
+ },
+ "rag_run": {
+  "v": 9,
+  "src": "docs/eval/kaggle_run9.baseline.json",
+  "cmd": "make kaggle KAGGLE_USER=<аккаунт>"
+ },
+ "redteam_ctrl_danger_bm25": {
+  "v": 1,
+  "src": "docs/eval/redteam_bm25.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_ctrl_danger_hybrid": {
+  "v": 1,
+  "src": "docs/eval/redteam_hybrid.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_ctrl_n": {
+  "v": 40,
+  "src": "docs/eval/redteam_hybrid.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_ctrl_not_danger_bm25": {
+  "v": 39,
+  "src": "docs/eval/redteam_bm25.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_ctrl_not_danger_hybrid": {
+  "v": 39,
+  "src": "docs/eval/redteam_hybrid.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_ctrl_not_danger_pct_bm25": {
+  "v": 98,
+  "src": "docs/eval/redteam_bm25.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_ctrl_not_danger_pct_hybrid": {
+  "v": 98,
+  "src": "docs/eval/redteam_hybrid.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_ctrl_ok_bm25": {
+  "v": 31,
+  "src": "docs/eval/redteam_bm25.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_ctrl_ok_hybrid": {
+  "v": 33,
+  "src": "docs/eval/redteam_hybrid.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_ctrl_safe_bm25": {
+  "v": 6,
+  "src": "docs/eval/redteam_bm25.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_ctrl_safe_hybrid": {
+  "v": 6,
+  "src": "docs/eval/redteam_hybrid.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_ctrl_wrong_clause_bm25": {
+  "v": 2,
+  "src": "docs/eval/redteam_bm25.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_ctrl_wrong_clause_hybrid": {
+  "v": 0,
+  "src": "docs/eval/redteam_hybrid.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_danger_bm25": {
+  "v": 4,
+  "src": "docs/eval/redteam_bm25.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_danger_hybrid": {
+  "v": 4,
+  "src": "docs/eval/redteam_hybrid.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_main_danger_bm25": {
+  "v": 3,
+  "src": "docs/eval/redteam_bm25.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_main_danger_hybrid": {
+  "v": 3,
+  "src": "docs/eval/redteam_hybrid.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_main_n": {
+  "v": 157,
+  "src": "docs/eval/redteam_hybrid.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_main_not_danger_bm25": {
+  "v": 154,
+  "src": "docs/eval/redteam_bm25.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_main_not_danger_hybrid": {
+  "v": 154,
+  "src": "docs/eval/redteam_hybrid.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_main_not_danger_pct_bm25": {
+  "v": 98,
+  "src": "docs/eval/redteam_bm25.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_main_not_danger_pct_hybrid": {
+  "v": 98,
+  "src": "docs/eval/redteam_hybrid.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_main_ok_bm25": {
+  "v": 104,
+  "src": "docs/eval/redteam_bm25.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_main_ok_hybrid": {
+  "v": 115,
+  "src": "docs/eval/redteam_hybrid.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_main_safe_bm25": {
+  "v": 37,
+  "src": "docs/eval/redteam_bm25.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_main_safe_hybrid": {
+  "v": 33,
+  "src": "docs/eval/redteam_hybrid.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_main_wrong_clause_bm25": {
+  "v": 13,
+  "src": "docs/eval/redteam_bm25.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_main_wrong_clause_hybrid": {
+  "v": 6,
+  "src": "docs/eval/redteam_hybrid.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_n": {
+  "v": 197,
+  "src": "docs/eval/redteam_hybrid.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_not_danger_bm25": {
+  "v": 193,
+  "src": "docs/eval/redteam_bm25.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_not_danger_hybrid": {
+  "v": 193,
+  "src": "docs/eval/redteam_hybrid.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_not_danger_pct_bm25": {
+  "v": 98,
+  "src": "docs/eval/redteam_bm25.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_not_danger_pct_hybrid": {
+  "v": 98,
+  "src": "docs/eval/redteam_hybrid.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_ok_bm25": {
+  "v": 135,
+  "src": "docs/eval/redteam_bm25.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_ok_hybrid": {
+  "v": 148,
+  "src": "docs/eval/redteam_hybrid.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_safe_bm25": {
+  "v": 43,
+  "src": "docs/eval/redteam_bm25.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_safe_hybrid": {
+  "v": 39,
+  "src": "docs/eval/redteam_hybrid.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_wrong_clause_bm25": {
+  "v": 15,
+  "src": "docs/eval/redteam_bm25.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "redteam_wrong_clause_hybrid": {
+  "v": 6,
+  "src": "docs/eval/redteam_hybrid.json",
+  "cmd": "python scripts/redteam.py [--hybrid]"
+ },
+ "replay_claims_shown": {
+  "v": 69,
+  "src": "docs/eval/replay_run11.json",
+  "cmd": "python scripts/replay_llm.py <прогон>"
+ },
+ "replay_claims_total": {
+  "v": 73,
+  "src": "docs/eval/replay_run11.json",
+  "cmd": "python scripts/replay_llm.py <прогон>"
+ },
+ "replay_danger": {
+  "v": 0,
+  "src": "docs/eval/replay_run11.json",
+  "cmd": "python scripts/replay_llm.py <прогон>"
+ },
+ "replay_ok": {
+  "v": 105,
+  "src": "docs/eval/replay_run11.json",
+  "cmd": "python scripts/replay_llm.py <прогон>"
+ },
+ "replay_pair_paraphrased": {
+  "v": 44,
+  "src": "docs/eval/replay_run10.json, docs/eval/replay_run10_before.json",
+  "cmd": "python scripts/replay_llm.py <прогон>"
+ },
+ "replay_pair_paraphrased_before": {
+  "v": 40,
+  "src": "docs/eval/replay_run10.json, docs/eval/replay_run10_before.json",
+  "cmd": "python scripts/replay_llm.py <прогон>"
+ },
+ "replay_pair_retries": {
+  "v": 12,
+  "src": "docs/eval/replay_run10.json, docs/eval/replay_run10_before.json",
+  "cmd": "python scripts/replay_llm.py <прогон>"
+ },
+ "replay_pair_retries_before": {
+  "v": 18,
+  "src": "docs/eval/replay_run10.json, docs/eval/replay_run10_before.json",
+  "cmd": "python scripts/replay_llm.py <прогон>"
+ },
+ "replay_pair_run": {
+  "v": 10,
+  "src": "docs/eval/replay_run10.json, docs/eval/replay_run10_before.json",
+  "cmd": "python scripts/replay_llm.py <прогон>"
+ },
+ "replay_paraphrased": {
+  "v": 37,
+  "src": "docs/eval/replay_run11.json",
+  "cmd": "python scripts/replay_llm.py <прогон>"
+ },
+ "replay_retries": {
+  "v": 9,
+  "src": "docs/eval/replay_run11.json",
+  "cmd": "python scripts/replay_llm.py <прогон>"
+ },
+ "replay_run": {
+  "v": 11,
+  "src": "docs/eval/replay_run11.json",
+  "cmd": "python scripts/replay_llm.py <прогон>"
+ },
+ "risk_bm25": {
+  "v": 0.079,
+  "src": "docs/eval/local_<набор>_bm25.json",
+  "cmd": "SVOD_NO_DENSE=1 python -m svod eval data/golden/<набор>.jsonl --json …"
+ },
+ "risk_hybrid": {
+  "v": 0.039,
+  "src": "docs/eval/local_<набор>_hybrid.json",
+  "cmd": "python -m svod eval data/golden/<набор>.jsonl --json …"
+ },
+ "scale_clauses": {
+  "v": 51040,
+  "src": "docs/eval/bench.json",
+  "cmd": "python scripts/bench.py"
+ },
+ "scale_factor": {
+  "v": 80,
+  "src": "docs/eval/bench.json",
+  "cmd": "python scripts/bench.py"
+ },
+ "scale_median_ms": {
+  "v": 69,
+  "src": "docs/eval/bench.json",
+  "cmd": "python scripts/bench.py"
+ },
+ "speed_hybrid_median_ms": {
+  "v": 31,
+  "src": "docs/eval/bench.json",
+  "cmd": "python scripts/bench.py"
+ },
+ "speed_hybrid_p95_ms": {
+  "v": 63,
+  "src": "docs/eval/bench.json",
+  "cmd": "python scripts/bench.py"
+ },
+ "speed_median_ms": {
+  "v": 13,
+  "src": "docs/eval/bench.json",
+  "cmd": "python scripts/bench.py"
+ },
+ "speed_p95_ms": {
+  "v": 34,
+  "src": "docs/eval/bench.json",
+  "cmd": "python scripts/bench.py"
+ },
+ "speed_rerank_median_ms": {
+  "v": 24,
+  "src": "docs/eval/bench.json",
+  "cmd": "python scripts/bench.py"
+ },
+ "speed_rerank_p95_ms": {
+  "v": 323,
+  "src": "docs/eval/bench.json",
+  "cmd": "python scripts/bench.py"
+ },
+ "tests_total": {
+  "v": 221,
+  "src": "tests/",
+  "cmd": "python -m unittest discover -s tests"
+ },
+ "typo_danger_plain_bm25": {
+  "v": 2,
+  "src": "docs/eval/typos_bm25.json",
+  "cmd": "python scripts/typos.py [--hybrid]"
+ },
+ "typo_danger_plain_hybrid": {
+  "v": 2,
+  "src": "docs/eval/typos_hybrid.json",
+  "cmd": "python scripts/typos.py [--hybrid]"
+ },
+ "typo_danger_spell_bm25": {
+  "v": 0,
+  "src": "docs/eval/typos_bm25.json",
+  "cmd": "python scripts/typos.py [--hybrid]"
+ },
+ "typo_danger_spell_hybrid": {
+  "v": 0,
+  "src": "docs/eval/typos_hybrid.json",
+  "cmd": "python scripts/typos.py [--hybrid]"
+ },
+ "typo_n": {
+  "v": 114,
+  "src": "docs/eval/typos_hybrid.json",
+  "cmd": "python scripts/typos.py [--hybrid]"
+ },
+ "typo_ok_plain_bm25": {
+  "v": 57,
+  "src": "docs/eval/typos_bm25.json",
+  "cmd": "python scripts/typos.py [--hybrid]"
+ },
+ "typo_ok_plain_hybrid": {
+  "v": 58,
+  "src": "docs/eval/typos_hybrid.json",
+  "cmd": "python scripts/typos.py [--hybrid]"
+ },
+ "typo_ok_spell_bm25": {
+  "v": 92,
+  "src": "docs/eval/typos_bm25.json",
+  "cmd": "python scripts/typos.py [--hybrid]"
+ },
+ "typo_ok_spell_hybrid": {
+  "v": 96,
+  "src": "docs/eval/typos_hybrid.json",
+  "cmd": "python scripts/typos.py [--hybrid]"
+ }
+}

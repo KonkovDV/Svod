@@ -1,0 +1,40 @@
+# Агент, модель в Ollama и почтовая песочница Mailpit.
+# Регламенты подключаются томом только на чтение и в образ не попадают.
+# Первый запуск: docker compose up -d, затем один раз скачать модель:
+#   docker compose exec ollama ollama pull hf.co/t-tech/T-lite-it-2.1-GGUF:Q4_K_M
+services:
+  svod:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      SVOD_LLM_URL: http://ollama:11434/v1
+      SVOD_LLM_MODEL: hf.co/t-tech/T-lite-it-2.1-GGUF:Q4_K_M
+      SVOD_SMTP_HOST: mailpit
+      SVOD_SMTP_PORT: "1025"
+      SVOD_MAILPIT_URL: http://mailpit:8025
+      # Без токена служебные действия стенда открыты всем: так удобно на своём компьютере, но не на сервере.
+      SVOD_ADMIN_TOKEN: ${SVOD_ADMIN_TOKEN:-}
+    volumes:
+      - ./data/regulations:/app/data/regulations:ro
+      - svod-var:/app/var
+    depends_on: [ollama, mailpit]
+    restart: unless-stopped
+
+  ollama:
+    image: ollama/ollama:0.40.18
+    volumes: [ollama:/root/.ollama]
+    restart: unless-stopped
+    # С видеокартой (нужен NVIDIA Container Toolkit):
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices: [{driver: nvidia, count: 1, capabilities: [gpu]}]
+
+  mailpit:
+    image: axllent/mailpit:v1.34.0
+    ports: ["8025:8025"]
+    restart: unless-stopped
+
+volumes:
+  svod-var:
+  ollama:

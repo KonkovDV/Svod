@@ -1,0 +1,45 @@
+# Формат, линтер, сверка чисел в документах, тесты и сборка образа.
+# Регламентов задачи в репозитории нет, поэтому тесты на них здесь пропускаются. Без них идут тесты
+# на синтетическом учебном комплекте (tests/test_demo.py) и на подставных DION, Confluence и Mailpit.
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.12", "3.14"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install ruff==0.16.9
+      - run: ruff format --check src tests scripts
+      - run: ruff check src tests scripts
+      - run: python scripts/check_numbers.py
+      - run: python -m unittest discover -s tests -v
+        env:
+          PYTHONPATH: src
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: docker build -t svod .
+      - name: Стенд поднимается на учебном комплекте
+        run: |
+          docker run -d --name svod -p 8000:8000 -e SVOD_REGISTRY=config/demo_registry.json \
+            -v "$PWD/data/demo:/app/data/regulations:ro" svod
+          for i in $(seq 1 30); do curl -fsS localhost:8000/health && exit 0; sleep 2; done
+          docker logs svod; exit 1

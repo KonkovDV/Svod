@@ -1,0 +1,60 @@
+[project]
+name = "svod"
+version = "0.9.0"
+description = "Агент ответов по регламентам компании: отвечает по пункту с источником, уточняет подразделение, вопросы без ответа передаёт службе качества"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+# Смысловой поиск на процессоре. Без этих пакетов агент работает на BM25.
+dense = ["onnxruntime>=1.20", "tokenizers>=0.20", "numpy>=1.26"]
+dev = ["ruff==0.16.9"]
+
+[project.urls]
+Repository = "https://github.com/KonkovDV/Svod"
+
+[project.scripts]
+svod = "svod.__main__:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+svod = ["*.html", "*.css", "*.webp"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+extend-exclude = ["var", "models"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "C4", "S"]
+ignore = [
+  "S101",  # assert — так устроены проверки в тестах и сборщиках
+  "S310",  # urlopen по адресам из настроек: локальная модель и DION
+  "S314",  # разбираем XML из DOCX, которые кладёт служба качества, а не внешний пользователь
+  "S104",  # стенд слушает все интерфейсы: он запускается в контейнере
+  "E731",  # короткие лямбды-предикаты рядом с местом использования читаются лучше отдельных функций
+  "SIM905",  # списки слов удобнее читать и править строкой через пробел
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S", "B"]
+"scripts/*" = ["S602", "S603", "S607", "S202"]
+# Сценарий ноутбука Kaggle идёт сверху вниз: ставит пакеты, поднимает модель и только потом импортирует проект.
+"scripts/kaggle/template.py" = ["S", "E402", "SIM115", "E741"]
+"src/svod/*.html" = ["E501"]
+# Сборщик xlsx по шаблону организаторов: пояснения к ячейкам — длинные строки русского текста.
+"scripts/build_cost.py" = ["E501"]
+
+[tool.ruff.lint.pycodestyle]
+# Код форматируется по 120; тексты ответов, письма и SQL не рвём посреди фразы — им можно до 140.
+max-line-length = 140
+
+[tool.ruff.lint.isort]
+known-first-party = ["svod", "helpers"]

@@ -1,0 +1,20 @@
+# Рабочие данные стенда: индекс, база, письма, выгрузки
+var/
+# Веса модели эмбеддингов (scripts/get_model.sh)
+models/
+# Регламенты задачи лежат отдельно от кода: data/regulations или том docker compose
+data/regulations/*.docx
+.env
+*.pid
+
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+.ruff_cache/
+node_modules/
+.DS_Store
+BUILD
+

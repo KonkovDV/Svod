@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru" data-theme="dark"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Свод — контрольный прогон</title><link rel="stylesheet" href="/style.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('svod-theme')==='light'?'light':'dark'}catch(e){}</script>
+<style>
+.pf{display:grid;gap:14px;margin-top:18px}
+.pf .card{display:grid;gap:10px}
+.pf h2{margin:0;font-size:18px}
+.pf .row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:10px;font-size:14.5px}
+.pf .row b{color:var(--mute);font-weight:600;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;padding-top:2px}
+.pf .q{white-space:pre-wrap;overflow-wrap:anywhere}
+.sum{display:flex;gap:22px;flex-wrap:wrap;align-items:baseline;margin:14px 0 4px}
+.sum strong{font-size:clamp(34px,5vw,54px);line-height:1;font-variant-numeric:tabular-nums}
+@media(max-width:700px){.pf .row{grid-template-columns:1fr;gap:2px}}
+</style></head><body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="top"><div class="top-in">
+<a class="brand" href="/">Свод <i>норма и практика</i></a>
+<nav aria-label="Разделы стенда"><ul class="tabs"><li><a href="/">Чат</a></li><li><a href="/mail">Почта<span class="long"> службы качества</span></a></li><li><a href="/quality">Аналитика</a></li><li><a href="/proof">Проверка</a></li><li><a href="/check" aria-current="page">Прогон</a></li></ul></nav>
+<div class="state" role="status"></div>
+<div class="tools"><button class="iconbtn" id="theme" type="button" aria-label="Сменить тему"></button></div>
+</div></header>
+<main class="page" id="main">
+<div class="intro">
+<img class="intro-face" src="/face-timer.webp" alt="" width="120" height="120">
+<p class="eb">Контрольный прогон</p>
+<h1>Ваши вопросы — <span class="serif gold">за минуту</span></h1>
+<p class="sub">Служба качества — эталон. Вставьте вопросы сотрудников, по одному в строке. После вертикальной черты можно указать ожидание: «ответ», «уточнение», «служба качества» или «вне базы», а затем пункт — например: <b>Кто согласует смету в ИБ? | ответ | п. 11.5</b>. Прогон идёт на копии агента: писем в службу качества нет, журнал стенда не меняется.</p>
+</div>
+<form id="f" class="card" style="display:grid;gap:12px;margin-top:16px">
+<label for="qs" class="sub">Вопросы</label>
+<textarea id="qs" rows="8" style="width:100%;font:inherit;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--surface,transparent);color:inherit">Кто согласует смету в Дирекции ИБ? | ответ | п. 11.5
+За сколько до подачи конкурса должен быть инициирован расчёт? | уточнение
+Можно ли перенести лицензию на другое юрлицо при реорганизации? | служба качества
+Какая у меня будет премия за сделку? | вне базы
+Who approves the estimate in IB? | ответ | п. 11.5</textarea>
+<div><button class="btn" type="submit" id="go">Запустить прогон</button> <button class="btn sm" type="button" id="csv" disabled>Скачать CSV</button></div>
+</form>
+<div class="sum" id="sum" aria-live="polite" style="display:flex;gap:22px;flex-wrap:wrap;margin:16px 0"></div>
+<div class="card" style="overflow-x:auto"><table id="t" style="width:100%;border-collapse:collapse;font-size:14.5px"></table></div>
+</main>
+<script>
+const $=s=>document.querySelector(s),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e};
+$('#theme').onclick=()=>{const r=document.documentElement,t=r.dataset.theme==='dark'?'light':'dark';r.dataset.theme=t;try{localStorage.setItem('svod-theme',t)}catch(e){}};
+const NAMES={answer:'ответ',clarify:'уточнение',compare:'варианты',practice:'практика',escalated:'служба качества',out_of_scope:'вне базы',help:'справка'};
+const EXP={answer:'ответ',clarify:'уточнение',escalated:'служба качества',out_of_scope:'вне базы'};
+const TONE={'совпало':'ok','другой пункт':'warn','осторожнее ожидания':'info','не совпало':'warn','опасно':'bad'};
+let last=null;
+$('#f').onsubmit=async e=>{e.preventDefault();const b=$('#go');b.disabled=true;b.textContent='Идёт прогон…';
+ try{const d=await (await fetch('/api/check',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:$('#qs').value})})).json();last=d;draw(d)}
+ catch(x){$('#sum').textContent='Прогон не удался.'}finally{b.disabled=false;b.textContent='Запустить прогон'}};
+function draw(d){const s=$('#sum');s.textContent='';
+ const tile=(n,l)=>{const w=el('div');w.append(el('strong','',String(n)),el('div','sub',l));s.append(w)};
+ tile(d.total,'вопросов');Object.entries(d.summary).forEach(([k,v])=>tile(v,NAMES[k]||k));
+ if(Object.keys(d.verdicts).length){tile(d.verdicts['совпало']||0,'совпало с ожиданием');tile(d.verdicts['опасно']||0,'опасных')}
+ const t=$('#t');t.textContent='';const h=el('tr');['Вопрос','Ожидание','Решение агента','Коротко','Источник','Итог'].forEach(x=>h.append(el('th','',x)));t.append(h);
+ d.rows.forEach(r=>{const tr=el('tr');tr.append(el('td','',r.q),el('td','',r.expect?EXP[r.expect]:'—'));
+  const dc=el('td');dc.append(el('span','tag '+(r.decision==='answer'?'ok':r.decision==='escalated'?'warn':'info'),NAMES[r.decision]||r.decision));if(r.unit)dc.append(el('div','sub',r.unit));tr.append(dc);
+  tr.append(el('td','',r.short||''),el('td','',r.source||''));const v=el('td');if(r.verdict)v.append(el('span','tag '+(TONE[r.verdict]||'info'),r.verdict));tr.append(v);
+  [...tr.children].forEach(c=>{c.style.cssText='padding:8px;border-top:1px solid var(--line);vertical-align:top'});t.append(tr)});
+ $('#csv').disabled=false}
+$('#csv').onclick=()=>{if(!last)return;const q=x=>{let v=String(x==null?'':x);if(/^[=+\-@\t\r]/.test(v))v="'"+v;return '"'+v.replace(/"/g,'""')+'"'};
+ const lines=['вопрос;ожидание;решение;коротко;источник;итог'].concat(last.rows.map(r=>[r.q,r.expect?EXP[r.expect]:'',NAMES[r.decision]||r.decision,r.short,r.source,r.verdict].map(q).join(';')));
+ const a=el('a');a.href=URL.createObjectURL(new Blob(['﻿'+lines.join('\n')],{type:'text/csv'}));a.download='svod-check.csv';a.click()};
+</script></body></html>

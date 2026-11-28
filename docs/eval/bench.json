@@ -1,0 +1,39 @@
+{
+ "speed": {
+  "bm25": {
+   "questions": 115,
+   "median_ms": 13.4,
+   "p95_ms": 34.2,
+   "index_build_ms": 177
+  },
+  "hybrid": {
+   "questions": 115,
+   "median_ms": 31.0,
+   "p95_ms": 63.4,
+   "index_build_ms": 1238
+  },
+  "rerank": {
+   "questions": 115,
+   "median_ms": 24.5,
+   "p95_ms": 322.8,
+   "index_build_ms": 2481
+  }
+ },
+ "scale": {
+  "factor": 80,
+  "clauses": 51040,
+  "questions": 60,
+  "median_ms": 69.3,
+  "p95_ms": 649.3,
+  "index_build_s": 11.4
+ },
+ "concurrency": {
+  "requests": 120,
+  "seconds": 1.81,
+  "errors": 0,
+  "error_samples": [],
+  "tickets_for_same_question": 1
+ },
+ "python": "3.13.18",
+ "cpu_count": 4
+}

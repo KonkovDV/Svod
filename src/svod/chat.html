@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="ru" data-theme="light"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Свод — чат по регламентам</title>
+<script>/* тема — до отрисовки, чтобы страница не мигала */try{document.documentElement.dataset.theme=localStorage.getItem('svod-theme')==='dark'?'dark':'light'}catch(e){}</script>
+<link rel="stylesheet" href="/style.css">
+<script>/* шрифты из style.css: стенд работает без сети */var R={"--f-manrope-cyr":"U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116","--f-manrope-lat":"U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+20BD,U+2122,U+2191,U+2193,U+2212,U+2215","--f-playfair-cyr":"U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116","--f-playfair-lat":"U+0000-00FF,U+2000-206F"};(function(){try{if(!window.FontFace)return;var cs=getComputedStyle(document.documentElement);[['Manrope','--f-manrope-cyr',{weight:'200 800'}],['Manrope','--f-manrope-lat',{weight:'200 800'}],['Playfair','--f-playfair-cyr',{weight:'500',style:'italic'}],['Playfair','--f-playfair-lat',{weight:'500',style:'italic'}]].forEach(function(f){var s=cs.getPropertyValue(f[1]).trim().replace(/^["']|["']$/g,'');if(!s)return;var b=atob(s),u=new Uint8Array(b.length);for(var i=0;i<b.length;i++)u[i]=b.charCodeAt(i);f[2].unicodeRange=R[f[1]];var face=new FontFace(f[0],u.buffer,f[2]);document.fonts.add(face);face.load().catch(function(){})})}catch(e){}})();</script>
+</head><body class="fit">
+<a class="skip" href="#main">К содержанию</a>
+<header class="top"><div class="top-in">
+<a class="brand" href="/">Свод <i>норма и практика</i></a>
+<nav aria-label="Разделы стенда"><ul class="tabs"><li><a href="/" aria-current="page">Чат</a></li><li><a href="/mail">Почта<span class="long"> службы качества</span></a></li><li><a href="/quality">Аналитика</a></li><li><a href="/proof">Проверка</a></li><li><a href="/check">Прогон</a></li></ul></nav>
+<div class="state" id="state" role="status" aria-label="Состояние базы"></div>
+<div class="tools"><label class="who"><span class="lbl">Сотрудник</span><select id="user" aria-label="От чьего имени вопрос"></select></label><button class="iconbtn" id="theme" type="button" aria-label="Светлая тема"></button></div>
+</div></header>
+<main class="app" id="main">
+<section class="card chat" aria-label="Диалог с агентом">
+  <div class="bar">
+    <span id="whoami"></span><span class="sp"></span>
+    <button class="switch" id="tracesw" type="button" aria-pressed="false"><i aria-hidden="true"></i>Показывать ход рассуждения</button>
+    <button class="btn sm" id="newchat" type="button">Новый диалог</button>
+  </div>
+  <div class="log" id="log" role="log" aria-live="polite" aria-label="Сообщения" tabindex="0">
+    <div class="hello" id="hello">
+      <div class="meet"><img class="amb" src="/ambassador.webp" alt="" width="144" height="144"><div class="meet-t">
+      <p class="eb">Свод · агент по регламентам</p>
+      <h1>Здравствуйте! Спросите — отвечу по <span class="serif gold">пункту</span> регламента</h1>
+      <p class="lead">Отвечаю только по тексту регламентов и показываю источник. Правила подразделений разные — уточню, о каком речь. Ответа нет — напишу в службу качества и запомню её ответ.</p>
+      </div></div>
+      <div class="cases">
+        <article class="case"><span class="n">Сценарий 1</span><h2>Ответ есть в регламенте</h2><p>Ответ по пункту, источник справа, нужные фразы выделены.</p>
+          <button class="chipbtn" type="button" data-q="Кто отвечает за закрытие проекта в учётных системах в Дирекции ИБ?">Кто отвечает за закрытие проекта в учётных системах в Дирекции ИБ?</button>
+          <button class="chipbtn" type="button" data-q="В какой срок после подписания договора РП создаёт смету в ДБРЦТ?">В какой срок после подписания договора РП создаёт смету в ДБРЦТ?</button></article>
+        <article class="case"><span class="n">Сценарий 2</span><h2>Правила подразделений разные</h2><p>Агент спрашивает подразделение или случай и не усредняет сроки.</p>
+          <button class="chipbtn" type="button" data-q="За сколько до подачи предложения заказчику нужно инициировать заявку на пресейл?">За сколько до подачи предложения заказчику нужно инициировать заявку на пресейл?</button>
+          <button class="chipbtn" type="button" data-q="Можно ли начинать работы без подписанного договора?">Можно ли начинать работы без подписанного договора?</button></article>
+        <article class="case"><span class="n">Сценарий 3</span><h2>Ответа в регламентах нет</h2><p>Письмо в службу качества, вы в копии. Её ответ агент сохранит для следующих сотрудников.</p>
+          <button class="chipbtn" type="button" data-q="Можно ли согласовать смету задним числом в Дирекции ИБ?">Можно ли согласовать смету задним числом в Дирекции ИБ?</button>
+          <button class="chipbtn" type="button" data-q="Можно ли перенести лицензию на другое юрлицо при реорганизации?">Можно ли перенести лицензию на другое юрлицо при реорганизации?</button></article>
+      </div>
+      <div class="more"><span class="n">Ещё</span>
+        <button class="chipbtn" type="button" data-q="Проект комплексный: ИБ и ДБРЦТ. За сколько до подачи предложения заказчику инициировать заявку на пресейл?">Комплексный проект: ИБ и ДБРЦТ</button>
+        <button class="chipbtn" type="button" data-q="Кто назначает проджекта в Дирекции ИБ?">Жаргон: «Кто назначает проджекта в Дирекции ИБ?»</button>
+        <button class="chipbtn" type="button" data-q="Что должен в проекте делать руководитель проекта?">Что должен в проекте делать руководитель проекта?</button>
+        <button class="chipbtn" type="button" data-q="Я продал сделку, какая у меня будет за неё маржа?">Не о регламентах: «какая у меня будет маржа?»</button>
+        <button class="chipbtn" type="button" data-q="Кто такой TSS?">Кто такой TSS?</button>
+        <button class="chipbtn" type="button" data-q="Где найти регламент по пресейлу в Дирекции ИБ?">Где найти регламент по пресейлу?</button>
+      </div>
+    </div>
+  </div>
+  <form class="composer" id="f" autocomplete="off">
+    <label class="sr" for="q">Вопрос по регламентам</label>
+    <input id="q" type="text" enterkeyhint="send" maxlength="1000" placeholder="Кто отвечает, в какой срок, можно ли, что делать…">
+    <button class="btn primary" id="send" type="submit"><span>Спросить</span></button>
+  </form>
+</section>
+<aside class="card source" id="source" aria-label="Источник: пункт регламента">
+  <header><p class="eb">Источник</p><button class="iconbtn close" id="srcclose" type="button" aria-label="Закрыть источник"></button></header>
+  <div class="in" id="srcin" tabindex="0"><p class="muted">Здесь откроется пункт регламента целиком. Фразы, на которых держится ответ, будут выделены.</p></div>
+</aside>
+</main>
+<div class="backdrop" id="backdrop"></div>
+<script>
+/* ── общий блок трёх страниц стенда (чат, почта, аналитика): помощники, значки, тема, состояние базы.
+      Внешний сценарий стенд не раздаёт, поэтому блок повторён на каждой странице без изменений. ── */
+const $=(s,r=document)=>r.querySelector(s);
+const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined&&text!==null)e.textContent=text;return e};
+const SVG={
+  check:'<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+  help:'<circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.6 2.3c-.8.5-1.2 1-1.2 1.9"/><path d="M12 17h.01"/>',
+  columns:'<rect x="3.5" y="4.5" width="7" height="15" rx="2"/><rect x="13.5" y="4.5" width="7" height="15" rx="2"/>',
+  scale:'<path d="M12 4v16M7 20h10M5 7h14"/><path d="M5 7l-2.5 6a2.7 2.7 0 0 0 5 0L5 7zM19 7l-2.5 6a2.7 2.7 0 0 0 5 0L19 7z"/>',
+  mail:'<rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3.5 7.5l8.5 6 8.5-6"/>',
+  slash:'<circle cx="12" cy="12" r="9"/><path d="M5.8 5.8l12.4 12.4"/>',
+  info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.5h.01"/>',
+  refresh:'<path d="M20 12a8 8 0 1 1-2.5-5.8"/><path d="M20 4.5V9h-4.5"/>',
+  arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',
+  chev:'<path d="M9 6l6 6-6 6"/>',
+  alert:'<path d="M12 4.5l8.5 14.5h-17L12 4.5z"/><path d="M12 10v4M12 16.8h.01"/>',
+  bell:'<path d="M6.5 16.5v-5a5.5 5.5 0 0 1 11 0v5l1.5 2h-14l1.5-2z"/><path d="M10.5 20.5a1.8 1.8 0 0 0 3 0"/>',
+  sun:'<circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4"/>',
+  moon:'<path d="M20 13.5A8 8 0 1 1 10.5 4a6.3 6.3 0 0 0 9.5 9.5z"/>',
+  x:'<path d="M6 6l12 12M18 6L6 18"/>',
+  send:'<path d="M4 12l16-7-6 16-3-6.5L4 12z"/>',
+  inbox:'<path d="M4 13l2.5-7.5h11L20 13v5.5H4V13z"/><path d="M4 13h4.5l1 2.5h5l1-2.5H20"/>',
+  doc:'<path d="M7 3.5h7l4 4V20.5H7z"/><path d="M14 3.5v4h4M9.5 12h6M9.5 15.5h6"/>',
+  unit:'<path d="M4 20.5V7.5l6-3v16M10 9.5l8 3v8M3 20.5h18M6.5 10.5h1M6.5 14h1M13.5 14.5h1M13.5 17.5h1"/>',
+  ext:'<path d="M14 5h5v5M19 5l-8 8M11 6H6.5A1.5 1.5 0 0 0 5 7.5v10A1.5 1.5 0 0 0 6.5 19h10a1.5 1.5 0 0 0 1.5-1.5V13"/>',
+  user:'<circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/>',
+  clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/>',
+  plus:'<path d="M12 5v14M5 12h14"/>'
+};
+function icon(name,cls){const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('viewBox','0 0 24 24');s.setAttribute('aria-hidden','true');s.setAttribute('class','ic'+(cls?' '+cls:''));s.innerHTML=SVG[name]||'';return s}
+const mem={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const TOKEN=new URLSearchParams(location.search).get('token')||'';
+const ADMIN=TOKEN?{'X-Admin-Token':TOKEN}:{};
+async function api(path,body,headers){
+  const o=body===undefined?{headers:ADMIN}:{method:'POST',headers:Object.assign({'Content-Type':'application/json'},headers||{}),body:JSON.stringify(body)};
+  const r=await fetch(path,o);let j=null;try{j=await r.json()}catch(e){}
+  if(!r.ok)throw new Error((j&&j.error)||('код '+r.status));
+  return j;
+}
+const plural=(n,f)=>{const a=Math.abs(n)%100,b=a%10;return f[a>10&&a<20?2:b===1?0:b>1&&b<5?1:2]};
+const tag=(text,cls,ic)=>{const t=el('span','tag'+(cls?' '+cls:''));if(ic)t.append(icon(ic));t.append(text);return t};
+let toastTimer;
+function toast(text){let t=$('#toast');if(!t){t=el('div','toast');t.id='toast';t.setAttribute('role','status');document.body.append(t)}
+  t.textContent=text;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),4200)}
+function initTheme(){
+  const b=$('#theme'),root=document.documentElement;
+  const set=t=>{root.dataset.theme=t;mem.set('svod-theme',t);const next=t==='dark'?'Светлая тема':'Тёмная тема';
+    b.replaceChildren(icon(t==='dark'?'sun':'moon'));b.setAttribute('aria-label',next);b.title=next};
+  set(root.dataset.theme==='dark'?'dark':'light');
+  b.onclick=()=>set(root.dataset.theme==='dark'?'light':'dark');
+}
+/* состояние базы в шапке: сколько пунктов, какой поиск, подключена ли модель — только то, что отдаёт стенд */
+async function initState(){
+  const box=$('#state');if(!box)return null;
+  const pill=(text,on,cls)=>{const p=el('span','pill'+(on?' on':'')+(cls?' '+cls:''),text);box.append(p);return p};
+  let h;try{h=await api('/health')}catch(e){box.replaceChildren();pill('стенд не отвечает');return null}
+  box.replaceChildren();
+  const base=pill((h.docs?h.docs+' '+plural(h.docs,['регламент','регламента','регламентов'])+' · ':'')+h.clauses+' '+plural(h.clauses,['пункт','пункта','пунктов']),true);
+  base.title='В базе агента: '+base.textContent;
+  pill(h.dense?'поиск: слова и смысл':'поиск: по словам',true,'opt2').title=h.dense?'Поиск по словам (BM25) и по смыслу (эмбеддинги на процессоре)':'Поиск по словам (BM25)';
+  const m=pill(h.llm?'модель: '+(h.model||'подключена'):'без модели',!!h.llm);
+  m.title=h.llm?'Локальная модель пересказывает найденные пункты; пересказ проходит проверку':'Модель не подключена: агент отвечает выдержками из пунктов';
+  if(h.llm&&!h.model){try{const s=await api('/api/stats');if(s.model)m.textContent='модель: '+s.model}catch(e){}}
+  return h;
+}
+if(TOKEN)document.querySelectorAll('.tabs a,.brand').forEach(a=>{a.href=a.getAttribute('href')+'?token='+encodeURIComponent(TOKEN)});
+/* ── конец общего блока ── */
+const USERS=[{id:'employee@example.org',name:'Иван Петров',role:'менеджер по продаже решений'},{id:'pm.ib@example.org',name:'Анна Смирнова',role:'руководитель проекта, Дирекция ИБ'}];
+const asked=new URLSearchParams(location.search).get('user');
+if(asked&&!USERS.some(u=>u.id===asked))USERS.push({id:asked,name:asked,role:''});
+const MOOD={clarify:'think',escalated:'mail',out_of_scope:'sorry',refuse:'sorry'},DEC={answer:{t:'ответ по регламенту',c:'ok',i:'check'},practice:{t:'практика службы качества',c:'vio',i:'scale'},compare:{t:'варианты',c:'info',i:'columns'},
+  clarify:{t:'уточнение',c:'info',i:'help'},escalated:{t:'в службу качества',c:'warn',i:'mail'},out_of_scope:{t:'вне базы знаний',c:'',i:'slash'},help:{t:'справка',c:'',i:'info'},reset:{t:'сброс',c:'',i:'refresh'}};
+const MODES={model:'пересказ проверен',extract:'дословно из пункта',glossary:'расшифровка',case:'случай из регламента',documents:'поиск регламента',practice:'разъяснение',
+  rephrase:'нужна формулировка',overview:'обзор роли',limit:'лимит обращений',confirm:'ближайший пункт',confirmed:'подтверждено сотрудником',multi:'вопрос из нескольких частей',outline:'обзор процесса'};
+const log=$('#log'),input=$('#q'),narrow=matchMedia('(max-width:900px)');
+let user=USERS[0],run=Math.random().toString(36).slice(2,9),busy=false,lastOpts=null,lastNode=null,traceOpen=mem.get('svod-trace')==='1';
+const known={};                                       // сессии этого диалога: по ним приходят уведомления
+const sid=u=>(known[u.id]=known[u.id]||'web-'+run+'-'+USERS.indexOf(u));
+const fmtMs=ms=>ms==null?'':ms<1000?ms+' мс':(ms/1000).toFixed(1).replace('.',',')+' с';
+const nearBottom=()=>narrow.matches?innerHeight+scrollY>=document.documentElement.scrollHeight-120:log.scrollHeight-log.scrollTop-log.clientHeight<120;
+const stick=()=>{if(narrow.matches)scrollTo(0,document.documentElement.scrollHeight);else log.scrollTop=log.scrollHeight};
+function reveal(from,to){                                // длинный ответ читают с начала: вопрос сотрудника — к верхнему краю
+  if(narrow.matches){const top=from.getBoundingClientRect().top+scrollY-($('.top').offsetHeight+10);
+    if(to.getBoundingClientRect().bottom+scrollY-top>innerHeight-90)scrollTo(0,top);else stick();return}
+  if(to.offsetTop+to.offsetHeight-from.offsetTop>log.clientHeight-20)log.scrollTop=from.offsetTop-12;else stick();
+}
+
+/* ── разбор текста ответа: агент отдаёт обычный текст, оформление — здесь, слова не меняются ── */
+function paragraphs(text){
+  const cnt=(s,ch)=>s.split(ch).length-1,out=[];let acc=null,bal=0;
+  text.split(/\n{2,}/).map(s=>s.replace(/^\n+|\s+$/g,'')).filter(s=>s.trim()).forEach(p=>{
+    if(acc!==null){acc+='\n\n'+p;bal+=cnt(p,'«')-cnt(p,'»');if(bal<=0){out.push(acc);acc=null}}
+    else{const b=cnt(p,'«')-cnt(p,'»');if(b>0&&/\n«/.test(p)){acc=p;bal=b}else out.push(p)}   // цитата из нескольких абзацев — один блок
+  });
+  if(acc!==null)out.push(acc);
+  return out;
+}
+function rich(text,tagName){                           // строки «• …» внутри выдержки — списком
+  const box=el(tagName||'div');let ul=null,buf=[];
+  const flush=()=>{if(buf.length){box.append(el('p','',buf.join('\n')));buf=[]}};
+  text.split('\n').forEach(ln=>{const m=ln.match(/^\s*[•–-]\s+(.*)$/);
+    if(m){flush();if(!ul){ul=el('ul','list');box.append(ul)}ul.append(el('li','',m[1]))}else{ul=null;buf.push(ln)}});
+  flush();return box;
+}
+function refButton(n,cit,label){
+  const c=cit[n-1],b=el('button',label?'srcchip':'ref',label?null:String(n));b.type='button';
+  if(label){b.append(el('span','no',String(n)),el('span','',label))}
+  b.setAttribute('aria-label','Источник '+n+(c?': '+c.doc+', '+c.ref:''));
+  if(c)b.onclick=()=>show(c.id,c.highlight,b);else b.disabled=true;
+  return b;
+}
+function withRefs(text,cit,node){                      // «… [1]», «… [1, 2]» — номера источников становятся кнопками
+  let last=0;const rx=/\s*\[(\d+(?:,\s*\d+)*)\]/g;let m;
+  while((m=rx.exec(text))){node.append(text.slice(last,m.index));m[1].split(/,\s*/).forEach(n=>node.append(refButton(+n,cit)));last=rx.lastIndex}
+  node.append(text.slice(last));return node;
+}
+function findCit(label,cit){return cit.find(c=>label.includes(c.ref)&&label.includes(c.doc))||cit.find(c=>label.includes(c.ref))}
+function quoteBlock(label,text,tail,cit){
+  const f=el('figure','q'),num=label.match(/^\[(\d+)\]\s*(.*)$/)||label.match(/^(\d+)\.\s+(.*)$/);
+  const c=num&&/^\[/.test(label)?cit[+num[1]-1]:findCit(label,cit);
+  if(label){
+    const head=el(c?'button':'div','src');if(c){head.type='button';head.onclick=()=>show(c.id,c.highlight,head)}
+    if(num)head.append(el('span','no',num[1]));head.append(el('span','',num?num[2]:label));f.append(head);
+  }
+  f.append(rich(text,'blockquote'));if(tail&&tail.trim())f.append(el('figcaption','note',tail.trim()));
+  return f;
+}
+function practiceCard(label,text,tail){
+  const c=el('div','practice');c.append(el('p','eb','Практика применения'));
+  c.append(el('p','soft',label.replace(/^Практика применения\s*[—-]\s*/,'').replace(/:$/,'')));
+  if(text)c.append(rich(text,'blockquote'));if(tail&&tail.trim())c.append(el('p','note',tail.trim()));
+  return c;
+}
+function renderBody(r){
+  const cit=r.citations||[],out=[],multi=r.mode==='multi';let short=null,unit=null,cmp=null;
+  const numbered=(r.decision==='clarify'||r.decision==='compare')&&(r.options||[]).length>0;
+  const heads=(r.table||[]).map(t=>t.unit+' — '+t.doc+', '+t.ref+':');
+  const push=p=>{
+    let m;
+    if(heads.some(h=>p.startsWith(h))){if(!cmp){cmp=el('div','cmp');out.push(cmp)}return}   // эти выдержки показаны карточками вариантов
+    if((m=p.match(/^Коротко:\s*(\S[^\n]*)([\s\S]*)$/))){const b=el('div','short');b.append(el('b','',m[1]));out.push(b);if(m[2].trim())push(m[2].trim());return}   // «Коротко» внутри части составного вопроса
+    if((m=p.match(/^Оговорка:\s*([\s\S]*)$/))){const c=el('div','caveat');c.append(icon('alert'));const t=el('div');t.append(el('b','','Оговорка: '),m[1]);c.append(t);out.push(c);return}
+    if(/^Сокращения:\s*/.test(p)){out.push(el('p','abbr',p));return}
+    if((m=p.match(/^(Источник|См\. также):\s*([\s\S]*)$/))){
+      const row=el('div','srcs');row.append(el('span','lbl',m[1]));let any=false;const rx=/\[(\d+)\]\s*([^;\[\n]*)/g;let x;
+      while((x=rx.exec(m[2]))){row.append(refButton(+x[1],cit,x[2].trim().replace(/[.;,]$/,'')||('источник '+x[1])));any=true}
+      out.push(any?row:el('p','note',p));return}
+    if(/^Понял вопрос как:/.test(p)){const n=el('p','note');n.append(p);out.push(n);return}
+    if((m=p.match(/^([^\n]*?):\n«([\s\S]*)»([^»]*)$/))){
+      out.push(/^(Практика применения|Разъяснение службы качества)/.test(m[1])?practiceCard(m[1],m[2],m[3]):quoteBlock(m[1],m[2],m[3],cit));return}
+    if(/^Практика применения/.test(p)){out.push(practiceCard(p,'',''));return}
+    if(/^(Ближайшие по теме пункты|Пункт (отсылает|ссылается)|Это выдержки из регламента)/.test(p)){out.push(el('p','note',p));return}
+    const lines=p.split('\n');
+    if(multi&&(m=lines[0].match(/^(\d+)\.\s+(.+)$/))){                           // составной вопрос: заголовок части и её ответ
+      const h=el('div','part'),part=(r.parts||[])[+m[1]-1];h.append(el('kbd','',m[1]),el('b','',m[2]));
+      if(part&&part.decision){const d=DEC[part.decision];h.append(tag(d?d.t:part.decision,d?d.c:'',d?d.i:null))}
+      out.push(h);if(lines.length>1)push(lines.slice(1).join('\n'));return}
+    if(lines.some(l=>/^•\s/.test(l))){
+      const head=lines.filter(l=>!/^•\s/.test(l)).join('\n').trim();if(head)out.push(el('p','',head));
+      const ul=el('ul','list');
+      lines.filter(l=>/^•\s/.test(l)).forEach(l=>{const t=l.replace(/^•\s+/,''),li=el('li'),o=t.match(/^(.+?):\s«([\s\S]+)»$/),c=o&&findCit(o[1],cit);
+        if(o&&c){const b=el('button','src');b.type='button';b.append(el('span','',o[1]));b.onclick=()=>show(c.id,c.highlight,b);li.className='q';li.append(b,el('blockquote','',o[2]))}
+        else withRefs(t,cit,li);
+        ul.append(li)});
+      if(ul.querySelector('li.q'))ul.className='list plain';
+      out.push(ul);return}
+    if(lines.some(l=>/^\d+\.\s/.test(l))){
+      const head=lines.filter(l=>!/^(\d+\.\s|\s{2,})/.test(l)).join('\n').trim();if(head)out.push(el('p','',head));
+      if(numbered)return;                                                        // варианты уже показаны кнопками с цифрами
+      const ol=el('ol','list');let li=null;
+      lines.forEach(l=>{const x=l.match(/^(\d+)\.\s+(.*)$/);if(x){li=el('li','',x[2]);li.value=+x[1];ol.append(li)}else if(li&&/^\s{2,}\S/.test(l)){li.append(el('br'),l.trim())}});
+      out.push(ol);return}
+    out.push(el('p','',p));
+  };
+  paragraphs(r.text||'').forEach(p=>{
+    const rest=[];
+    p.split('\n').forEach(ln=>{                                                  // «Подразделение» и «Коротко» — отдельными блоками
+      if(!multi&&!short&&/^Коротко:\s*\S/.test(ln)){short=ln.replace(/^Коротко:\s*/,'');return}
+      if(!unit&&/^Подразделение:\s*\S/.test(ln)){unit=ln;return}
+      rest.push(ln)});
+    const t=rest.join('\n').replace(/^\n+|\s+$/g,'');
+    if(t.trim())push(t);
+  });
+  if(r.table&&r.table.length){if(!cmp){cmp=el('div','cmp');out.push(cmp)}
+    r.table.forEach(t=>{const b=el('button');b.type='button';b.append(el('b','',t.unit),el('small','',t.doc+', '+t.ref),el('span','',t.text));
+      const c=cit.find(x=>x.id===t.id);b.onclick=()=>show(t.id,c&&c.highlight,b);cmp.append(b)})}
+  const top=[];
+  if(short){const b=el('div','short');b.append(el('span','eb','Коротко'),el('b','',short));top.push(b)}
+  if(unit){const m=unit.match(/^Подразделение:\s*(.+?)\.(\s+.*)?$/),u=el('div','unit'),b=el('span','badge wrap');
+    b.append(icon('unit'),m?m[1]:unit.replace(/^Подразделение:\s*/,''));u.append(b);if(m&&m[2])u.append(el('span','',m[2].trim()));top.push(u)}
+  return top.concat(out);
+}
+function ticketCard(r){
+  const c=el('div','ticket'),h=el('h3');h.append(icon('mail'),'Передано в службу качества');c.append(h);
+  const dl=el('dl'),row=(k,v)=>{dl.append(el('dt','',k),el('dd','',v))};
+  const addr=(r.text.match(/\(([^()\s]+@[^()\s]+)\)/)||[])[1];
+  if(addr)row('Кому',addr);
+  row('Копия',/вы в копии/.test(r.text)?'вам — вы в копии письма':'ответ придёт в этот чат');
+  row('Обращение',r.ticket);c.append(dl);
+  const a=el('a','btn sm');a.href='/mail'+(TOKEN?'?token='+encodeURIComponent(TOKEN):'')+'#'+encodeURIComponent(r.ticket);a.append(icon('inbox'),'Открыть почту службы качества');
+  const w=el('div','acts');w.append(a);c.append(w);
+  return c;
+}
+function fill(node,r){
+  const wasOpen=node.querySelector('details.trace')?node.querySelector('details.trace').open:traceOpen;
+  node.replaceChildren();node._r=r;
+  const d=DEC[r.decision]||{t:r.decision||'ответ',c:'',i:'info'},meta=el('div','meta');
+  meta.append(tag(d.t,d.c,d.i));
+  if(r.mode)meta.append(el('span','badge',MODES[r.mode]||r.mode));
+  if(r.unit_name&&['answer','clarify','compare','practice','escalated'].includes(r.decision)&&!/(^|\n)Подразделение:/.test(r.text||''))meta.append(el('span','badge wrap',r.unit_name));
+  meta.append(el('span','time',fmtMs(r.ms)));
+  const sp=r.spent;                                                                    // расход модели на этот ответ
+  if(sp&&(sp.calls||sp.cached))meta.append(el('span','time',sp.calls?sp.tokens+' ток. · ≈'+String(sp.rub).replace('.',',')+' ₽':'пересказ из кэша · 0 ₽'));
+  node.append(meta);
+  const body=el('div','body');renderBody(r).forEach(n=>body.append(n));node.append(body);
+  if(r.decision==='escalated'&&r.ticket)node.append(ticketCard(r));
+  const opts=r.options||[];
+  if(opts.length){
+    const big=r.decision==='clarify'||r.decision==='compare',box=el('div',big?'opts':'acts');
+    const btns=opts.map((o,i)=>{const b=el('button',big?'opt':'btn sm');b.type='button';if(big)b.append(el('kbd','',String(i+1)));b.append(el('span','',o));
+      b.disabled=!!node._stale;b.onclick=()=>ask(o);box.append(b);return b});
+    if(big&&!node._stale)lastOpts=btns;
+    node.append(box);
+  }
+  const cit=r.citations||[];
+  if(cit.length&&!/(^|\n)Источник: \[1\]/.test(r.text||'')){const s=el('div','srcs');s.append(el('span','lbl',r.decision==='escalated'?'Близко по теме, не ответ':'Источники'));
+    cit.forEach((c,i)=>{const b=el('button','srcchip'+(r.decision==='escalated'?' near':''));b.type='button';
+      b.append(el('span','no',String(i+1)),el('span','',c.doc+', '+c.ref));b.onclick=()=>show(c.id,c.highlight,b);s.append(b);
+      if(c.url){const a=el('a','srcchip');a.href=c.url;a.target='_blank';a.rel='noopener noreferrer';a.append(icon('ext'),'в базе знаний');s.append(a)}});
+    node.append(s)}
+  if(node._refining){const w=el('div','wait');w.append(dots(),'Готовлю пересказ простым языком…');node.append(w)}
+  if(r.event&&['answer','compare','practice'].includes(r.decision)){
+    const fb=el('div','fb');
+    if(node._fb)fb.textContent=node._fb;
+    else{fb.append('Ответ помог?');[['Да',true],['Нет',false]].forEach(([t,v])=>{const b=el('button','btn sm',t);b.type='button';
+      b.onclick=async()=>{try{await api('/api/feedback',{event:r.event,useful:v})}catch(e){}
+        node._fb=v?'Спасибо за оценку.':'Спасибо. Если ответ неверный, нажмите «Сообщить о несоответствии» — его проверит служба качества.';fb.textContent=node._fb};fb.append(b)})}
+    node.append(fb)}
+  if(r.trace&&r.trace.length){
+    const t=el('details','trace'),s=el('summary');t.open=wasOpen;
+    s.append(icon('chev','chev'),'Как агент пришёл к ответу',el('b','',r.trace.length+' '+plural(r.trace.length,['шаг','шага','шагов'])));
+    const ol=el('ol','steps');
+    r.trace.forEach(x=>{const li=el('li'),k=String(x).split(' → ');
+      if(k.length===2){const th=el('span','then');th.append(icon('arrow'),k[1]);li.append(k[0]+' ',th)}else li.textContent=x;ol.append(li)});
+    t.append(s,ol);node.append(t)}
+}
+const dots=()=>{const d=el('span','dots');d.append(el('i'),el('i'),el('i'));d.setAttribute('aria-hidden','true');return d};
+function notice(text,who){
+  const n=el('div','notice'),b=el('div'),i=text.indexOf(':\n');n.append(icon('bell'));
+  if(i>0)b.append(el('b','',text.slice(0,i)+(who?' · '+who:'')),el('p','',text.slice(i+2)));else b.append(el('b','',text+(who?' · '+who:'')));
+  n.append(b);log.append(n);stick();
+}
+async function ask(text){
+  text=(text||'').trim();if(!text||busy)return;busy=true;$('#send').disabled=true;
+  const hello=$('#hello');if(hello)hello.remove();
+  document.querySelectorAll('.opt,.m.a .acts .btn:not(a)').forEach(b=>{b.disabled=true});      // прежние варианты относятся к прошлой реплике
+  document.querySelectorAll('.m.a').forEach(n=>{n._stale=true});lastOpts=null;
+  const me=user,u=el('div','m u');u.append(el('div','bubble',text),el('span','by',me.name));log.append(u);
+  const wait=el('div','wait');wait.append(dots(),'Ищу в регламентах…');log.append(wait);stick();
+  let r;
+  try{r=await api('/api/chat',{session:sid(me),user:me.id,text,defer:true})}
+  catch(e){wait.remove();log.append(el('div','caveat','Стенд не ответил: '+e.message+'. Повторите вопрос.'));stick();busy=false;$('#send').disabled=false;return}
+  wait.remove();(r.notices||[]).forEach(t=>notice(t));
+  const node=el('div','m a face');node._refining=!!r.refine&&r.event!=null;node.dataset.mood=MOOD[r.decision]||'ok';log.querySelectorAll('.m.a.face').forEach(n=>n.classList.remove('face'));fill(node,r);log.append(node);lastNode=node;reveal(u,node);
+  busy=false;$('#send').disabled=false;if(!narrow.matches)input.focus();
+  if(!narrow.matches){if(r.citations&&r.citations.length&&r.decision!=='escalated')show(r.citations[0].id,r.citations[0].highlight,null,true);
+    else idleSource(r.decision==='escalated'?'В регламентах ответа на этот вопрос нет. Близкие по теме пункты — под сообщением: это не ответ.':null)}
+  if(node._refining)refine(node,r,sid(me));
+}
+/* пересказ простым языком дорисовывается в своём сообщении: мгновенный ответ уже на экране */
+async function refine(node,r,session){
+  let x=null;try{x=await api('/api/refine',{session,event:r.event})}catch(e){}
+  const bottom=nearBottom(),before=node.offsetHeight,above=node.getBoundingClientRect().bottom<(narrow.matches?0:log.getBoundingClientRect().top);
+  node._refining=false;
+  fill(node,x&&x.ok?Object.assign({},r,{text:x.text,mode:x.mode,citations:x.citations||r.citations,trace:x.trace||r.trace,checks:x.checks,ms:x.ms==null?r.ms:x.ms,spent:x.spent||r.spent}):r);
+  const delta=node.offsetHeight-before;
+  if(bottom)stick();else if(above&&delta){if(narrow.matches)scrollBy(0,delta);else log.scrollTop+=delta}
+  if(x&&x.ok&&node===lastNode&&!narrow.matches&&node._r.citations&&node._r.citations.length)show(node._r.citations[0].id,node._r.citations[0].highlight,null,true);
+}
+/* ── панель источника ── */
+let opener=null;
+const SRC_HINT='Здесь откроется пункт регламента целиком. Фразы, на которых держится ответ, будут выделены.';
+function idleSource(text){document.querySelectorAll('.srcchip[aria-pressed]').forEach(b=>b.removeAttribute('aria-pressed'));$('#srcin').replaceChildren(el('p','muted',text||SRC_HINT))}
+function marked(text,hl){
+  const ranges=[],add=s=>{s=(s||'').trim();if(s.length<3)return false;let i=text.indexOf(s),ok=false;while(i>=0){ranges.push([i,i+s.length]);ok=true;i=text.indexOf(s,i+s.length)}return ok};
+  (hl||[]).forEach(h=>{if(!add(h)){const k=h.search(/:\s+/);if(k>0){add(h.slice(0,k+1));add(h.slice(k+1))}}});   // вводная фраза списка и его элемент — порознь
+  ranges.sort((a,b)=>a[0]-b[0]);const box=el('div','ctext');let pos=0;
+  ranges.forEach(([a,b])=>{if(b<=pos)return;a=Math.max(a,pos);box.append(text.slice(pos,a),el('mark','',text.slice(a,b)));pos=b});
+  box.append(text.slice(pos));return box;
+}
+async function show(id,hl,btn,quiet){
+  const box=$('#srcin');let c;
+  try{c=await api('/api/clause?id='+encodeURIComponent(id))}catch(e){box.replaceChildren(el('p','muted','Пункт '+id+' в базе не найден.'));return}
+  document.querySelectorAll('.srcchip[aria-pressed]').forEach(b=>b.removeAttribute('aria-pressed'));
+  if(btn&&btn.classList.contains('srcchip'))btn.setAttribute('aria-pressed','true');
+  const cr=el('div','crumbs');String(c.crumb||'').split(' › ').forEach(x=>cr.append(el('span','',x)));
+  box.replaceChildren(el('h2','',c.ref+' · '+c.unit),cr,marked(c.text||'',hl),
+    el('p','sha','Отпечаток редакции: '+c.sha+'. По нему агент замечает, что пункт изменился.'));
+  box.scrollTop=0;
+  if(!quiet&&narrow.matches){opener=btn;$('#source').classList.add('open');$('#backdrop').classList.add('open');$('#srcclose').focus()}
+}
+function closeSheet(){if(!$('#source').classList.contains('open'))return;$('#source').classList.remove('open');$('#backdrop').classList.remove('open');if(opener&&opener.isConnected)opener.focus()}
+/* ── управление ── */
+function whoami(){const w=$('#whoami');w.replaceChildren(icon('user'),el('span','',user.name+(user.role?' · '+user.role:'')));w.title=user.id}
+const sel=$('#user');USERS.forEach(u=>{const o=el('option','',u.name);o.value=u.id;o.title=u.id;sel.append(o)});
+sel.onchange=()=>{user=USERS.find(u=>u.id===sel.value)||USERS[0];whoami();if(!$('#hello'))log.append(el('div','sep','дальше спрашивает '+user.name+' · '+user.id));stick();input.focus()};
+if(asked){sel.value=asked;user=USERS.find(u=>u.id===asked)}
+$('#f').onsubmit=e=>{e.preventDefault();const t=input.value;if(t.trim()&&!busy){input.value='';ask(t)}};
+document.querySelectorAll('[data-q]').forEach(b=>{b.onclick=()=>ask(b.dataset.q)});
+$('#srcclose').append(icon('x'));$('#srcclose').onclick=closeSheet;$('#backdrop').onclick=closeSheet;
+$('#send').prepend(icon('send'));
+const sw=$('#tracesw');sw.setAttribute('aria-pressed',String(traceOpen));
+sw.onclick=()=>{traceOpen=!traceOpen;mem.set('svod-trace',traceOpen?'1':'0');sw.setAttribute('aria-pressed',String(traceOpen));document.querySelectorAll('details.trace').forEach(d=>{d.open=traceOpen})};
+const HELLO=$('#hello').cloneNode(true);
+$('#newchat').onclick=()=>{run=Math.random().toString(36).slice(2,9);Object.keys(known).forEach(k=>delete known[k]);lastOpts=null;lastNode=null;
+  const h=HELLO.cloneNode(true);log.replaceChildren(h);h.querySelectorAll('[data-q]').forEach(b=>{b.onclick=()=>ask(b.dataset.q)});
+  idleSource();input.focus()};
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){closeSheet();return}
+  if(e.ctrlKey||e.metaKey||e.altKey||!/^[1-9]$/.test(e.key)||!lastOpts||lastOpts.length<+e.key)return;
+  const t=e.target,typing=t&&(t.tagName==='TEXTAREA'||t.tagName==='SELECT'||(t.tagName==='INPUT'&&t.value!==''));
+  if(typing||busy)return;e.preventDefault();lastOpts[+e.key-1].click();                          // цифра выбирает вариант уточнения
+});
+setInterval(async()=>{for(const [uid,s] of Object.entries(known)){
+  try{(await api('/api/notices?session='+encodeURIComponent(s))).forEach(t=>notice(t,uid===user.id?null:'для '+((USERS.find(u=>u.id===uid)||{}).name||uid)))}catch(e){}}},6000);
+whoami();initTheme();initState();if(!narrow.matches)input.focus();
+</script></body></html>

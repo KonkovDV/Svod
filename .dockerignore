@@ -1,0 +1,13 @@
+# В образ идут только код и настройки. Регламенты подключаются томом, модель эмбеддингов и индекс
+# собираются при запуске.
+.git
+.github
+var
+models
+data/regulations/*.docx
+docs
+tests
+**/__pycache__
+**/*.pyc
+.env
+deploy

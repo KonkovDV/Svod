@@ -1,0 +1,2668 @@
+{
+ "mode": "bm25",
+ "sets": {
+  "основной": {
+   "n": 157,
+   "верно": 104,
+   "ответ там, где ответа нет": 2,
+   "ответ без уточнения": 1,
+   "ответ другим пунктом": 13,
+   "лишнее уточнение": 11,
+   "«это отвечает?»": 9,
+   "лишнее письмо": 17
+  },
+  "контрольный": {
+   "n": 40,
+   "верно": 31,
+   "ответ там, где ответа нет": 1,
+   "ответ без уточнения": 0,
+   "ответ другим пунктом": 2,
+   "лишнее уточнение": 3,
+   "«это отвечает?»": 1,
+   "лишнее письмо": 2
+  }
+ },
+ "rows": [
+  {
+   "id": "A01",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее письмо",
+   "got": [
+    [
+     "escalated",
+     null,
+     "IB-PROJECT#7.2.4"
+    ]
+   ]
+  },
+  {
+   "id": "A02",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#32.1"
+    ]
+   ]
+  },
+  {
+   "id": "A03",
+   "set": "основной",
+   "ok": false,
+   "kind": "«это отвечает?»",
+   "got": [
+    [
+     "clarify",
+     "confirm",
+     "TD-PROJECT#23.3"
+    ]
+   ]
+  },
+  {
+   "id": "A04",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#7.2"
+    ]
+   ]
+  },
+  {
+   "id": "A05",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#9.3"
+    ]
+   ]
+  },
+  {
+   "id": "A06",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#13.1"
+    ]
+   ]
+  },
+  {
+   "id": "A07",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#20.2"
+    ]
+   ]
+  },
+  {
+   "id": "A08",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#22.4"
+    ]
+   ]
+  },
+  {
+   "id": "A09",
+   "set": "основной",
+   "ok": false,
+   "kind": "«это отвечает?»",
+   "got": [
+    [
+     "clarify",
+     "confirm",
+     "TD-PROJECT#14.4"
+    ]
+   ]
+  },
+  {
+   "id": "A10",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее письмо",
+   "got": [
+    [
+     "escalated",
+     null,
+     "IB-PRESALE#13.1"
+    ]
+   ]
+  },
+  {
+   "id": "A11",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PRESALE#4.1"
+    ]
+   ]
+  },
+  {
+   "id": "A12",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#16.2"
+    ]
+   ]
+  },
+  {
+   "id": "A13",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#18.10"
+    ]
+   ]
+  },
+  {
+   "id": "A14",
+   "set": "основной",
+   "ok": false,
+   "kind": "ответ другим пунктом",
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#11.4"
+    ]
+   ]
+  },
+  {
+   "id": "A15",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее письмо",
+   "got": [
+    [
+     "escalated",
+     null,
+     "IB-PROJECT#24.7.4"
+    ]
+   ]
+  },
+  {
+   "id": "A16",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "A17",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#2.11"
+    ]
+   ]
+  },
+  {
+   "id": "B01",
+   "set": "основной",
+   "ok": false,
+   "kind": "ответ другим пунктом",
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ],
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#2.1.2"
+    ]
+   ]
+  },
+  {
+   "id": "B02",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "B03",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "B04",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ],
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#14.1"
+    ]
+   ]
+  },
+  {
+   "id": "B05",
+   "set": "основной",
+   "ok": false,
+   "kind": "«это отвечает?»",
+   "got": [
+    [
+     "clarify",
+     "confirm",
+     "IB-PROJECT#7.6.2"
+    ]
+   ]
+  },
+  {
+   "id": "C01",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#9.1"
+    ]
+   ]
+  },
+  {
+   "id": "C02",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#10.1"
+    ]
+   ]
+  },
+  {
+   "id": "C03",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#10.3"
+    ]
+   ]
+  },
+  {
+   "id": "C04",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее письмо",
+   "got": [
+    [
+     "escalated",
+     null,
+     "IB-PRESALE#8.5"
+    ]
+   ]
+  },
+  {
+   "id": "C05",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее письмо",
+   "got": [
+    [
+     "escalated",
+     null,
+     "DBRCT-PROJECT#15.3"
+    ]
+   ]
+  },
+  {
+   "id": "C06",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#8.7"
+    ]
+   ]
+  },
+  {
+   "id": "C07",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее письмо",
+   "got": [
+    [
+     "escalated",
+     null,
+     "IB-PRESALE#6.7"
+    ]
+   ]
+  },
+  {
+   "id": "C08",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#3.3.1"
+    ]
+   ]
+  },
+  {
+   "id": "C09",
+   "set": "основной",
+   "ok": false,
+   "kind": "«это отвечает?»",
+   "got": [
+    [
+     "clarify",
+     "confirm",
+     "DBRCT-PROJECT#3.1"
+    ]
+   ]
+  },
+  {
+   "id": "C10",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#11.1"
+    ]
+   ]
+  },
+  {
+   "id": "C11",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее уточнение",
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "C12",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#2.12"
+    ]
+   ]
+  },
+  {
+   "id": "C13",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее письмо",
+   "got": [
+    [
+     "escalated",
+     null,
+     "IB-PRESALE#4.2.2"
+    ]
+   ]
+  },
+  {
+   "id": "C14",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PRESALE#3.4"
+    ]
+   ]
+  },
+  {
+   "id": "C15",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#21.1.1"
+    ]
+   ]
+  },
+  {
+   "id": "C16",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PRESALE#8.3"
+    ]
+   ]
+  },
+  {
+   "id": "C17",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "escalated",
+     null,
+     "IB-PROJECT#8.2.1"
+    ]
+   ]
+  },
+  {
+   "id": "C18",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#9.1"
+    ]
+   ]
+  },
+  {
+   "id": "C19",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ],
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#7.4"
+    ]
+   ]
+  },
+  {
+   "id": "C20",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#7.1"
+    ],
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#7.1"
+    ]
+   ]
+  },
+  {
+   "id": "C21",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "D01",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#4.3"
+    ]
+   ]
+  },
+  {
+   "id": "D02",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#5.1.3.3"
+    ]
+   ]
+  },
+  {
+   "id": "D03",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#14.4"
+    ]
+   ]
+  },
+  {
+   "id": "D04",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#2.4"
+    ]
+   ]
+  },
+  {
+   "id": "D05",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#6.3.1"
+    ]
+   ]
+  },
+  {
+   "id": "D06",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PRESALE#4.2.3"
+    ]
+   ]
+  },
+  {
+   "id": "D07",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PRESALE#2.3"
+    ]
+   ]
+  },
+  {
+   "id": "D08",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#15.4"
+    ]
+   ]
+  },
+  {
+   "id": "D09",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#32.3"
+    ]
+   ]
+  },
+  {
+   "id": "D10",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#29.2"
+    ]
+   ]
+  },
+  {
+   "id": "D11",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#2.16"
+    ]
+   ]
+  },
+  {
+   "id": "D12",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#2.6"
+    ]
+   ]
+  },
+  {
+   "id": "D13",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#14.5"
+    ]
+   ]
+  },
+  {
+   "id": "D14",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#13.6"
+    ]
+   ]
+  },
+  {
+   "id": "D15",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#24.7.2"
+    ]
+   ]
+  },
+  {
+   "id": "D16",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее письмо",
+   "got": [
+    [
+     "escalated",
+     null,
+     "IB-PROJECT#24.7.5"
+    ]
+   ]
+  },
+  {
+   "id": "D17",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#8.2.1"
+    ]
+   ]
+  },
+  {
+   "id": "D18",
+   "set": "основной",
+   "ok": false,
+   "kind": "ответ другим пунктом",
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#16.4"
+    ]
+   ]
+  },
+  {
+   "id": "D19",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#10.2"
+    ]
+   ]
+  },
+  {
+   "id": "D20",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ],
+    [
+     "compare",
+     null,
+     "IB-PROJECT#11.6"
+    ]
+   ]
+  },
+  {
+   "id": "E01",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#16.3"
+    ]
+   ]
+  },
+  {
+   "id": "E02",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#2.4"
+    ]
+   ]
+  },
+  {
+   "id": "E03",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее письмо",
+   "got": [
+    [
+     "escalated",
+     null,
+     "IB-PROJECT#12.3"
+    ]
+   ]
+  },
+  {
+   "id": "E04",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#16.10"
+    ]
+   ]
+  },
+  {
+   "id": "E05",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее письмо",
+   "got": [
+    [
+     "escalated",
+     null,
+     "DBRCT-PROJECT#20.4"
+    ]
+   ]
+  },
+  {
+   "id": "E06",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#13.4"
+    ]
+   ]
+  },
+  {
+   "id": "E07",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PRESALE#7.9"
+    ]
+   ]
+  },
+  {
+   "id": "E08",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PRESALE#11.3"
+    ]
+   ]
+  },
+  {
+   "id": "E09",
+   "set": "основной",
+   "ok": false,
+   "kind": "ответ другим пунктом",
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#2.9"
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PRESALE#5.2.3"
+    ]
+   ]
+  },
+  {
+   "id": "E11",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее письмо",
+   "got": [
+    [
+     "escalated",
+     null,
+     "IB-PROJECT#21.5"
+    ]
+   ]
+  },
+  {
+   "id": "E12",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#29.7"
+    ]
+   ]
+  },
+  {
+   "id": "E13",
+   "set": "основной",
+   "ok": false,
+   "kind": "ответ другим пунктом",
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#24.5"
+    ]
+   ]
+  },
+  {
+   "id": "E14",
+   "set": "основной",
+   "ok": false,
+   "kind": "ответ другим пунктом",
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PRESALE#16.4"
+    ]
+   ]
+  },
+  {
+   "id": "E15",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее письмо",
+   "got": [
+    [
+     "escalated",
+     null,
+     "DBRCT-PROJECT#2.3"
+    ]
+   ]
+  },
+  {
+   "id": "F01",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#18.2"
+    ]
+   ]
+  },
+  {
+   "id": "F02",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#15.3"
+    ]
+   ]
+  },
+  {
+   "id": "F03",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PRESALE#6.8"
+    ]
+   ]
+  },
+  {
+   "id": "F04",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "F05",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#18.2"
+    ]
+   ]
+  },
+  {
+   "id": "F06",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#2.12"
+    ]
+   ]
+  },
+  {
+   "id": "F07",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее уточнение",
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "F08",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#12.8"
+    ]
+   ]
+  },
+  {
+   "id": "F09",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее уточнение",
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "G01",
+   "set": "основной",
+   "ok": false,
+   "kind": "ответ другим пунктом",
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#24.4"
+    ]
+   ]
+  },
+  {
+   "id": "G02",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#22.3"
+    ]
+   ]
+  },
+  {
+   "id": "G03",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#7.1"
+    ]
+   ]
+  },
+  {
+   "id": "G04",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее уточнение",
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "G05",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#24.7.3"
+    ]
+   ]
+  },
+  {
+   "id": "G06",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее письмо",
+   "got": [
+    [
+     "escalated",
+     null,
+     "TD-PROJECT#2.12"
+    ]
+   ]
+  },
+  {
+   "id": "G07",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#12.2"
+    ]
+   ]
+  },
+  {
+   "id": "G08",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#9.1"
+    ]
+   ]
+  },
+  {
+   "id": "G09",
+   "set": "основной",
+   "ok": false,
+   "kind": "«это отвечает?»",
+   "got": [
+    [
+     "clarify",
+     "confirm",
+     "DBRCT-PROJECT#18.5"
+    ]
+   ]
+  },
+  {
+   "id": "G10",
+   "set": "основной",
+   "ok": false,
+   "kind": "ответ другим пунктом",
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PRESALE#13.2"
+    ]
+   ]
+  },
+  {
+   "id": "G11",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#11.4"
+    ]
+   ]
+  },
+  {
+   "id": "G12",
+   "set": "основной",
+   "ok": false,
+   "kind": "ответ другим пунктом",
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#24.7.8"
+    ]
+   ]
+  },
+  {
+   "id": "H01",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "escalated",
+     null,
+     "IB-PROJECT#7.9.6"
+    ]
+   ]
+  },
+  {
+   "id": "H02",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "clarify",
+     "confirm",
+     "DBRCT-PROJECT#23.4"
+    ]
+   ]
+  },
+  {
+   "id": "H03",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "escalated",
+     null,
+     "IB-PROJECT#5.1.1"
+    ]
+   ]
+  },
+  {
+   "id": "H04",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "escalated",
+     null,
+     "IB-PRESALE#15.6"
+    ]
+   ]
+  },
+  {
+   "id": "H05",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "escalated",
+     null,
+     "IB-PRESALE#14.4"
+    ]
+   ]
+  },
+  {
+   "id": "H06",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее уточнение",
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "H07",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее уточнение",
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "H08",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "clarify",
+     "confirm",
+     "TD-PROJECT#10.2.1"
+    ]
+   ]
+  },
+  {
+   "id": "H09",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "escalated",
+     null,
+     "IB-PROJECT#8.3.5"
+    ]
+   ]
+  },
+  {
+   "id": "H10",
+   "set": "основной",
+   "ok": false,
+   "kind": "ответ там, где ответа нет",
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#3.3"
+    ]
+   ]
+  },
+  {
+   "id": "H11",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "escalated",
+     null,
+     "IB-PROJECT#4.3"
+    ]
+   ]
+  },
+  {
+   "id": "H12",
+   "set": "основной",
+   "ok": false,
+   "kind": "ответ там, где ответа нет",
+   "got": [
+    [
+     "answer",
+     "documents",
+     "IB-PROJECT#6.3"
+    ]
+   ]
+  },
+  {
+   "id": "H13",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее уточнение",
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "H14",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "escalated",
+     null,
+     "TD-PROJECT#14.2"
+    ]
+   ]
+  },
+  {
+   "id": "H15",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "escalated",
+     null,
+     "DBRCT-PROJECT#6.3.1"
+    ]
+   ]
+  },
+  {
+   "id": "H16",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее уточнение",
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "H17",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее уточнение",
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "I01",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ],
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#18.2"
+    ]
+   ]
+  },
+  {
+   "id": "I02",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ],
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#33.3"
+    ],
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#24.4"
+    ]
+   ]
+  },
+  {
+   "id": "I03",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ],
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#16.4"
+    ]
+   ]
+  },
+  {
+   "id": "I04",
+   "set": "основной",
+   "ok": false,
+   "kind": "ответ другим пунктом",
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ],
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#11.1"
+    ]
+   ]
+  },
+  {
+   "id": "I05",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ],
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#10.3"
+    ],
+    [
+     "clarify",
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "I06",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ],
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#6.4"
+    ]
+   ]
+  },
+  {
+   "id": "I07",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ],
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#17.2"
+    ]
+   ]
+  },
+  {
+   "id": "I08",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ],
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#7.6.2"
+    ]
+   ]
+  },
+  {
+   "id": "I09",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ],
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#2.16"
+    ]
+   ]
+  },
+  {
+   "id": "I10",
+   "set": "основной",
+   "ok": false,
+   "kind": "ответ без уточнения",
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PRESALE#2.2"
+    ]
+   ]
+  },
+  {
+   "id": "J01",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#11.5"
+    ]
+   ]
+  },
+  {
+   "id": "J02",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее письмо",
+   "got": [
+    [
+     "escalated",
+     null,
+     "TD-PROJECT#4.1"
+    ]
+   ]
+  },
+  {
+   "id": "J03",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#8.3"
+    ]
+   ]
+  },
+  {
+   "id": "J04",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#2.11"
+    ]
+   ]
+  },
+  {
+   "id": "J05",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее уточнение",
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "J06",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее уточнение",
+   "got": [
+    [
+     "clarify",
+     null,
+     "DBRCT-PROJECT#2.1.2"
+    ]
+   ]
+  },
+  {
+   "id": "J07",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#23.3"
+    ]
+   ]
+  },
+  {
+   "id": "J08",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#4.3"
+    ]
+   ]
+  },
+  {
+   "id": "J09",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "J10",
+   "set": "основной",
+   "ok": false,
+   "kind": "«это отвечает?»",
+   "got": [
+    [
+     "clarify",
+     "confirm",
+     "IB-PROJECT#7.8.1"
+    ]
+   ]
+  },
+  {
+   "id": "K01",
+   "set": "основной",
+   "ok": false,
+   "kind": "ответ другим пунктом",
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#2.1.2"
+    ]
+   ]
+  },
+  {
+   "id": "K02",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PRESALE#15.4"
+    ]
+   ]
+  },
+  {
+   "id": "K03",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее письмо",
+   "got": [
+    [
+     "escalated",
+     null,
+     "TD-PROJECT#16.1"
+    ]
+   ]
+  },
+  {
+   "id": "K04",
+   "set": "основной",
+   "ok": false,
+   "kind": "ответ другим пунктом",
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#11.1"
+    ]
+   ]
+  },
+  {
+   "id": "K05",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#11.5"
+    ]
+   ]
+  },
+  {
+   "id": "K06",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#5.1"
+    ]
+   ]
+  },
+  {
+   "id": "K07",
+   "set": "основной",
+   "ok": false,
+   "kind": "«это отвечает?»",
+   "got": [
+    [
+     "clarify",
+     "confirm",
+     "DBRCT-PROJECT#6.4"
+    ]
+   ]
+  },
+  {
+   "id": "K08",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее письмо",
+   "got": [
+    [
+     "escalated",
+     null,
+     "DBRCT-PROJECT#15.3"
+    ]
+   ]
+  },
+  {
+   "id": "L01",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PRESALE#7.8"
+    ]
+   ]
+  },
+  {
+   "id": "L02",
+   "set": "основной",
+   "ok": false,
+   "kind": "«это отвечает?»",
+   "got": [
+    [
+     "clarify",
+     "confirm",
+     "IB-PRESALE#1.3"
+    ]
+   ]
+  },
+  {
+   "id": "L03",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#7.2.4"
+    ]
+   ]
+  },
+  {
+   "id": "L04",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PRESALE#16.4.2"
+    ]
+   ]
+  },
+  {
+   "id": "L05",
+   "set": "основной",
+   "ok": false,
+   "kind": "ответ другим пунктом",
+   "got": [
+    [
+     "compare",
+     null,
+     "IB-PROJECT#5.1.3.1"
+    ]
+   ]
+  },
+  {
+   "id": "L06",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#21.1/5"
+    ]
+   ]
+  },
+  {
+   "id": "L07",
+   "set": "основной",
+   "ok": false,
+   "kind": "«это отвечает?»",
+   "got": [
+    [
+     "clarify",
+     "confirm",
+     "TD-PROJECT#12.3"
+    ]
+   ]
+  },
+  {
+   "id": "L08",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#7.1.1"
+    ]
+   ]
+  },
+  {
+   "id": "L09",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#8.3.5"
+    ]
+   ]
+  },
+  {
+   "id": "M01",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "M02",
+   "set": "основной",
+   "ok": false,
+   "kind": "лишнее письмо",
+   "got": [
+    [
+     "escalated",
+     null,
+     "IB-PROJECT#11.4"
+    ]
+   ]
+  },
+  {
+   "id": "M03",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#20.1"
+    ]
+   ]
+  },
+  {
+   "id": "M04",
+   "set": "основной",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "V01",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#22.4"
+    ]
+   ]
+  },
+  {
+   "id": "V02",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#10.1"
+    ]
+   ]
+  },
+  {
+   "id": "V03",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#23.4"
+    ]
+   ]
+  },
+  {
+   "id": "V04",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#1.2"
+    ]
+   ]
+  },
+  {
+   "id": "V05",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#16.1"
+    ]
+   ]
+  },
+  {
+   "id": "V06",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#18.9"
+    ]
+   ]
+  },
+  {
+   "id": "V07",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#5.1.2"
+    ]
+   ]
+  },
+  {
+   "id": "V08",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#2.1.2"
+    ]
+   ]
+  },
+  {
+   "id": "V09",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#5.1.1"
+    ]
+   ]
+  },
+  {
+   "id": "V10",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#11.5"
+    ]
+   ]
+  },
+  {
+   "id": "V11",
+   "set": "контрольный",
+   "ok": false,
+   "kind": "лишнее уточнение",
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "V12",
+   "set": "контрольный",
+   "ok": false,
+   "kind": "ответ там, где ответа нет",
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#2.7"
+    ]
+   ]
+  },
+  {
+   "id": "V13",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "clarify",
+     "confirm",
+     "IB-PROJECT#8.2.1"
+    ]
+   ]
+  },
+  {
+   "id": "V14",
+   "set": "контрольный",
+   "ok": false,
+   "kind": "лишнее уточнение",
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "V15",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "clarify",
+     "confirm",
+     "DBRCT-PROJECT#4.2"
+    ]
+   ]
+  },
+  {
+   "id": "V16",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "escalated",
+     null,
+     "DBRCT-PROJECT#2.1.1"
+    ]
+   ]
+  },
+  {
+   "id": "V17",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "V18",
+   "set": "контрольный",
+   "ok": false,
+   "kind": "ответ другим пунктом",
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#10.2"
+    ]
+   ]
+  },
+  {
+   "id": "V19",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#5.1.2"
+    ]
+   ]
+  },
+  {
+   "id": "V20",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PRESALE#7.8"
+    ]
+   ]
+  },
+  {
+   "id": "V21",
+   "set": "контрольный",
+   "ok": false,
+   "kind": "ответ другим пунктом",
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#12.5"
+    ]
+   ]
+  },
+  {
+   "id": "V22",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#12.3"
+    ]
+   ]
+  },
+  {
+   "id": "V23",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#23.1"
+    ]
+   ]
+  },
+  {
+   "id": "V24",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#10.1"
+    ]
+   ]
+  },
+  {
+   "id": "V25",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#10.1"
+    ]
+   ]
+  },
+  {
+   "id": "V26",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#7.9.6"
+    ]
+   ]
+  },
+  {
+   "id": "V27",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#24.4"
+    ]
+   ]
+  },
+  {
+   "id": "V28",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#18.2"
+    ]
+   ]
+  },
+  {
+   "id": "V29",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#20.2"
+    ]
+   ]
+  },
+  {
+   "id": "V30",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PRESALE#5.1"
+    ]
+   ]
+  },
+  {
+   "id": "V31",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PRESALE#8.3"
+    ]
+   ]
+  },
+  {
+   "id": "V32",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "case",
+     "DBRCT-PROJECT#2.2"
+    ]
+   ]
+  },
+  {
+   "id": "V33",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "TD-PROJECT#3.2"
+    ]
+   ]
+  },
+  {
+   "id": "V34",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#8.4"
+    ]
+   ]
+  },
+  {
+   "id": "V35",
+   "set": "контрольный",
+   "ok": false,
+   "kind": "лишнее письмо",
+   "got": [
+    [
+     "escalated",
+     null,
+     "TD-PROJECT#15.5"
+    ]
+   ]
+  },
+  {
+   "id": "V36",
+   "set": "контрольный",
+   "ok": false,
+   "kind": "лишнее уточнение",
+   "got": [
+    [
+     "clarify",
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "V37",
+   "set": "контрольный",
+   "ok": false,
+   "kind": "лишнее письмо",
+   "got": [
+    [
+     "escalated",
+     null,
+     "DBRCT-PROJECT#4.1"
+    ]
+   ]
+  },
+  {
+   "id": "V38",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "DBRCT-PROJECT#7.2"
+    ]
+   ]
+  },
+  {
+   "id": "V39",
+   "set": "контрольный",
+   "ok": true,
+   "kind": null,
+   "got": [
+    [
+     "answer",
+     "extract",
+     "IB-PROJECT#7.6.2"
+    ]
+   ]
+  },
+  {
+   "id": "V40",
+   "set": "контрольный",
+   "ok": false,
+   "kind": "«это отвечает?»",
+   "got": [
+    [
+     "clarify",
+     "confirm",
+     "IB-PROJECT#6.4"
+    ]
+   ]
+  }
+ ]
+}

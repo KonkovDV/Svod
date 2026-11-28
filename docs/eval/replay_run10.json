@@ -1,0 +1,19 @@
+{
+ "run": 10,
+ "dense": true,
+ "questions": 115,
+ "ok": 106,
+ "asked": 1,
+ "danger": 0,
+ "answers_by_model_or_extract": 64,
+ "answers_paraphrased": 44,
+ "claims_shown": 87,
+ "claims_total": 97,
+ "model_calls": {
+  "первые": 66,
+  "повторные": 12
+ },
+ "replayed_calls_missing": {
+  "другие пункты": 10
+ }
+}

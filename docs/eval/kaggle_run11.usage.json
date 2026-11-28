@@ -1,0 +1,12 @@
+{
+ "calls": 88,
+ "retries": 14,
+ "rephrases": 8,
+ "prompt_tokens": 58924,
+ "completion_tokens": 17798,
+ "failed": 0,
+ "model": "hf.co/t-tech/T-lite-it-2.1-GGUF:Q4_K_M",
+ "questions": 115,
+ "seconds": 677,
+ "gpu": "Tesla T4"
+}

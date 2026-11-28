@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="ru" data-theme="light"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Свод — почта службы качества</title>
+<script>/* тема — до отрисовки, чтобы страница не мигала */try{document.documentElement.dataset.theme=localStorage.getItem('svod-theme')==='dark'?'dark':'light'}catch(e){}</script>
+<link rel="stylesheet" href="/style.css">
+<script>/* шрифты из style.css: стенд работает без сети */var R={"--f-manrope-cyr":"U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116","--f-manrope-lat":"U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+20BD,U+2122,U+2191,U+2193,U+2212,U+2215","--f-playfair-cyr":"U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116","--f-playfair-lat":"U+0000-00FF,U+2000-206F"};(function(){try{if(!window.FontFace)return;var cs=getComputedStyle(document.documentElement);[['Manrope','--f-manrope-cyr',{weight:'200 800'}],['Manrope','--f-manrope-lat',{weight:'200 800'}],['Playfair','--f-playfair-cyr',{weight:'500',style:'italic'}],['Playfair','--f-playfair-lat',{weight:'500',style:'italic'}]].forEach(function(f){var s=cs.getPropertyValue(f[1]).trim().replace(/^["']|["']$/g,'');if(!s)return;var b=atob(s),u=new Uint8Array(b.length);for(var i=0;i<b.length;i++)u[i]=b.charCodeAt(i);f[2].unicodeRange=R[f[1]];var face=new FontFace(f[0],u.buffer,f[2]);document.fonts.add(face);face.load().catch(function(){})})}catch(e){}})();</script>
+</head><body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="top"><div class="top-in">
+<a class="brand" href="/">Свод <i>норма и практика</i></a>
+<nav aria-label="Разделы стенда"><ul class="tabs"><li><a href="/">Чат</a></li><li><a href="/mail" aria-current="page">Почта<span class="long"> службы качества</span></a></li><li><a href="/quality">Аналитика</a></li><li><a href="/proof">Проверка</a></li><li><a href="/check">Прогон</a></li></ul></nav>
+<div class="state" id="state" role="status" aria-label="Состояние базы"></div>
+<div class="tools"><button class="iconbtn" id="theme" type="button" aria-label="Светлая тема"></button></div>
+</div></header>
+<main class="page" id="main">
+  <div class="intro">
+    <img class="intro-face" src="/face-inbox.webp" alt="" width="120" height="120">
+    <p class="eb">Почта службы качества</p>
+    <h1>Служба качества отвечает <span class="serif gold">из почты</span> — агент разбирает переписку сам</h1>
+    <p>Отдельного кабинета нет. Здесь стенд изображает почтовый ящик службы качества: письма агента и переписка по обращениям. На пилоте агент пишет в ваш настоящий ящик. Ответьте письмом — агент решит, окончательный это ответ или промежуточный, и покажет своё решение.</p>
+  </div>
+  <div class="mailgrid">
+    <section class="card inbox" aria-label="Письма">
+      <div class="head"><div class="seg" id="filter" role="group" aria-label="Какие письма показать">
+        <button type="button" data-f="all" aria-pressed="true">Все</button><button type="button" data-f="open" aria-pressed="false">Ждут ответа</button><button type="button" data-f="answered" aria-pressed="false">С ответом</button></div>
+        <span class="muted" id="count" style="margin-left:auto;font-size:13px"></span></div>
+      <ul class="letters" id="letters"></ul>
+    </section>
+    <section class="card thread" id="thread" aria-label="Переписка по обращению" aria-live="polite">
+      <p class="empty">Писем пока нет. Задайте в чате вопрос, на который нет ответа в регламентах, — агент напишет сюда.</p>
+    </section>
+  </div>
+</main>
+<script>
+/* ── общий блок трёх страниц стенда (чат, почта, аналитика): помощники, значки, тема, состояние базы.
+      Внешний сценарий стенд не раздаёт, поэтому блок повторён на каждой странице без изменений. ── */
+const $=(s,r=document)=>r.querySelector(s);
+const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined&&text!==null)e.textContent=text;return e};
+const SVG={
+  check:'<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+  help:'<circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.6 2.3c-.8.5-1.2 1-1.2 1.9"/><path d="M12 17h.01"/>',
+  columns:'<rect x="3.5" y="4.5" width="7" height="15" rx="2"/><rect x="13.5" y="4.5" width="7" height="15" rx="2"/>',
+  scale:'<path d="M12 4v16M7 20h10M5 7h14"/><path d="M5 7l-2.5 6a2.7 2.7 0 0 0 5 0L5 7zM19 7l-2.5 6a2.7 2.7 0 0 0 5 0L19 7z"/>',
+  mail:'<rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3.5 7.5l8.5 6 8.5-6"/>',
+  slash:'<circle cx="12" cy="12" r="9"/><path d="M5.8 5.8l12.4 12.4"/>',
+  info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.5h.01"/>',
+  refresh:'<path d="M20 12a8 8 0 1 1-2.5-5.8"/><path d="M20 4.5V9h-4.5"/>',
+  arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',
+  chev:'<path d="M9 6l6 6-6 6"/>',
+  alert:'<path d="M12 4.5l8.5 14.5h-17L12 4.5z"/><path d="M12 10v4M12 16.8h.01"/>',
+  bell:'<path d="M6.5 16.5v-5a5.5 5.5 0 0 1 11 0v5l1.5 2h-14l1.5-2z"/><path d="M10.5 20.5a1.8 1.8 0 0 0 3 0"/>',
+  sun:'<circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4"/>',
+  moon:'<path d="M20 13.5A8 8 0 1 1 10.5 4a6.3 6.3 0 0 0 9.5 9.5z"/>',
+  x:'<path d="M6 6l12 12M18 6L6 18"/>',
+  send:'<path d="M4 12l16-7-6 16-3-6.5L4 12z"/>',
+  inbox:'<path d="M4 13l2.5-7.5h11L20 13v5.5H4V13z"/><path d="M4 13h4.5l1 2.5h5l1-2.5H20"/>',
+  doc:'<path d="M7 3.5h7l4 4V20.5H7z"/><path d="M14 3.5v4h4M9.5 12h6M9.5 15.5h6"/>',
+  unit:'<path d="M4 20.5V7.5l6-3v16M10 9.5l8 3v8M3 20.5h18M6.5 10.5h1M6.5 14h1M13.5 14.5h1M13.5 17.5h1"/>',
+  ext:'<path d="M14 5h5v5M19 5l-8 8M11 6H6.5A1.5 1.5 0 0 0 5 7.5v10A1.5 1.5 0 0 0 6.5 19h10a1.5 1.5 0 0 0 1.5-1.5V13"/>',
+  user:'<circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/>',
+  clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/>',
+  plus:'<path d="M12 5v14M5 12h14"/>'
+};
+function icon(name,cls){const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('viewBox','0 0 24 24');s.setAttribute('aria-hidden','true');s.setAttribute('class','ic'+(cls?' '+cls:''));s.innerHTML=SVG[name]||'';return s}
+const mem={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const TOKEN=new URLSearchParams(location.search).get('token')||'';
+const ADMIN=TOKEN?{'X-Admin-Token':TOKEN}:{};
+async function api(path,body,headers){
+  const o=body===undefined?{headers:ADMIN}:{method:'POST',headers:Object.assign({'Content-Type':'application/json'},headers||{}),body:JSON.stringify(body)};
+  const r=await fetch(path,o);let j=null;try{j=await r.json()}catch(e){}
+  if(!r.ok)throw new Error((j&&j.error)||('код '+r.status));
+  return j;
+}
+const plural=(n,f)=>{const a=Math.abs(n)%100,b=a%10;return f[a>10&&a<20?2:b===1?0:b>1&&b<5?1:2]};
+const tag=(text,cls,ic)=>{const t=el('span','tag'+(cls?' '+cls:''));if(ic)t.append(icon(ic));t.append(text);return t};
+let toastTimer;
+function toast(text){let t=$('#toast');if(!t){t=el('div','toast');t.id='toast';t.setAttribute('role','status');document.body.append(t)}
+  t.textContent=text;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),4200)}
+function initTheme(){
+  const b=$('#theme'),root=document.documentElement;
+  const set=t=>{root.dataset.theme=t;mem.set('svod-theme',t);const next=t==='dark'?'Светлая тема':'Тёмная тема';
+    b.replaceChildren(icon(t==='dark'?'sun':'moon'));b.setAttribute('aria-label',next);b.title=next};
+  set(root.dataset.theme==='dark'?'dark':'light');
+  b.onclick=()=>set(root.dataset.theme==='dark'?'light':'dark');
+}
+/* состояние базы в шапке: сколько пунктов, какой поиск, подключена ли модель — только то, что отдаёт стенд */
+async function initState(){
+  const box=$('#state');if(!box)return null;
+  const pill=(text,on,cls)=>{const p=el('span','pill'+(on?' on':'')+(cls?' '+cls:''),text);box.append(p);return p};
+  let h;try{h=await api('/health')}catch(e){box.replaceChildren();pill('стенд не отвечает');return null}
+  box.replaceChildren();
+  const base=pill((h.docs?h.docs+' '+plural(h.docs,['регламент','регламента','регламентов'])+' · ':'')+h.clauses+' '+plural(h.clauses,['пункт','пункта','пунктов']),true);
+  base.title='В базе агента: '+base.textContent;
+  pill(h.dense?'поиск: слова и смысл':'поиск: по словам',true,'opt2').title=h.dense?'Поиск по словам (BM25) и по смыслу (эмбеддинги на процессоре)':'Поиск по словам (BM25)';
+  const m=pill(h.llm?'модель: '+(h.model||'подключена'):'без модели',!!h.llm);
+  m.title=h.llm?'Локальная модель пересказывает найденные пункты; пересказ проходит проверку':'Модель не подключена: агент отвечает выдержками из пунктов';
+  if(h.llm&&!h.model){try{const s=await api('/api/stats');if(s.model)m.textContent='модель: '+s.model}catch(e){}}
+  return h;
+}
+if(TOKEN)document.querySelectorAll('.tabs a,.brand').forEach(a=>{a.href=a.getAttribute('href')+'?token='+encodeURIComponent(TOKEN)});
+/* ── конец общего блока ── */
+const KIND={gap:'вопрос без ответа',flag:'сообщение о несоответствии',stale:'разъяснение на перепроверку',dispute:'эксперты ответили по-разному',proposal:'предложение дополнить регламент'};
+const STATUS={open:['ждёт ответа','warn','clock'],answered:['ответ сохранён','ok','check'],closed:['закрыто без сохранения','','slash'],sent:['к сведению','','info']};
+const OWNER_DEFAULT='owner.td@example.org';
+let letters=[],sel=null,selOne=null,filter='all',focusBody=null,health=null,formFor=null;
+const one=m=>m.date+'|'+m.subject+'|'+String(m.body||'').length;
+const verdicts=JSON.parse(mem.get('svod-verdicts')||'{}');           // решения агента по письмам, отправленным с этой страницы
+const keyOf=(m,i)=>m.ticket||('#'+m.subject+'|'+m.date);
+const when=d=>{const t=new Date(d);return isNaN(t)?String(d||''):t.toLocaleString('ru-RU',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})};
+const title=m=>String(m.subject||'').replace(/^(Re:\s*)*\[Свод[^\]]*\]\s*/i,'').trim()||(String(m.body||'').split('\n').map(x=>x.trim()).find(Boolean)||'без темы').slice(0,110);
+function verdictOf(m){
+  if(m.verdict)return m.verdict;
+  const list=verdicts[m.ticket]||[],body=String(m.body||'').trim();
+  const t=new Date(m.date).getTime(),hit=list.find(v=>v.text.trim()===body&&(!v.ts||isNaN(t)||Math.abs(v.ts-t)<180000));return hit?hit.verdict:null;
+}
+function verdictTag(v){
+  if(/сохранено как разъяснение|разъяснение обновлено|подтверждено/.test(v))return ['ответ принят','ok','check'];
+  if(/исправлено/.test(v))return ['разъяснение исправлено','ok','check'];
+  if(/отозвано/.test(v))return ['разъяснение отозвано','warn','refresh'];
+  if(/промежуточный/.test(v))return ['промежуточное','info','clock'];
+  if(/автоответ/.test(v))return ['автоответ','','slash'];
+  if(/спросившего/.test(v))return ['реплика сотрудника','','user'];
+  if(/карантин/.test(v))return ['в карантине','warn','alert'];
+  if(/закрыто без сохранения/.test(v))return ['закрыто без сохранения','','slash'];
+  if(/подтверждение, разъяснение не изменено/.test(v))return ['подтверждение','','check'];
+  if(/пропущено/.test(v))return ['не принято','bad','slash'];
+  return ['обработано','','info'];
+}
+function label(m){
+  if(m.recall)return ['отзыв ответа','warn','refresh'];
+  if(m.receipt)return ['подтверждение','vio','check'];
+  if(m.incoming){const v=verdictOf(m);return v?verdictTag(v):['входящее','info','inbox']}
+  if(!m.ticket)return [/сводка/i.test(m.subject)?'сводка':'письмо агента','','doc'];
+  return ['исходящее агента','','send'];
+}
+function renderList(){
+  const ul=$('#letters'),shown=letters.map((m,i)=>[m,i]).filter(([m])=>filter==='all'||m.status===filter);
+  $('#count').textContent=shown.length+' '+plural(shown.length,['письмо','письма','писем']);
+  ul.replaceChildren();
+  if(!shown.length){ul.append(el('li','empty',letters.length?'В этом разделе писем нет.':'Писем пока нет.'));ul.firstChild.style.padding='14px';return}
+  shown.forEach(([m,i])=>{
+    const li=el('li'),b=el('button');b.type='button';const [t,c,ic]=label(m),row=el('div','row');
+    row.append(tag(t,c,ic));if(m.ticket)row.append(el('span','badge',m.ticket));
+    b.append(row,el('span','subj',title(m)),el('span','line',(m.incoming?'от '+m.from:'кому '+m.to)+' · '+when(m.date)));
+    if(keyOf(m,i)===sel){if(one(m)===selOne)b.setAttribute('aria-current','true');else b.className='same'}
+    b.onclick=()=>{if(sel!==keyOf(m,i))formFor=null;sel=keyOf(m,i);selOne=one(m);focusBody=m.body;renderList();renderThread(true)};li.append(b);ul.append(li)});
+}
+function letterCard(m){
+  const a=el('article','letter'+(m.incoming?' in':'')),h=el('div','hdr'),[t,c,ic]=label(m);
+  h.append(tag(t,c,ic),el('b','',m.incoming?m.from:'Свод, агент'),el('span','',(m.incoming?'':'кому: '+m.to)+(m.cc?' · копия: '+m.cc:'')),el('span','',when(m.date)));
+  a.append(h,el('pre','',String(m.body||'').trim()));
+  const v=m.incoming&&verdictOf(m);
+  if(v){const box=el('div','verdict'),tx=el('div');box.append(icon('arrow'));tx.append(el('b','','Решение агента: '),v);box.append(tx);a.append(box)}
+  return a;
+}
+function renderThread(scroll){
+  const box=$('#thread'),th=letters.map((m,i)=>[m,i]).filter(([m,i])=>keyOf(m,i)===sel).map(x=>x[0]).reverse();
+  if(!th.length){box.replaceChildren(el('p','empty',letters.length?'Выберите письмо слева — справа откроется переписка по обращению.':'Писем пока нет. Задайте в чате вопрос, на который нет ответа в регламентах, — агент напишет сюда.'));formFor=null;return}
+  const first=th.find(m=>!m.incoming&&!m.receipt&&!m.recall)||th[0],ticket=first.ticket,st=STATUS[first.status];
+  const head=el('div','thead'),row=el('div','row'),qm=String(first.body||'').match(/^Вопрос:\s*(.+)$/m);
+  row.className='meta';if(ticket)row.append(el('span','badge','обращение '+ticket));
+  if(st)row.append(tag(st[0],st[1],st[2]));if(first.kind&&KIND[first.kind])row.append(el('span','badge',KIND[first.kind]));
+  head.append(el('p','eb','Переписка'),el('h2','',qm?qm[1]:title(first)),row);
+  const list=el('div','thread');list.id='tletters';th.forEach(m=>{const c=letterCard(m);if(focusBody&&m.body===focusBody)c.id='focus';list.append(c)});
+  const keep=formFor===sel?$('#reply'):null;
+  box.replaceChildren(head,list);
+  if(ticket&&(first.status==='open'||first.status==='answered')){box.append(keep||replyForm(ticket,first,th));formFor=sel}
+  else{formFor=null;if(ticket)box.append(el('p','note',first.status==='sent'?'Это письмо — к сведению: решение об изменении регламента принимает служба качества.':'Обращение закрыто.'))}
+  if(scroll){const f=$('#focus')||box;if(matchMedia('(max-width:900px)').matches)f.scrollIntoView({behavior:'smooth',block:'start'})}
+}
+function replyForm(ticket,first,th){
+  const f=el('form','reply');f.id='reply';
+  const quality=String(first.to||'').trim(),asker=String(first.cc||'').split(',')[0].trim(),owner=(health&&health.process_owner)||OWNER_DEFAULT;
+  const hasReceipt=th.some(m=>m.receipt),answered=first.status==='answered';
+  f.append(el('p','eb','Ответить в переписке'));
+  const who=el('div','row'),lab=el('label','sr','От чьего имени письмо');lab.htmlFor='from';
+  const s=el('select');s.id='from';
+  [['quality','Служба качества'+(quality?' · '+quality:'')],['owner','Владелец процесса · '+owner+', служба качества в копии']].concat(asker?[['asker','Сотрудник, задавший вопрос · '+asker]]:[])
+    .forEach(([v,t])=>{const o=el('option','',t);o.value=v;s.append(o)});
+  who.append(lab,el('span','muted','От имени'),s);f.append(who);
+  const tl=el('label','sr','Текст письма');tl.htmlFor='text';
+  const ta=el('textarea');ta.id='text';ta.placeholder=answered?'Исправленный ответ целиком — он заменит разъяснение. «#отозвать» — убрать разъяснение.':'Текст письма. Можно назвать пункт: «см. п. 11.6», или указать «для всех подразделений».';
+  f.append(tl,ta);
+  const ck=el('label','check'),cb=el('input');cb.type='checkbox';cb.id='receipt';cb.checked=answered&&hasReceipt;cb.disabled=!hasReceipt;
+  ck.append(cb,'Ответ на письмо-подтверждение — исправляет или отзывает сохранённое разъяснение');f.append(ck);
+  const tpl=el('div','tpl'),put=(name,text,from,rc)=>{const b=el('button','btn sm',name);b.type='button';
+    b.onclick=()=>{ta.value=text;s.value=from;if(!cb.disabled)cb.checked=!!rc;ta.focus()};tpl.append(b)};
+  put('«Иван, подскажи, пожалуйста»','Иван, добрый день!\nПодскажи, пожалуйста, по вопросу ниже.','quality');
+  put('«Взяли в работу»','Коллеги, взяли в работу, вернёмся с ответом до пятницы.','quality');
+  put('Ответ со ссылкой на пункт','Нельзя: смета согласуется до начала работ, см. п. 11.6.','owner');
+  if(health&&health.mail_auto){const b=el('button','btn sm','Автоответ «в отпуске»');b.type='button';b.onclick=()=>{ta.value='Я в отпуске до 1 декабря.';s.value='quality';f.dataset.auto='1';ta.focus()};tpl.append(b)}
+  if(hasReceipt)put('«#отозвать»','#отозвать','quality',true);
+  f.append(el('span','muted','Заготовки для показа'),tpl);
+  const send=el('button','btn primary');send.type='submit';send.append(icon('send'),'Отправить письмо');
+  const row=el('div','row');row.append(send);f.append(row);
+  ta.addEventListener('input',()=>{delete f.dataset.auto});
+  f.onsubmit=async e=>{
+    e.preventDefault();const text=ta.value.trim();if(!text)return;send.disabled=true;
+    const from=s.value,body={ticket,text,receipt:cb.checked,sender:from==='owner'?owner:from==='asker'?asker:null,cc:from==='quality'?null:quality};
+    if(f.dataset.auto)body.auto=true;
+    let r;try{r=await api('/api/reply',body,ADMIN)}catch(err){send.disabled=false;toast('Письмо не отправлено: '+err.message);return}
+    const mine=(r.done||[]).filter(x=>x[0]===ticket).map(x=>x[1]),v=mine.length?mine[mine.length-1]:'в письме нет текста ответа — оно пропущено';
+    (verdicts[ticket]=verdicts[ticket]||[]).push({text,verdict:v,ts:Date.now()});mem.set('svod-verdicts',JSON.stringify(verdicts));
+    toast('Агент: '+v);ta.value='';delete f.dataset.auto;send.disabled=false;focusBody=null;formFor=null;await load();
+    const last=$('#tletters')&&$('#tletters').lastElementChild;if(last)last.scrollIntoView({behavior:'smooth',block:'nearest'});
+  };
+  return f;
+}
+async function load(){
+  let L;try{L=await api('/api/mail')}catch(e){$('#thread').replaceChildren(el('p','empty','Стенд не ответил: '+e.message));return}
+  const changed=JSON.stringify(L)!==JSON.stringify(letters);letters=L;
+  const keys=letters.map(keyOf);
+  if(!sel||!keys.includes(sel)){const want=decodeURIComponent(location.hash.slice(1));sel=keys.includes(want)?want:(keys[0]||null);formFor=null;selOne=null}
+  const mine=letters.filter((m,i)=>keyOf(m,i)===sel);if(mine.length&&!mine.some(m=>one(m)===selOne))selOne=one(mine[0]);
+  if(changed||!$('#letters').children.length){renderList();renderThread(false)}
+}
+$('#filter').querySelectorAll('button').forEach(b=>{b.onclick=()=>{filter=b.dataset.f;$('#filter').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));renderList()}});
+addEventListener('hashchange',()=>{const want=decodeURIComponent(location.hash.slice(1));if(letters.map(keyOf).includes(want)){sel=want;selOne=null;formFor=null;load().then(()=>{renderList();renderThread(true)})}});
+initTheme();initState().then(h=>{health=h;load()});
+setInterval(()=>{const t=$('#text');if(!(t&&t.value.trim()))load()},8000);
+</script></body></html>

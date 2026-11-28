@@ -1,0 +1,16 @@
+{
+ "documents": 24,
+ "documents_base": 4,
+ "clauses": 3828,
+ "units": 8,
+ "questions": 115,
+ "danger": 0,
+ "named_unit_questions": 70,
+ "named_unit_same_outcome": 67,
+ "named_unit_answered_by_foreign_document": 0,
+ "changed": [
+  "G16",
+  "H12",
+  "S15"
+ ]
+}

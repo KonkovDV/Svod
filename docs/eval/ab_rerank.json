@@ -1,0 +1,20 @@
+{
+ "off": {
+  "q_ok": 105,
+  "q_wrong_clause": 3,
+  "q_danger": 0,
+  "rt_ok": 138,
+  "rt_ctrl_ok": 31,
+  "rt_wrong_clause": 14,
+  "rt_danger": 4
+ },
+ "on": {
+  "q_ok": 107,
+  "q_wrong_clause": 1,
+  "q_danger": 0,
+  "rt_ok": 148,
+  "rt_ctrl_ok": 33,
+  "rt_wrong_clause": 6,
+  "rt_danger": 4
+ }
+}

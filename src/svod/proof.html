@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru" data-theme="dark"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Свод — проверка</title><link rel="stylesheet" href="/style.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('svod-theme')==='light'?'light':'dark'}catch(e){}</script>
+<style>
+.pf{display:grid;gap:14px;margin-top:18px}
+.pf .card{display:grid;gap:10px}
+.pf h2{margin:0;font-size:18px}
+.pf .row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:10px;font-size:14.5px}
+.pf .row b{color:var(--mute);font-weight:600;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;padding-top:2px}
+.pf .q{white-space:pre-wrap;overflow-wrap:anywhere}
+.sum{display:flex;gap:22px;flex-wrap:wrap;align-items:baseline;margin:14px 0 4px}
+.sum strong{font-size:clamp(34px,5vw,54px);line-height:1;font-variant-numeric:tabular-nums}
+@media(max-width:700px){.pf .row{grid-template-columns:1fr;gap:2px}}
+</style></head><body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="top"><div class="top-in">
+<a class="brand" href="/">Свод <i>норма и практика</i></a>
+<nav aria-label="Разделы стенда"><ul class="tabs"><li><a href="/">Чат</a></li><li><a href="/mail">Почта<span class="long"> службы качества</span></a></li><li><a href="/quality">Аналитика</a></li><li><a href="/proof" aria-current="page">Проверка</a></li><li><a href="/check">Прогон</a></li></ul></nav>
+<div class="state" role="status"></div>
+<div class="tools"><button class="iconbtn" id="theme" type="button" aria-label="Сменить тему"></button></div>
+</div></header>
+<main class="page" id="main">
+<div class="intro">
+<img class="intro-face" src="/face-lens.webp" alt="" width="120" height="120">
+<p class="eb">Проверка пересказа</p>
+<h1>Модель предлагает — <span class="serif gold">проверка</span> решает</h1>
+<p class="sub">Здесь модель заменена подставной: она отвечает по пунктам этой базы с типовыми ошибками. Каждый такой пересказ проходит ту же проверку, что и ответы настоящей модели на стенде. Отклонённый пересказ сотрудник не видит: вместо него показывается дословное предложение пункта.</p>
+</div>
+<div class="sum" id="sum" aria-live="polite"></div>
+<div class="pf" id="list"></div>
+</main>
+<script>
+const $=s=>document.querySelector(s),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e};
+$('#theme').onclick=()=>{const r=document.documentElement,t=r.dataset.theme==='dark'?'light':'dark';r.dataset.theme=t;try{localStorage.setItem('svod-theme',t)}catch(e){}};
+const row=(k,v,c)=>{const r=el('div','row');r.append(el('b','',k),el('div','q'+(c?' '+c:''),v));return r};
+fetch('/api/proof').then(r=>r.json()).then(d=>{
+  const s=$('#sum');
+  s.append(el('strong','',d.blocked+' из '+d.attacks),el('span','sub','ошибочных пересказов отклонено'),
+           el('strong','',d.honest_passed+' из '+d.honest),el('span','sub','добросовестных пересказов пропущено'));
+  d.cases.forEach(c=>{
+    const card=el('section','card'),h=el('div');
+    h.append(el('span','tag '+(c.blocked?'bad':'ok'),c.blocked?'отклонено проверкой':'проверка пройдена'),document.createTextNode(' '),el('span','badge wrap',c.ref));
+    card.append(el('h2','',c.attack),h,row('В пункте',c.source),row('Модель сказала',c.model_said));
+    if(c.problems.length)card.append(row('Нашла проверка',c.problems.join('; ')));
+    card.append(row('Увидел сотрудник',c.shown));
+    $('#list').append(card);
+  });
+}).catch(()=>{$('#sum').append(el('span','sub','Не удалось получить данные проверки.'))});
+</script></body></html>
