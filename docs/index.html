@@ -94,8 +94,8 @@ section{padding:clamp(56px,8vw,96px) 0;border-top:1px solid var(--line);position
 .hero{background:var(--bg);color:var(--text);border-top:0;padding:clamp(48px,7vw,92px) 0 clamp(48px,6vw,80px);overflow:hidden}
 .hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(760px 560px at 80% 70%,rgba(238,208,216,.95),rgba(238,208,216,0) 66%),radial-gradient(420px 320px at 80% 70%,rgba(204,30,52,.10),transparent 70%)}
 .hero .wrap{position:static}
-.portrait{position:absolute;right:max(0px,calc((100vw - 1180px)/2 - 60px));bottom:0;height:min(100%,760px);width:auto;pointer-events:none;user-select:none}
-.hero .wrap>*:not(.portrait){position:relative;max-width:min(100%,700px)}
+.portrait{position:absolute;right:max(0px,calc((100vw - 1180px)/2 - 60px));top:clamp(8px,2vh,28px);height:min(calc(100vh - 96px),760px);width:auto;pointer-events:none;user-select:none}
+.hero .wrap>*:not(.portrait){position:relative;z-index:1;max-width:min(100%,700px)}
 .ill{display:block;mix-blend-mode:multiply;pointer-events:none;user-select:none;height:auto}
 /* путь вопроса: сегодня и со «Сводом» */
 .jr{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1.15fr);gap:18px;align-items:stretch;margin-top:26px}
